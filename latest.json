@@ -1,0 +1,711 @@
+{
+  "version": "0.36.1",
+  "notes": "Hotfix",
+  "history": [
+    {
+      "version": "0.36.1",
+      "date": "2026-12-22",
+      "title": "Hotfix",
+      "notes": [
+        "Ski tracks stay where you left them, also when you change lanes",
+        "Skiers: every board, hat and outfit in one list. Tap to wear it or try it on",
+        "Skis and boards have their own arrows again",
+        "Filter in the shop and at the skiers: everything, yours, not yours yet",
+        "Texts that were still English are translated",
+        "Gumball machine and wooden windows: text no longer runs under the buttons"
+      ],
+      "tr": {
+        "title": "H\u0131zl\u0131 d\u00fczeltme",
+        "notes": [
+          "Kayak izi b\u0131rakt\u0131\u011f\u0131n yerde kal\u0131yor, \u015ferit de\u011fi\u015ftirirken de",
+          "Kayak\u00e7\u0131lar: b\u00fct\u00fcn tahtalar, \u015fapkalar ve k\u0131yafetler tek listede. Dokun, giy ya da dene",
+          "Kayak ve tahta oklar\u0131n\u0131n yeri ayr\u0131ld\u0131, ikisi de se\u00e7ilebiliyor",
+          "Ma\u011fazada ve kayak\u00e7\u0131larda filtre: hepsi, sende olanlar, olmayanlar",
+          "\u0130ngilizce kalan yaz\u0131lar T\u00fcrk\u00e7e oldu",
+          "Sak\u0131z makinesi ve ah\u015fap pencereler: yaz\u0131lar art\u0131k d\u00fc\u011fmelerin alt\u0131na girmiyor"
+        ]
+      },
+      "ja": {
+        "title": "\u3057\u3085\u3046\u305b\u3044",
+        "notes": [
+          "\u30b9\u30ad\u30fc\u306e \u3042\u3068\u304c \u305d\u306e \u3070\u3057\u3087\u306b \u306e\u3053\u308b\u3088\u3046\u306b \u306a\u308a\u307e\u3057\u305f",
+          "\u30b9\u30ad\u30fc\u30e4\u30fc\uff1a\u30dc\u30fc\u30c9\u3001\u307c\u3046\u3057\u3001\u3075\u304f\u3092 \u3072\u3068\u3064\u306e \u30ea\u30b9\u30c8\u3067 \u3048\u3089\u3079\u307e\u3059",
+          "\u30b9\u30ad\u30fc\u3068 \u30dc\u30fc\u30c9\u306e \u3084\u3058\u308b\u3057\u3092 \u3079\u3064\u3079\u3064\u306b \u3057\u307e\u3057\u305f",
+          "\u30b7\u30e7\u30c3\u30d7\u3068 \u30b9\u30ad\u30fc\u30e4\u30fc\u306b \u30d5\u30a3\u30eb\u30bf\u30fc\uff1a\u305c\u3093\u3076\u3001\u3082\u3063\u3066\u3044\u308b\u3082\u306e\u3001\u307e\u3060\u306e\u3082\u306e",
+          "\u3048\u3044\u3054\u306e \u307e\u307e\u3060\u3063\u305f \u3053\u3068\u3070\u3092 \u307b\u3093\u3084\u304f\u3057\u307e\u3057\u305f",
+          "\u30ac\u30e0\u30dc\u30fc\u30eb\u30de\u30b7\u30f3\u306a\u3069\u306e \u307e\u3069\u306e \u3082\u3058\u304c \u30dc\u30bf\u30f3\u306b \u304b\u304f\u308c\u307e\u305b\u3093"
+        ]
+      }
+    },
+    {
+      "version": "0.36.0",
+      "date": "2026-12-22",
+      "title": "Winter update",
+      "notes": [
+        "The whole game is new: menu, screens, drawings, music, sounds, feel of the skiing",
+        "The menu is a mountain village; the launcher is new, too",
+        "Boss fights in three phases, until the boss is beaten. Every boss has its own trick, and beaten bosses move to the village",
+        "Every mountain has a rule of its own",
+        "New mountain: The Snow Globe. Somebody keeps shaking it",
+        "New Game+: longer, harder, better paid. And you can ski on past the finish line",
+        "Six rebuilt mini-games: jump, thief fox, slalom against yourself, balloons, snowball bowling and more",
+        "Power-ups are bought and upgraded in the shop; new ones, too: giant snowball, groomer, ski attachments",
+        "Levels, wheel of the day, daily gifts, gumball machine, word of the day",
+        "All story scenes are new",
+        "Start-over offer: get back everything you spent; your old save is kept",
+        "Prices and rewards are balanced again",
+        "There is a secret for those who finish everything"
+      ],
+      "tr": {
+        "title": "K\u0131\u015f g\u00fcncellemesi",
+        "notes": [
+          "Oyunun tamam\u0131 yenilendi: men\u00fc, ekranlar, \u00e7izimler, m\u00fczikler, sesler ve kayma hissi",
+          "Ana men\u00fc art\u0131k bir da\u011f k\u00f6y\u00fc. Launcher da yenilendi",
+          "Boss sava\u015flar\u0131 \u00fc\u00e7 a\u015famal\u0131 ve boss yenilene kadar s\u00fcr\u00fcyor. Her boss'un kendi numaras\u0131 var, yenilenler k\u00f6ye ta\u015f\u0131n\u0131yor",
+          "Her da\u011f\u0131n kendine \u00f6zel bir kural\u0131 var",
+          "Yeni da\u011f: Kar K\u00fcresi. Biri onu durmadan sall\u0131yor",
+          "Yeni Oyun+: daha uzun, daha zor, daha \u00e7ok \u00f6d\u00fcl. Biti\u015ften sonra kaymaya devam da edebilirsin",
+          "Alt\u0131 mini oyun ba\u015ftan yap\u0131ld\u0131: dev atlay\u0131\u015f, h\u0131rs\u0131z tilki, kendine kar\u015f\u0131 slalom, balonlar, kartopu bovlingi ve dahas\u0131",
+          "G\u00fc\u00e7ler ma\u011fazadan al\u0131n\u0131p geli\u015ftiriliyor. Yenileri de var: dev kartopu, pist ezici, kayak eklentileri",
+          "Seviyeler, g\u00fcnl\u00fck \u00e7ark, g\u00fcnl\u00fck hediyeler, sak\u0131z makinesi, g\u00fcn\u00fcn kelimesi",
+          "B\u00fct\u00fcn hik\u00e2ye sahneleri yenilendi",
+          "\u0130stersen s\u0131f\u0131rdan ba\u015fla: harcad\u0131\u011f\u0131n her \u015fey geri gelir, eski kayd\u0131n saklan\u0131r",
+          "Fiyatlar ve \u00f6d\u00fcller yeniden dengelendi",
+          "Her \u015feyi bitirenleri bir s\u0131r bekliyor"
+        ]
+      },
+      "ja": {
+        "title": "\u3075\u3086\u306e \u30a2\u30c3\u30d7\u30c7\u30fc\u30c8",
+        "notes": [
+          "\u30b2\u30fc\u30e0\u304c \u305c\u3093\u3076 \u3042\u305f\u3089\u3057\u304f: \u30e1\u30cb\u30e5\u30fc\u3001\u3048\u304c\u3089\u3001\u304a\u3093\u304c\u304f\u3001\u304a\u3068\u3001\u3059\u3079\u308a\u3054\u3053\u3061",
+          "\u30e1\u30cb\u30e5\u30fc\u306f \u3084\u307e\u306e \u3080\u3089\u306b\u3002\u30e9\u30f3\u30c1\u30e3\u30fc\u3082 \u3042\u305f\u3089\u3057\u304f \u306a\u308a\u307e\u3057\u305f",
+          "\u30dc\u30b9\u305b\u3093\u306f 3\u3060\u3093\u304b\u3044\u3001\u305f\u304a\u3059\u307e\u3067 \u3064\u3065\u304d\u307e\u3059\u3002\u305f\u304a\u3057\u305f \u30dc\u30b9\u306f \u3080\u3089\u306b \u3072\u3063\u3053\u3057\u307e\u3059",
+          "\u3069\u306e \u3084\u307e\u306b\u3082 \u3068\u304f\u3079\u3064\u306a \u30eb\u30fc\u30eb",
+          "\u3042\u305f\u3089\u3057\u3044 \u3084\u307e: \u30b9\u30ce\u30fc\u30c9\u30fc\u30e0\u3002\u3060\u308c\u304b\u304c \u305a\u3063\u3068 \u3075\u3063\u3066\u3044\u307e\u3059",
+          "\u30cb\u30e5\u30fc\u30b2\u30fc\u30e0+: \u3082\u3063\u3068 \u306a\u304c\u304f\u3001\u3080\u305a\u304b\u3057\u304f\u3001\u3054\u3046\u304b\u306b\u3002\u30b4\u30fc\u30eb\u306e \u3055\u304d\u3078\u3082 \u3059\u3079\u308c\u307e\u3059",
+          "\u30df\u30cb\u30b2\u30fc\u30e0 6\u3064\u3092 \u3064\u304f\u308a\u306a\u304a\u3057\u307e\u3057\u305f",
+          "\u30d1\u30ef\u30fc\u306f \u30b7\u30e7\u30c3\u30d7\u3067 \u304b\u3063\u3066 \u305d\u3060\u3066\u307e\u3059\u3002\u304a\u304a\u3086\u304d\u3060\u307e\u306a\u3069 \u3042\u305f\u3089\u3057\u3044 \u30d1\u30ef\u30fc\u3082",
+          "\u30ec\u30d9\u30eb\u3001\u304d\u3087\u3046\u306e \u30eb\u30fc\u30ec\u30c3\u30c8\u3001\u30c7\u30a4\u30ea\u30fc\u30ae\u30d5\u30c8\u3001\u30ac\u30e0\u30de\u30b7\u30f3\u3001\u304d\u3087\u3046\u306e \u3053\u3068\u3070",
+          "\u30b9\u30c8\u30fc\u30ea\u30fc\u306e \u30b7\u30fc\u30f3\u3092 \u305c\u3093\u3076 \u3064\u304f\u308a\u306a\u304a\u3057\u307e\u3057\u305f",
+          "\u3055\u3044\u3057\u3087\u304b\u3089 \u306f\u3058\u3081\u308b\u3068 \u3064\u304b\u3063\u305f \u3082\u306e\u304c \u3082\u3069\u308a\u307e\u3059\u3002\u3080\u304b\u3057\u306e \u30bb\u30fc\u30d6\u3082 \u306e\u3053\u308a\u307e\u3059",
+          "\u306d\u3060\u3093\u3068 \u307b\u3046\u3057\u3085\u3046\u3092 \u3061\u3087\u3046\u305b\u3044",
+          "\u305c\u3093\u3076 \u30af\u30ea\u30a2\u3057\u305f \u3072\u3068\u306b\u306f \u3072\u307f\u3064\u304c\u2026"
+        ]
+      }
+    },
+    {
+      "version": "0.35.4",
+      "date": "2026-11-20",
+      "title": "Cheat codes",
+      "notes": [
+        "Settings > About has a place for cheat codes"
+      ],
+      "tr": {
+        "title": "Hile kodlar\u0131",
+        "notes": [
+          "Ayarlar > Hakk\u0131nda'da hile kodlar\u0131 i\u00e7in bir yer var"
+        ]
+      },
+      "ja": {
+        "title": "\u30c1\u30fc\u30c8\u30b3\u30fc\u30c9",
+        "notes": [
+          "\u305b\u3063\u3066\u3044 > \u3058\u3087\u3046\u307b\u3046 \u306b \u30c1\u30fc\u30c8\u30b3\u30fc\u30c9\u3092 \u3044\u308c\u308b \u3070\u3057\u3087\u304c \u3067\u304d\u307e\u3057\u305f"
+        ]
+      }
+    },
+    {
+      "version": "0.35.3",
+      "date": "2026-11-20",
+      "title": "Launcher fix for Mac",
+      "notes": [
+        "Launcher 1.4.7 on Mac: after an update, if the old game is still open, it tells you to quit it (Cmd+Q) instead of showing the old version again"
+      ],
+      "tr": {
+        "title": "Mac i\u00e7in launcher d\u00fczeltmesi",
+        "notes": [
+          "Mac'te launcher 1.4.7: g\u00fcncellemeden sonra eski oyun h\u00e2l\u00e2 a\u00e7\u0131ksa, eski s\u00fcr\u00fcm\u00fc yeniden g\u00f6stermek yerine onu Cmd+Q ile kapatman\u0131 s\u00f6yl\u00fcyor"
+        ]
+      },
+      "ja": {
+        "title": "Mac \u306e \u30e9\u30f3\u30c1\u30e3\u30fc \u3057\u3085\u3046\u305b\u3044",
+        "notes": [
+          "Mac \u306e \u30e9\u30f3\u30c1\u30e3\u30fc 1.4.7: \u30a2\u30c3\u30d7\u30c7\u30fc\u30c8\u306e \u3042\u3068 \u3075\u308b\u3044 \u30b2\u30fc\u30e0\u304c \u3072\u3089\u3044\u305f\u307e\u307e\u306a\u3089\u3001Cmd+Q \u3067 \u3068\u3058\u308b\u3088\u3046\u306b \u304a\u3057\u3089\u305b\u3057\u307e\u3059"
+        ]
+      }
+    },
+    {
+      "version": "0.35.2",
+      "date": "2026-11-19",
+      "title": "New pet: Bambi the fawn, a whole Nihal",
+      "notes": [
+        "Bambi the fawn joins the pets, made by yapuraku (OG): her drawing and her auto jump (she hops you over things you could jump)",
+        "Nihal the cat is a whole cat now (head, body, paws and her tail), not just a head",
+        "Prices on buy buttons are icons with short numbers: a cookie and 15K, a candy cane and 150, a ticket in its colour"
+      ],
+      "tr": {
+        "title": "Yeni evcil hayvan: Yavru geyik Bambi, Nihal'in tamam\u0131",
+        "notes": [
+          "Yavru geyik Bambi evcil hayvanlara kat\u0131ld\u0131, yapuraku (OG) yapt\u0131: \u00e7izimi ve otomatik z\u0131plamas\u0131 (z\u0131planabilecek \u015feylerin \u00fcst\u00fcnden seni z\u0131plat\u0131r) onun",
+          "Kedi Nihal art\u0131k sadece bir kafa de\u011fil, b\u00fct\u00fcn bir kedi: kafa, g\u00f6vde, patiler ve kuyru\u011fu",
+          "Sat\u0131n alma d\u00fc\u011fmelerinde fiyatlar simge ve k\u0131sa say\u0131: kurabiye ve 15K, \u015feker kam\u0131\u015f\u0131 ve 150, renginde bir bilet"
+        ]
+      },
+      "ja": {
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u30da\u30c3\u30c8: \u3053\u3058\u304b\u306e \u30d0\u30f3\u30d3\u3001\u30cb\u30cf\u30eb\u306e \u304b\u3089\u3060",
+        "notes": [
+          "\u3053\u3058\u304b\u306e \u30d0\u30f3\u30d3\u304c \u306a\u304b\u307e\u306b\u3002yapuraku (OG) \u304c \u3064\u304f\u308a\u307e\u3057\u305f: \u3048\u3068 \u30aa\u30fc\u30c8\u30b8\u30e3\u30f3\u30d7 (\u3068\u3073\u3053\u3048\u3089\u308c\u308b \u3082\u306e\u3092 \u3044\u3063\u3057\u3087\u306b \u3068\u3073\u3053\u3048\u308b)",
+          "\u30cd\u30b3\u306e \u30cb\u30cf\u30eb\u304c \u3042\u305f\u307e\u3060\u3051\u3067\u306a\u304f\u3001\u304b\u3089\u3060\u3001\u3042\u3057\u3001\u3057\u3063\u307d\u306e \u3042\u308b \u30cd\u30b3\u306b \u306a\u308a\u307e\u3057\u305f",
+          "\u304b\u3046\u30dc\u30bf\u30f3\u306e \u306d\u3060\u3093\u306f \u30a2\u30a4\u30b3\u30f3\u3068 \u307f\u3058\u304b\u3044 \u3059\u3046\u3058\u306b: \u30af\u30c3\u30ad\u30fc\u3068 15K\u3001\u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u3068 150\u3001\u3044\u308d\u3064\u304d\u306e \u30c1\u30b1\u30c3\u30c8"
+        ]
+      }
+    },
+    {
+      "version": "0.35.1",
+      "date": "2026-11-19",
+      "title": "New launcher notice",
+      "notes": [
+        "If your launcher is too old to update itself, the game tells you and opens the download for the new one",
+        "Launcher 1.4.6: remembers its version so the game can check it"
+      ],
+      "tr": {
+        "title": "Yeni ba\u015flat\u0131c\u0131 bildirimi",
+        "notes": [
+          "Ba\u015flat\u0131c\u0131n kendini g\u00fcncelleyemeyecek kadar eskiyse oyun bunu s\u00f6yl\u00fcyor ve yenisinin indirmesini a\u00e7\u0131yor",
+          "Ba\u015flat\u0131c\u0131 1.4.6: s\u00fcr\u00fcm\u00fcn\u00fc kaydediyor, oyun bunu kontrol edebiliyor"
+        ]
+      },
+      "ja": {
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u30e9\u30f3\u30c1\u30e3\u30fc\u306e \u304a\u3057\u3089\u305b",
+        "notes": [
+          "\u30e9\u30f3\u30c1\u30e3\u30fc\u304c \u3075\u308b\u304f\u3066 \u3058\u3069\u3046\u3053\u3046\u3057\u3093 \u3067\u304d\u306a\u3044\u3068\u304d\u3001\u30b2\u30fc\u30e0\u304c \u304a\u3057\u3048\u3066 \u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u3092 \u3072\u3089\u304d\u307e\u3059",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc 1.4.6: \u3058\u3076\u3093\u306e \u30d0\u30fc\u30b8\u30e7\u30f3\u3092 \u304d\u308d\u304f\u3057\u3001\u30b2\u30fc\u30e0\u304c \u304b\u304f\u306b\u3093 \u3067\u304d\u307e\u3059"
+        ]
+      }
+    },
+    {
+      "version": "0.35.0",
+      "date": "2026-11-19",
+      "title": "New hats, obstacles, weather and minigames",
+      "notes": [
+        "The rolling rock is a real round stone now: it rolls on the snow instead of flipping into the air",
+        "Robot and Mountain Goat can wear hats and outfits; your own skier can wear every hat",
+        "New hats: Miner's hard hat, Ski goggles (see through fog), Antlers, Fur hat",
+        "New outfits: Bandana (wind can't push you) and Bow tie",
+        "New obstacles: tumbleweeds rolling across Stone Canyon, seals on the ice, sleds in town, barrels at the rail yard",
+        "New weather: hail (frost builds up) and diamond dust (cookies can count double)",
+        "Two new secret-door minigames: Slalom (gates in a row pay more) and Balloon Pop"
+      ],
+      "tr": {
+        "title": "Yeni \u015fapkalar, engeller, hava ve mini oyunlar",
+        "notes": [
+          "Yuvarlanan kaya art\u0131k ger\u00e7ek, yuvarlak bir ta\u015f: havaya f\u0131rlam\u0131yor, karda yuvarlan\u0131yor",
+          "Robot ve Da\u011f Ke\u00e7isi \u015fapka ve k\u0131yafet giyebiliyor; kendi kayak\u00e7\u0131n art\u0131k her \u015fapkay\u0131 giyebiliyor",
+          "Yeni \u015fapkalar: Madenci bareti, Kayak g\u00f6zl\u00fc\u011f\u00fc (sisi a\u015far), Geyik boynuzlar\u0131, K\u00fcrk \u015fapka",
+          "Yeni k\u0131yafetler: Bandana (r\u00fczg\u00e2r seni itemez) ve Papyon",
+          "Yeni engeller: Stone Canyon'da yuvarlanan \u00e7al\u0131 toplar\u0131, buzda foklar, kasabada k\u0131zaklar, demiryolunda f\u0131\u00e7\u0131lar",
+          "Yeni hava: dolu (donma artar) ve elmas tozu (kurabiyeler \u00e7ift say\u0131labilir)",
+          "Gizli kap\u0131larda iki yeni mini oyun: Slalom (art arda kap\u0131lar daha \u00e7ok kazand\u0131r\u0131r) ve Balon Patlat"
+        ]
+      },
+      "ja": {
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u307c\u3046\u3057\u3001\u3057\u3087\u3046\u304c\u3044\u3076\u3064\u3001\u3066\u3093\u304d\u3001\u30df\u30cb\u30b2\u30fc\u30e0",
+        "notes": [
+          "\u3053\u308d\u304c\u308b \u3044\u308f\u304c \u307e\u308b\u3044 \u3044\u3057\u306b: \u3068\u3073\u3042\u304c\u3089\u305a\u3001\u3086\u304d\u306e \u3046\u3048\u3092 \u3053\u308d\u304c\u308a\u307e\u3059",
+          "\u30ed\u30dc\u30c3\u30c8\u3068 \u30e4\u30ae\u304c \u307c\u3046\u3057\u3068 \u3075\u304f\u3092 \u304d\u3089\u308c\u308b\u3088\u3046\u306b\u3002\u3058\u3076\u3093\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u306f \u305c\u3093\u3076\u306e \u307c\u3046\u3057\u3092 \u304d\u3089\u308c\u307e\u3059",
+          "\u3042\u305f\u3089\u3057\u3044 \u307c\u3046\u3057: \u3053\u3046\u3075\u306e \u30d8\u30eb\u30e1\u30c3\u30c8\u3001\u30b9\u30ad\u30fc\u30b4\u30fc\u30b0\u30eb (\u304d\u308a\u3067\u3082 \u307f\u3048\u308b)\u3001\u30b7\u30ab\u306e \u3064\u306e\u3001\u3051\u304c\u308f\u306e \u307c\u3046\u3057",
+          "\u3042\u305f\u3089\u3057\u3044 \u3075\u304f: \u30d0\u30f3\u30c0\u30ca (\u304b\u305c\u306b \u304a\u3055\u308c\u306a\u3044)\u3001\u3061\u3087\u3046\u30cd\u30af\u30bf\u30a4",
+          "\u3042\u305f\u3089\u3057\u3044 \u3057\u3087\u3046\u304c\u3044\u3076\u3064: \u30b9\u30c8\u30fc\u30f3\u30ad\u30e3\u30cb\u30aa\u30f3\u306e \u3053\u308d\u304c\u308a\u3050\u3055\u3001\u3053\u304a\u308a\u306e \u3046\u3048\u306e \u30a2\u30b6\u30e9\u30b7\u3001\u307e\u3061\u306e \u305d\u308a\u3001\u3066\u3064\u3069\u3046\u306e \u305f\u308b",
+          "\u3042\u305f\u3089\u3057\u3044 \u3066\u3093\u304d: \u3072\u3087\u3046 (\u3053\u304a\u308a\u3064\u304d\u304c \u305f\u307e\u308b)\u3001\u30c0\u30a4\u30e4\u30e2\u30f3\u30c9\u30c0\u30b9\u30c8 (\u30af\u30c3\u30ad\u30fc\u304c 2\u3070\u3044\u306b \u306a\u308b\u3053\u3068\u3082)",
+          "\u3072\u307f\u3064\u306e \u3068\u3073\u3089\u306b \u30df\u30cb\u30b2\u30fc\u30e0\u304c 2\u3064: \u30b9\u30e9\u30ed\u30fc\u30e0 (\u308c\u3093\u305e\u304f\u3067 \u30dc\u30fc\u30ca\u30b9) \u3068 \u3075\u3046\u305b\u3093\u308f\u308a"
+        ]
+      }
+    },
+    {
+      "version": "0.34.1",
+      "date": "2026-11-19",
+      "title": "Smaller download, small sound fixes",
+      "notes": [
+        "The music takes about a fifth of the space, so the download is much smaller",
+        "Music is a little louder",
+        "Cookie rings play every note of their little tune again, and the tune keeps going in slow motion",
+        "With effects muted, the music no longer dips for jingles you can't hear",
+        "Shop prices in silver and gold tickets are translated",
+        "Launcher: choose the window size in Settings"
+      ],
+      "tr": {
+        "title": "Daha k\u00fc\u00e7\u00fck indirme, k\u00fc\u00e7\u00fck ses d\u00fczeltmeleri",
+        "notes": [
+          "M\u00fczik yakla\u015f\u0131k be\u015fte bir yer kapl\u0131yor, indirme \u00e7ok daha k\u00fc\u00e7\u00fck",
+          "M\u00fczik biraz daha y\u00fcksek",
+          "Kurabiye halkalar\u0131 melodilerinin her notas\u0131n\u0131 yine \u00e7al\u0131yor, yava\u015f \u00e7ekimde de melodi devam ediyor",
+          "Efektler kapal\u0131yken duyulmayan jingle'lar i\u00e7in m\u00fczik art\u0131k k\u0131s\u0131lm\u0131yor",
+          "Ma\u011fazadaki g\u00fcm\u00fc\u015f ve alt\u0131n bilet fiyatlar\u0131 \u00e7evrildi",
+          "Launcher: pencere boyutu Ayarlar'dan se\u00e7ilebiliyor"
+        ]
+      },
+      "ja": {
+        "title": "\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u304c \u3061\u3044\u3055\u304f\u3001\u304a\u3068\u306e \u3053\u307e\u304b\u3044 \u3057\u3085\u3046\u305b\u3044",
+        "notes": [
+          "\u304a\u3093\u304c\u304f\u306e \u30b5\u30a4\u30ba\u304c \u3084\u304f 5\u3076\u3093\u306e1 \u306b \u306a\u308a\u3001\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u304c \u305a\u3063\u3068 \u3061\u3044\u3055\u304f",
+          "\u304a\u3093\u304c\u304f\u304c \u3059\u3053\u3057 \u304a\u304a\u304d\u304f",
+          "\u30af\u30c3\u30ad\u30fc\u306e \u308f\u306e \u30e1\u30ed\u30c7\u30a3\u304c \u307e\u305f \u305c\u3093\u3076\u306e \u304a\u3068\u3092 \u306a\u3089\u3057\u3001\u30b9\u30ed\u30fc\u30e2\u30fc\u30b7\u30e7\u30f3\u3067\u3082 \u3064\u3065\u304d\u307e\u3059",
+          "\u3053\u3046\u304b\u304a\u3093\u3092 \u30df\u30e5\u30fc\u30c8\u3057\u3066\u3044\u308b\u3068\u304d\u3001\u304d\u3053\u3048\u306a\u3044 \u30b8\u30f3\u30b0\u30eb\u3067 \u304a\u3093\u304c\u304f\u304c \u3055\u304c\u3089\u306a\u304f \u306a\u308a\u307e\u3057\u305f",
+          "\u30b7\u30e7\u30c3\u30d7\u306e \u304e\u3093\u30fb\u304d\u3093 \u30c1\u30b1\u30c3\u30c8\u306e \u306d\u3060\u3093\u304c \u307b\u3093\u3084\u304f \u3055\u308c\u307e\u3057\u305f",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc: \u305b\u3063\u3066\u3044\u3067 \u30a6\u30a3\u30f3\u30c9\u30a6\u306e \u30b5\u30a4\u30ba\u3092 \u3048\u3089\u3079\u307e\u3059"
+        ]
+      }
+    },
+    {
+      "version": "0.34.0",
+      "date": "2026-11-14",
+      "title": "All new sound and music",
+      "notes": [
+        "Every sound effect, tune and ambience was made again from scratch, all in one retro chip style that fits the pixels",
+        "Effects and music are always in tune with each other; cookies climb the scale of the tune that is playing",
+        "Music has a second layer (drums and sparkle) that comes in as you speed up, in turbo, the final stretch and boss fights",
+        "Rivermouth Run, Iron Line and Stone Canyon have their own tunes now",
+        "Every skier has a voice, every pet has a sound, and each power-up, combo and material sounds different",
+        "Music steps back for jingles and goes muffled when paused or after a crash",
+        "Jukebox in Settings > Sound"
+      ],
+      "tr": {
+        "title": "Yepyeni ses ve m\u00fczik",
+        "notes": [
+          "B\u00fct\u00fcn ses efektleri, m\u00fczikler ve ortam sesleri s\u0131f\u0131rdan yap\u0131ld\u0131; hepsi piksellere yak\u0131\u015fan tek bir retro \u00e7ip tarz\u0131nda",
+          "Efektler ve m\u00fczik hep ayn\u0131 tonda; kurabiyeler \u00e7alan par\u00e7an\u0131n gam\u0131nda yukar\u0131 t\u0131rman\u0131yor",
+          "M\u00fczi\u011fin ikinci bir katman\u0131 var (davul ve par\u0131lt\u0131): h\u0131zlan\u0131nca, turboda, final b\u00f6l\u00fcm\u00fcnde ve boss d\u00f6v\u00fc\u015flerinde devreye giriyor",
+          "Rivermouth Run, Iron Line ve Stone Canyon art\u0131k kendi m\u00fczi\u011fine sahip",
+          "Her kayak\u00e7\u0131n\u0131n bir sesi, her evcil hayvan\u0131n bir sesi var; her g\u00fc\u00e7lendirme, kombo ve malzeme farkl\u0131 ses \u00e7\u0131kar\u0131yor",
+          "Jingle'larda m\u00fczik geri \u00e7ekiliyor; duraklat\u0131nca ve d\u00fc\u015f\u00fcnce bo\u011fukla\u015f\u0131yor",
+          "Ayarlar > Ses i\u00e7inde m\u00fczik kutusu"
+        ]
+      },
+      "ja": {
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u30b5\u30a6\u30f3\u30c9\u3068 \u304a\u3093\u304c\u304f",
+        "notes": [
+          "\u3053\u3046\u304b\u304a\u3093\u3001\u304a\u3093\u304c\u304f\u3001\u304b\u3093\u304d\u3087\u3046\u304a\u3093\u3092 \u305c\u3093\u3076 \u3064\u304f\u308a\u306a\u304a\u3057\u307e\u3057\u305f\u3002\u30c9\u30c3\u30c8\u3048\u306b \u3042\u3046 \u30ec\u30c8\u30ed\u306a \u30c1\u30c3\u30d7\u304a\u3093\u3052\u3093\u3067\u3059",
+          "\u3053\u3046\u304b\u304a\u3093\u3068 \u304a\u3093\u304c\u304f\u306f \u3044\u3064\u3082 \u304a\u306a\u3058 \u30ad\u30fc\u3002\u30af\u30c3\u30ad\u30fc\u306f \u306a\u304c\u308c\u3066\u3044\u308b \u304d\u3087\u304f\u306e \u304a\u3093\u304b\u3044\u3092 \u306e\u307c\u308a\u307e\u3059",
+          "\u304a\u3093\u304c\u304f\u306b 2\u3070\u3093\u3081\u306e \u30ec\u30a4\u30e4\u30fc (\u30c9\u30e9\u30e0\u3068 \u304d\u3089\u3081\u304d): \u30b9\u30d4\u30fc\u30c9\u30a2\u30c3\u30d7\u3001\u30bf\u30fc\u30dc\u3001\u30e9\u30b9\u30c8\u30b9\u30d1\u30fc\u30c8\u3001\u30dc\u30b9\u305b\u3093\u3067 \u306f\u3044\u308a\u307e\u3059",
+          "Rivermouth Run\u3001Iron Line\u3001Stone Canyon \u306b \u305b\u3093\u3088\u3046\u306e \u304d\u3087\u304f\u304c \u3067\u304d\u307e\u3057\u305f",
+          "\u30b9\u30ad\u30fc\u30e4\u30fc\u3054\u3068\u306b \u3053\u3048\u3001\u30da\u30c3\u30c8\u3054\u3068\u306b \u306a\u304d\u3054\u3048\u3002\u30d1\u30ef\u30fc\u30a2\u30c3\u30d7\u3001\u30b3\u30f3\u30dc\u3001\u305d\u3056\u3044\u3067 \u304a\u3068\u304c \u3061\u304c\u3044\u307e\u3059",
+          "\u30b8\u30f3\u30b0\u30eb\u306e \u3042\u3044\u3060 \u304a\u3093\u304c\u304f\u306f \u3072\u304b\u3048\u3081\u306b\u3002\u30dd\u30fc\u30ba\u3084 \u30af\u30e9\u30c3\u30b7\u30e5\u3067\u306f \u3053\u3082\u3063\u305f \u304a\u3068\u306b \u306a\u308a\u307e\u3059",
+          "\u305b\u3063\u3066\u3044 > \u30b5\u30a6\u30f3\u30c9\u306b \u30b8\u30e5\u30fc\u30af\u30dc\u30c3\u30af\u30b9"
+        ]
+      }
+    },
+    {
+      "version": "0.33.2",
+      "date": "2026-11-08",
+      "title": "Cuter Nihal, crisp symbols",
+      "notes": [
+        "Nihal the cat is cuter: big sparkly eyes, rosy cheeks and a little nose",
+        "Contact address is now dev@kual.me",
+        "The @ & ; ' ` ~ symbols are crisp pixels instead of blurry ones (game and launcher)"
+      ],
+      "tr": {
+        "title": "Daha \u015firin Nihal, net i\u015faretler",
+        "notes": [
+          "Kedi Nihal daha \u015firin: iri parlak g\u00f6zler, pembe yanaklar ve minik bir burun",
+          "\u0130leti\u015fim adresi art\u0131k dev@kual.me",
+          "@ & ; ' ` ~ i\u015faretleri art\u0131k bulan\u0131k de\u011fil, net piksellerle \u00e7iziliyor (oyun ve launcher)"
+        ]
+      },
+      "ja": {
+        "title": "\u3082\u3063\u3068 \u304b\u308f\u3044\u3044 \u30cb\u30cf\u30eb\u3001\u304f\u3063\u304d\u308a \u304d\u3054\u3046",
+        "notes": [
+          "\u30cd\u30b3\u306e \u30cb\u30cf\u30eb\u304c \u3082\u3063\u3068 \u304b\u308f\u3044\u304f: \u304a\u304a\u304d\u306a \u304d\u3089\u304d\u3089\u306e \u3081\u3001\u307b\u3063\u307a\u3001\u3061\u3044\u3055\u306a \u306f\u306a",
+          "\u308c\u3093\u3089\u304f\u3055\u304d\u306f dev@kual.me \u306b \u306a\u308a\u307e\u3057\u305f",
+          "@ & ; ' ` ~ \u306e \u304d\u3054\u3046\u304c \u307c\u3084\u3051\u305a \u304f\u3063\u304d\u308a (\u30b2\u30fc\u30e0\u3068 \u30e9\u30f3\u30c1\u30e3\u30fc)"
+        ]
+      }
+    },
+    {
+      "version": "0.33.1",
+      "date": "2026-11-08",
+      "title": "Logos, OG and Nihal",
+      "notes": [
+        "The word under SKIXEL follows your language, drawn like the English SNOWBOUND: KARA G\u00d6M\u00dcL\u00dc in Turkish, \u30b9\u30ce\u30fc\u30d0\u30a6\u30f3\u30c9 in Japanese (game and launcher)",
+        "The game stays in the language you chose after an update, and starts in English until you choose",
+        "Features for closed-beta players have arrived",
+        "Mochi the cat is now Nihal, drawn after a real calico cat",
+        "Leaderboard: the status text no longer sits on top of the name box"
+      ],
+      "tr": {
+        "title": "Logolar, OG ve Nihal",
+        "notes": [
+          "SKIXEL'in alt\u0131ndaki yaz\u0131 diline g\u00f6re de\u011fi\u015fir ve \u0130ngilizce SNOWBOUND gibi \u00e7izilir: T\u00fcrk\u00e7ede KARA G\u00d6M\u00dcL\u00dc, Japoncada \u30b9\u30ce\u30fc\u30d0\u30a6\u30f3\u30c9 (oyun ve launcher)",
+          "G\u00fcncellemeden sonra oyun se\u00e7ti\u011fin dilde kal\u0131r; sen se\u00e7ene kadar \u0130ngilizce ba\u015flar",
+          "Kapal\u0131 beta oyuncular\u0131 i\u00e7in \u00f6zellikler geldi",
+          "Kedi Mochi art\u0131k Nihal: ger\u00e7ek bir \u00fc\u00e7 renkli kediye g\u00f6re \u00e7izildi",
+          "Skor tablosu: durum yaz\u0131s\u0131 art\u0131k isim kutusunun \u00fcst\u00fcne binmiyor"
+        ]
+      },
+      "ja": {
+        "title": "\u30ed\u30b4\u3001OG\u3001\u30cb\u30cf\u30eb",
+        "notes": [
+          "SKIXEL \u306e \u3057\u305f\u306e \u3053\u3068\u3070\u304c \u3052\u3093\u3054\u306b \u3042\u308f\u305b\u3066 \u304b\u308f\u308a\u3001\u3048\u3044\u3054\u306e SNOWBOUND \u3068 \u304a\u306a\u3058 \u30c7\u30b6\u30a4\u30f3\u306b: \u30c8\u30eb\u30b3\u3054\u306f KARA G\u00d6M\u00dcL\u00dc\u3001\u306b\u307b\u3093\u3054\u306f \u30b9\u30ce\u30fc\u30d0\u30a6\u30f3\u30c9 (\u30b2\u30fc\u30e0\u3068 \u30e9\u30f3\u30c1\u30e3\u30fc)",
+          "\u30a2\u30c3\u30d7\u30c7\u30fc\u30c8\u306e \u3042\u3068\u3082 \u3048\u3089\u3093\u3060 \u3052\u3093\u3054\u306e \u307e\u307e\u3002\u3048\u3089\u3076\u307e\u3067\u306f \u3048\u3044\u3054\u3067 \u306f\u3058\u307e\u308a\u307e\u3059",
+          "\u30af\u30ed\u30fc\u30ba\u30c9\u30d9\u30fc\u30bf\u306e \u30d7\u30ec\u30a4\u30e4\u30fc \u3080\u3051\u306e \u304d\u306e\u3046\u304c \u3068\u3046\u3058\u3087\u3046\u3057\u307e\u3057\u305f",
+          "\u30cd\u30b3\u306e \u30e2\u30c1\u306f \u30cb\u30cf\u30eb\u306b\u3002\u307b\u3093\u3082\u306e\u306e \u307f\u3051\u306d\u3053\u3092 \u30e2\u30c7\u30eb\u306b \u304b\u304d\u307e\u3057\u305f",
+          "\u30e9\u30f3\u30ad\u30f3\u30b0: \u30b9\u30c6\u30fc\u30bf\u30b9\u306e \u3082\u3058\u304c \u306a\u307e\u3048\u306e \u30e9\u30f3\u306b \u304b\u3055\u306a\u3089\u306a\u304f \u306a\u308a\u307e\u3057\u305f"
+        ]
+      }
+    },
+    {
+      "version": "0.33.0",
+      "date": "2026-11-08",
+      "title": "Levels and loadouts",
+      "notes": [
+        "Trophies climb in levels: 500 m, 1000 m, 3000 m ... and every level pays cookies, with candy and tickets on the big steps (20 chains, up to 14 levels each)",
+        "More missions: 5 at a time (and 5 daily ones) from a bigger pool",
+        "Leaderboard: tap a score to see how it was made: skier, looks, pet, gadgets, revives, version",
+        "Names on the leaderboard are unique; Kual belongs to the developer and carries a DEV badge",
+        "Notices at the side of the screen fit in Turkish and Japanese; Turkish uses 'enerji' for stamina"
+      ],
+      "tr": {
+        "title": "Seviyeler ve donan\u0131m",
+        "notes": [
+          "Kupalar seviye seviye ilerler: 500 m, 1000 m, 3000 m ... her seviye kurabiye \u00f6der, b\u00fcy\u00fck ad\u0131mlarda \u015feker ve bilet de verir (20 zincir, her biri en \u00e7ok 14 seviye)",
+          "Daha \u00e7ok g\u00f6rev: ayn\u0131 anda 5 g\u00f6rev (ve 5 g\u00fcnl\u00fck g\u00f6rev), daha geni\u015f bir havuzdan",
+          "Skor tablosu: bir skora dokun, nas\u0131l yap\u0131ld\u0131\u011f\u0131n\u0131 g\u00f6r: kayak\u00e7\u0131, g\u00f6r\u00fcn\u00fcm, evcil hayvan, aletler, canlanma say\u0131s\u0131, s\u00fcr\u00fcm",
+          "Skor tablosundaki isimler benzersiz; Kual geli\u015ftiriciye ait ve DEV rozeti ta\u015f\u0131r",
+          "Ekran\u0131n yan\u0131ndaki bildirimler T\u00fcrk\u00e7e ve Japoncada s\u0131\u011f\u0131yor; T\u00fcrk\u00e7ede dayan\u0131kl\u0131l\u0131k yerine 'enerji' kullan\u0131l\u0131yor"
+        ]
+      },
+      "ja": {
+        "title": "\u30ec\u30d9\u30eb\u3068 \u305d\u3046\u3073",
+        "notes": [
+          "\u30c8\u30ed\u30d5\u30a3\u30fc\u304c \u30ec\u30d9\u30eb\u30a2\u30c3\u30d7: 500m\u30011000m\u30013000m ... \u30ec\u30d9\u30eb\u3054\u3068\u306b \u30af\u30c3\u30ad\u30fc\u3001\u304a\u304a\u304d\u306a \u30b9\u30c6\u30c3\u30d7\u3067\u306f \u30ad\u30e3\u30f3\u30c7\u30a3\u3068 \u30c1\u30b1\u30c3\u30c8\u3082 (20\u30b7\u30ea\u30fc\u30ba\u3001\u3055\u3044\u3060\u3044 14\u30ec\u30d9\u30eb)",
+          "\u30df\u30c3\u30b7\u30e7\u30f3\u304c \u3075\u3048\u307e\u3057\u305f: 5\u3064 \u3069\u3046\u3058\u306b (\u30c7\u30a4\u30ea\u30fc\u3082 5\u3064)\u3001\u3082\u3063\u3068 \u3072\u308d\u3044 \u30d7\u30fc\u30eb\u304b\u3089",
+          "\u30e9\u30f3\u30ad\u30f3\u30b0: \u30b9\u30b3\u30a2\u3092 \u30bf\u30c3\u30d7\u3059\u308b\u3068 \u3064\u304f\u308a\u304b\u305f\u304c \u308f\u304b\u308a\u307e\u3059: \u30b9\u30ad\u30fc\u30e4\u30fc\u30fb\u304a\u3057\u3083\u308c\u30fb\u30da\u30c3\u30c8\u30fb\u30ac\u30b8\u30a7\u30c3\u30c8\u30fb\u3075\u3063\u304b\u3064\u30fb\u30d0\u30fc\u30b8\u30e7\u30f3",
+          "\u30e9\u30f3\u30ad\u30f3\u30b0\u306e \u306a\u307e\u3048\u306f 1\u4eba 1\u3064\u3002Kual \u306f \u304b\u3044\u306f\u3064\u3057\u3083 \u305b\u3093\u3088\u3046\u3067 DEV \u30d0\u30c3\u30b8\u304c \u3064\u304d\u307e\u3059",
+          "\u304c\u3081\u3093\u306e \u3088\u3053\u306e \u304a\u3057\u3089\u305b\u304c \u30c8\u30eb\u30b3\u3054\u3068 \u306b\u307b\u3093\u3054\u3067\u3082 \u306f\u307f\u3060\u3057\u307e\u305b\u3093"
+        ]
+      }
+    },
+    {
+      "version": "0.32.1",
+      "date": "2026-11-08",
+      "title": "Leaderboard live",
+      "notes": [
+        "The leaderboard is online: press Ranks on the menu, pick a name, and send your best score",
+        "Names with bad words (English, Turkish, Japanese) are removed from the leaderboard for good"
+      ],
+      "tr": {
+        "title": "Skor tablosu canl\u0131",
+        "notes": [
+          "Skor tablosu a\u00e7\u0131k: men\u00fcden S\u0131ra'ya bas, bir isim se\u00e7 ve en iyi skorunu g\u00f6nder",
+          "K\u00fcf\u00fcrl\u00fc ve k\u00f6t\u00fc kelime i\u00e7eren isimler skor tablosundan kal\u0131c\u0131 olarak \u00e7\u0131kar\u0131l\u0131r (\u0130ngilizce, T\u00fcrk\u00e7e, Japonca)"
+        ]
+      },
+      "ja": {
+        "title": "\u30e9\u30f3\u30ad\u30f3\u30b0 \u3053\u3046\u304b\u3044",
+        "notes": [
+          "\u30e9\u30f3\u30ad\u30f3\u30b0\u304c \u3072\u3089\u304d\u307e\u3057\u305f: \u30e1\u30cb\u30e5\u30fc\u306e \u9806\u4f4d\u3092 \u304a\u3057\u3066 \u306a\u307e\u3048\u3092 \u304d\u3081\u3001\u30d9\u30b9\u30c8\u30b9\u30b3\u30a2\u3092 \u304a\u304f\u308d\u3046",
+          "\u308f\u308b\u3044 \u3053\u3068\u3070\u3092 \u3075\u304f\u3080 \u306a\u307e\u3048\u306f \u30e9\u30f3\u30ad\u30f3\u30b0\u304b\u3089 \u3048\u3044\u304d\u3085\u3046\u306b \u306e\u305e\u304b\u308c\u307e\u3059 (\u3048\u3044\u3054\u30fb\u30c8\u30eb\u30b3\u3054\u30fb\u306b\u307b\u3093\u3054)"
+        ]
+      }
+    },
+    {
+      "version": "0.32.0",
+      "date": "2026-11-08",
+      "title": "Leaderboard",
+      "notes": [
+        "Leaderboard (Ranks on the menu): live boards for Endless, Daily and Weekly; one name for the whole game, scores are only sent when you press Submit (needs the online server)",
+        "Hold SPACE (or the mouse / a finger) to skip a cutscene: a stray key no longer skips it",
+        "Candy canes are worth much more: skiers, looks and pets cost far more candy (1000 cookies = 15 candy); candy-only skier prices follow the same rate",
+        "SNOWBOUND in the logo is gold now, so it never blends with SKIXEL",
+        "The game starts in English until you pick a language; the launcher follows the game's language",
+        "Buttons no longer shift when you hover them",
+        "The launcher updates itself from now on: no more downloading it again"
+      ],
+      "tr": {
+        "title": "Skor tablosu",
+        "notes": [
+          "Skor tablosu (men\u00fcde S\u0131ra): Sonsuz, G\u00fcnl\u00fck ve Haftal\u0131k i\u00e7in canl\u0131 tablolar; t\u00fcm oyun i\u00e7in tek isim, skorlar sadece G\u00f6nder'e bas\u0131nca g\u00f6nderilir (\u00e7evrimi\u00e7i sunucu gerekir)",
+          "Ara sahneleri atlamak i\u00e7in BO\u015eLUK'a (veya fareye / parma\u011fa) bas\u0131l\u0131 tut: yanl\u0131\u015fl\u0131kla bas\u0131lan bir tu\u015f art\u0131k atlatmaz",
+          "\u015eeker kam\u0131\u015f\u0131 \u00e7ok daha de\u011ferli: kayak\u00e7\u0131lar, g\u00f6r\u00fcn\u00fc\u015fler ve evcil hayvanlar \u00e7ok daha fazla \u015feker ister (1000 kurabiye = 15 \u015feker); sadece \u015fekerle kayak\u00e7\u0131 fiyatlar\u0131 da ayn\u0131 orana uyar",
+          "Logodaki SNOWBOUND art\u0131k alt\u0131n renginde, SKIXEL ile kar\u0131\u015fmaz",
+          "Oyun sen bir dil se\u00e7ene kadar \u0130ngilizce a\u00e7\u0131l\u0131r; ba\u015flat\u0131c\u0131 oyunun dilini izler",
+          "D\u00fc\u011fmeler \u00fcst\u00fcne gelince art\u0131k yerinden oynamaz",
+          "Ba\u015flat\u0131c\u0131 bundan sonra kendini g\u00fcnceller: tekrar indirmene gerek yok"
+        ]
+      },
+      "ja": {
+        "title": "\u30e9\u30f3\u30ad\u30f3\u30b0",
+        "notes": [
+          "\u30e9\u30f3\u30ad\u30f3\u30b0 (\u30e1\u30cb\u30e5\u30fc\u306e \u9806\u4f4d): \u30a8\u30f3\u30c9\u30ec\u30b9\u30fb\u30c7\u30a4\u30ea\u30fc\u30fb\u30a6\u30a3\u30fc\u30af\u30ea\u30fc\u306e \u30e9\u30a4\u30d6\u30e9\u30f3\u30ad\u30f3\u30b0\u3002\u306a\u307e\u3048\u306f \u30b2\u30fc\u30e0\u305c\u3093\u305f\u3044\u3067 1\u3064\u3001\u30b9\u30b3\u30a2\u306f\u300c\u3068\u3046\u3053\u3046\u300d\u3092 \u304a\u3057\u305f\u3068\u304d\u3060\u3051 \u304a\u304f\u3089\u308c\u307e\u3059 (\u30aa\u30f3\u30e9\u30a4\u30f3\u30b5\u30fc\u30d0\u30fc\u304c \u3072\u3064\u3088\u3046)",
+          "\u30e0\u30fc\u30d3\u30fc\u306e \u30b9\u30ad\u30c3\u30d7\u306f \u30b9\u30da\u30fc\u30b9 (\u307e\u305f\u306f \u30de\u30a6\u30b9 / \u3086\u3073) \u306e \u306a\u304c\u304a\u3057: \u307e\u3061\u304c\u3048\u3066 \u304a\u3057\u3066\u3082 \u3068\u3070\u3055\u308c\u307e\u305b\u3093",
+          "\u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u306e \u304b\u3061\u304c \u3050\u3093\u3068 \u3042\u304c\u308a\u307e\u3057\u305f: \u30b9\u30ad\u30fc\u30e4\u30fc\u30fb\u304a\u3057\u3083\u308c\u30fb\u30da\u30c3\u30c8\u306f \u305a\u3063\u3068 \u304a\u304a\u304f\u306e \u30ad\u30e3\u30f3\u30c7\u30a3\u304c \u3072\u3064\u3088\u3046 (\u30af\u30c3\u30ad\u30fc1000\u3053 = \u30ad\u30e3\u30f3\u30c7\u30a315\u3053)\u3002\u30ad\u30e3\u30f3\u30c7\u30a3\u3060\u3051\u3067 \u304b\u3046 \u30b9\u30ad\u30fc\u30e4\u30fc\u306e \u306d\u3060\u3093\u3082 \u304a\u306a\u3058 \u308f\u308a\u3042\u3044",
+          "\u30ed\u30b4\u306e SNOWBOUND \u3092 \u304d\u3093\u3044\u308d\u306b: SKIXEL \u3068 \u307e\u3056\u308a\u307e\u305b\u3093",
+          "\u3052\u3093\u3054\u3092 \u3048\u3089\u3076\u307e\u3067\u306f \u3048\u3044\u3054\u3067 \u306f\u3058\u307e\u308a\u307e\u3059\u3002\u30e9\u30f3\u30c1\u30e3\u30fc\u306f \u30b2\u30fc\u30e0\u306e \u3052\u3093\u3054\u306b \u3042\u308f\u305b\u307e\u3059",
+          "\u30dc\u30bf\u30f3\u306b \u30ab\u30fc\u30bd\u30eb\u3092 \u3042\u308f\u305b\u3066\u3082 \u3046\u3054\u304b\u306a\u304f \u306a\u308a\u307e\u3057\u305f",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc\u306f \u3053\u308c\u304b\u3089 \u3058\u3076\u3093\u3067 \u3053\u3046\u3057\u3093\u3057\u307e\u3059: \u3082\u3046 \u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u3057\u306a\u304a\u3059 \u3072\u3064\u3088\u3046\u306f \u3042\u308a\u307e\u305b\u3093"
+        ]
+      }
+    },
+    {
+      "version": "0.31.0",
+      "date": "2026-11-07",
+      "title": "Languages",
+      "notes": [
+        "Turkish and Japanese: pick the language in Settings > Game (English until you pick one)",
+        "The launcher speaks them too and shows this list in your language",
+        "Every text in the game, the shop, the cutscenes and the guide is translated"
+      ],
+      "tr": {
+        "title": "Diller",
+        "notes": [
+          "T\u00fcrk\u00e7e ve Japonca: dili Ayarlar > Oyun'dan se\u00e7 (sen se\u00e7ene kadar \u0130ngilizce)",
+          "Ba\u015flat\u0131c\u0131 da bu dilleri konu\u015fur ve bu listeyi senin dilinde g\u00f6sterir",
+          "Oyundaki, ma\u011fazadaki, ara sahnelerdeki ve rehberdeki t\u00fcm metinler \u00e7evrildi"
+        ]
+      },
+      "ja": {
+        "title": "\u3052\u3093\u3054",
+        "notes": [
+          "\u30c8\u30eb\u30b3\u3054\u3068 \u306b\u307b\u3093\u3054\u306b \u305f\u3044\u304a\u3046: \u305b\u3063\u3066\u3044 > \u30b2\u30fc\u30e0\u3067 \u3052\u3093\u3054\u3092 \u3048\u3089\u3079\u307e\u3059 (\u3048\u3089\u3076\u307e\u3067\u306f \u3048\u3044\u3054)",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc\u3082 \u304a\u306a\u3058 \u3052\u3093\u3054\u3067\u3001\u3053\u306e \u30ea\u30b9\u30c8\u3082 \u3058\u3076\u3093\u306e \u3052\u3093\u3054\u3067 \u3072\u3087\u3046\u3058",
+          "\u30b2\u30fc\u30e0\u30fb\u30b7\u30e7\u30c3\u30d7\u30fb\u30e0\u30fc\u30d3\u30fc\u30fb\u30ac\u30a4\u30c9\u306e \u3059\u3079\u3066\u306e \u30c6\u30ad\u30b9\u30c8\u3092 \u307b\u3093\u3084\u304f"
+        ]
+      }
+    },
+    {
+      "version": "0.30.5",
+      "date": "2026-11-07",
+      "title": "No more debuffs",
+      "notes": [
+        "Every skier's debuff is gone: they only have their perk and their ability now",
+        "Grandfather can do tricks like everyone else again; Russian's shield returns at its old pace"
+      ],
+      "tr": {
+        "title": "Art\u0131k kusur yok",
+        "notes": [
+          "T\u00fcm kayak\u00e7\u0131lar\u0131n kusurlar\u0131 kalkt\u0131: sadece \u00f6zellikleri ve yetenekleri var",
+          "Dede art\u0131k herkes gibi numara yapabilir; Rus'un kalkan\u0131 eski h\u0131z\u0131nda geri gelir"
+        ]
+      },
+      "ja": {
+        "title": "\u30c7\u30d0\u30d5\u306a\u3057",
+        "notes": [
+          "\u3059\u3079\u3066\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u306e \u30c7\u30d0\u30d5\u3092 \u306a\u304f\u3057\u307e\u3057\u305f: \u3068\u304f\u305b\u3044\u3068 \u306e\u3046\u308a\u3087\u304f\u3060\u3051\u3067\u3059",
+          "\u304a\u3058\u3044\u3061\u3083\u3093\u3082 \u3075\u3064\u3046\u306b \u30c8\u30ea\u30c3\u30af\u304c \u3067\u304d\u307e\u3059\u3002\u30ed\u30b7\u30a2\u3058\u3093\u306e \u30b7\u30fc\u30eb\u30c9\u3082 \u3082\u3068\u306e \u306f\u3084\u3055\u3067 \u3075\u3063\u304b\u3064"
+        ]
+      }
+    },
+    {
+      "version": "0.30.4",
+      "date": "2026-11-07",
+      "title": "Russian fix",
+      "notes": [
+        "Russian: only his shield got the debuff (it comes back much later); lane changes are 15% slower again and jumps are normal",
+        "Launcher 1.2 always fetches a fresh changelog"
+      ],
+      "tr": {
+        "title": "Rus d\u00fczeltmesi",
+        "notes": [
+          "Rus: sadece kalkan\u0131 kusurlu oldu (\u00e7ok daha ge\u00e7 geri gelir); \u015ferit de\u011fi\u015ftirme yine %15 yava\u015f, z\u0131plama normal",
+          "Ba\u015flat\u0131c\u0131 1.2 her zaman g\u00fcncel de\u011fi\u015fiklik listesini getirir"
+        ]
+      },
+      "ja": {
+        "title": "\u30ed\u30b7\u30a2\u3058\u3093 \u3057\u3085\u3046\u305b\u3044",
+        "notes": [
+          "\u30ed\u30b7\u30a2\u3058\u3093: \u30b7\u30fc\u30eb\u30c9\u3060\u3051 \u3088\u308f\u304f \u306a\u308a\u307e\u3057\u305f (\u3075\u3063\u304b\u3064\u304c \u304a\u305d\u3044)\u3002\u30ec\u30fc\u30f3\u3044\u3069\u3046\u306f \u307e\u305f 15%\u304a\u305d\u304f\u3001\u30b8\u30e3\u30f3\u30d7\u306f \u3075\u3064\u3046",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc1.2\u306f \u3044\u3064\u3082 \u3055\u3044\u3057\u3093\u306e \u3053\u3046\u3057\u3093\u308c\u304d\u3057\u3092 \u3068\u3063\u3066\u304d\u307e\u3059"
+        ]
+      }
+    },
+    {
+      "version": "0.30.3",
+      "date": "2026-11-07",
+      "title": "Fair prices",
+      "notes": [
+        "Prices now follow what an item really does (no more one big rise): looks and small perks cost little",
+        "Strong game-changers stay expensive: thermos, wax, mittens, scarf, trail mix, sled; the strongest need silver or gold tickets",
+        "Many cosmetics and trails are cheaper (trails 1000, gold parts 4000, surf board 4300)"
+      ],
+      "tr": {
+        "title": "Adil fiyatlar",
+        "notes": [
+          "Fiyatlar art\u0131k e\u015fyan\u0131n ger\u00e7ekten ne yapt\u0131\u011f\u0131na g\u00f6re: g\u00f6r\u00fcn\u00fc\u015fler ve k\u00fc\u00e7\u00fck \u00f6zellikler ucuz",
+          "Oyunu de\u011fi\u015ftiren g\u00fc\u00e7l\u00fc e\u015fyalar pahal\u0131 kald\u0131: termos, ya\u011f, eldiven, atk\u0131, kar\u0131\u015f\u0131k kuruyemi\u015f, k\u0131zak; en g\u00fc\u00e7l\u00fcleri g\u00fcm\u00fc\u015f veya alt\u0131n bilet ister",
+          "Bir\u00e7ok g\u00f6r\u00fcn\u00fc\u015f ve iz daha ucuz (izler 1000, alt\u0131n par\u00e7alar 4000, s\u00f6rf tahtas\u0131 4300)"
+        ]
+      },
+      "ja": {
+        "title": "\u3066\u304d\u305b\u3044\u304b\u304b\u304f",
+        "notes": [
+          "\u304b\u304b\u304f\u306f \u30a2\u30a4\u30c6\u30e0\u306e \u3053\u3046\u304b\u306b \u3042\u308f\u305b\u307e\u3057\u305f: \u307f\u305f\u3081\u306e \u3082\u306e\u3084 \u3061\u3044\u3055\u306a \u3068\u304f\u305b\u3044\u306f \u3084\u3059\u3044",
+          "\u30b2\u30fc\u30e0\u3092 \u304b\u3048\u308b \u3064\u3088\u3044 \u30a2\u30a4\u30c6\u30e0\u306f \u305f\u304b\u3044\u307e\u307e: \u3059\u3044\u3068\u3046\u30fb\u30ef\u30c3\u30af\u30b9\u30fb\u30df\u30c8\u30f3\u30fb\u30de\u30d5\u30e9\u30fc\u30fb\u30c8\u30ec\u30a4\u30eb\u30df\u30c3\u30af\u30b9\u30fb\u305d\u308a\u3002\u3044\u3061\u3070\u3093 \u3064\u3088\u3044\u3082\u306e\u306f \u304e\u3093\u304b \u304d\u3093\u306e \u30c1\u30b1\u30c3\u30c8\u304c \u3072\u3064\u3088\u3046",
+          "\u304a\u3057\u3083\u308c\u3068 \u3042\u3068\u306e \u304b\u304b\u304f\u3092 \u3055\u3052\u307e\u3057\u305f (\u3042\u3068 1000\u3001\u304d\u3093\u30d1\u30fc\u30c4 4000\u3001\u30b5\u30fc\u30d5\u30dc\u30fc\u30c9 4300)"
+        ]
+      }
+    },
+    {
+      "version": "0.30.2",
+      "date": "2026-11-07",
+      "title": "Russian and Grandfather",
+      "notes": [
+        "Grandfather: two tricks off ramps and cliffs, the third is his signature move, three at most"
+      ],
+      "tr": {
+        "title": "Dede ve Rus",
+        "notes": [
+          "Dede: rampa ve u\u00e7urumlardan iki numara, \u00fc\u00e7\u00fcnc\u00fcs\u00fc imza hareketi, en fazla \u00fc\u00e7"
+        ]
+      },
+      "ja": {
+        "title": "\u304a\u3058\u3044\u3061\u3083\u3093\u3068 \u30ed\u30b7\u30a2\u3058\u3093",
+        "notes": [
+          "\u304a\u3058\u3044\u3061\u3083\u3093: \u30b8\u30e3\u30f3\u30d7\u3060\u3044\u3068 \u304c\u3051\u3067 \u30c8\u30ea\u30c3\u30af2\u304b\u3044\u30013\u304b\u3044\u3081\u306f \u30b7\u30b0\u30cd\u30c1\u30e3\u30fc\u3002\u3055\u3044\u3060\u3044 3\u304b\u3044"
+        ]
+      }
+    },
+    {
+      "version": "0.30.1",
+      "date": "2026-11-07",
+      "title": "Candy canes",
+      "notes": [
+        "Every skier can be bought with candy canes alone (no cookies), or with cookies + candy as before",
+        "Story skiers (Penguin, Otter, ...) are only met on their mountain; you still buy them in SKIERS",
+        "The game writes a small economy_log.csv (one line per run) so prices can follow real play",
+        "Debug check for buttons and text that do not fit (--uicheck)"
+      ],
+      "tr": {
+        "title": "\u015eeker kam\u0131\u015flar\u0131",
+        "notes": [
+          "Her kayak\u00e7\u0131 sadece \u015feker kam\u0131\u015f\u0131yla (kurabiyesiz) ya da kurabiye + \u015fekerle sat\u0131n al\u0131nabilir",
+          "Hikaye kayak\u00e7\u0131lar\u0131 (Penguen, Su Samuru...) sadece kendi da\u011f\u0131nda tan\u0131\u015f\u0131l\u0131r; yine KAYAK\u00c7ILAR'dan sat\u0131n al\u0131rs\u0131n",
+          "Oyun, fiyatlar\u0131n ger\u00e7ek oyuna uymas\u0131 i\u00e7in her ko\u015fuyu economy_log.csv dosyas\u0131na yazar",
+          "S\u0131\u011fmayan d\u00fc\u011fme ve yaz\u0131lar\u0131 bulan hata ay\u0131klama kontrol\u00fc (--uicheck)"
+        ]
+      },
+      "ja": {
+        "title": "\u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3",
+        "notes": [
+          "\u3059\u3079\u3066\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u3092 \u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u3060\u3051 (\u30af\u30c3\u30ad\u30fc\u306a\u3057) \u3067\u3082\u3001\u30af\u30c3\u30ad\u30fc+\u30ad\u30e3\u30f3\u30c7\u30a3\u3067\u3082 \u304b\u3048\u307e\u3059",
+          "\u30b9\u30c8\u30fc\u30ea\u30fc\u306e \u30b9\u30ad\u30fc\u30e4\u30fc (\u30da\u30f3\u30ae\u30f3\u30fb\u30ab\u30ef\u30a6\u30bd\u306a\u3069) \u306f \u305d\u306e\u5c71\u3067 \u3067\u3042\u3046\u3060\u3051\u3002\u304b\u3046\u306e\u306f \u30b9\u30ad\u30fc\u30e4\u30fc\u304c\u3081\u3093\u3067",
+          "\u30b2\u30fc\u30e0\u306f \u304b\u304b\u304f\u3092 \u3058\u3063\u3055\u3044\u306e \u30d7\u30ec\u30a4\u306b \u3042\u308f\u305b\u308b\u305f\u3081\u3001\u307e\u3044\u304b\u3044 economy_log.csv \u306b \u304d\u308d\u304f\u3057\u307e\u3059",
+          "\u306f\u307f\u3060\u3059 \u30dc\u30bf\u30f3\u3068 \u3082\u3058\u3092 \u307f\u3064\u3051\u308b \u30c7\u30d0\u30c3\u30b0\u30c1\u30a7\u30c3\u30af (--uicheck)"
+        ]
+      }
+    },
+    {
+      "version": "0.30.0",
+      "date": "2026-11-07",
+      "title": "Open Beta",
+      "notes": [
+        "Open beta!",
+        "4 new skiers: Flamingo, Dachshund, Kangaroo, Octopus Diver (own boards, own perks and abilities)",
+        "Soft new music that stays behind the sound effects",
+        "Tickets in bronze, silver and gold: far mountains pay better, some items cost tickets",
+        "Skiers cost cookies and candy; upgrades and game-changing items cost much more",
+        "Revive with candy only in Endless; Mochi revives once per run",
+        "Own pair of skis for Penguin, Gingerbread, Yeti, King Cookie; Snowman rides his saucer",
+        "Tricks: press up again in the air and hold; moves change with what you jump",
+        "Jumping a snowball from behind gives stamina; conveyors push; thin ice cracks and breaks",
+        "Rock rows never wall off the whole road"
+      ],
+      "tr": {
+        "title": "A\u00e7\u0131k Beta",
+        "notes": [
+          "A\u00e7\u0131k beta!",
+          "4 yeni kayak\u00e7\u0131: Flamingo, Sosis K\u00f6pek, Kanguru, Ahtapot Dalg\u0131\u00e7 (kendi tahtalar\u0131, \u00f6zellikleri ve yetenekleri)",
+          "Efektlerin arkas\u0131nda kalan yumu\u015fak yeni m\u00fczik",
+          "Bronz, g\u00fcm\u00fc\u015f ve alt\u0131n biletler: uzak da\u011flar daha iyi \u00f6der, baz\u0131 e\u015fyalar bilet ister",
+          "Kayak\u00e7\u0131lar kurabiye ve \u015fekerle sat\u0131n al\u0131n\u0131r; geli\u015ftirmeler ve oyunu de\u011fi\u015ftiren e\u015fyalar \u00e7ok daha pahal\u0131",
+          "\u015eeker ile canlanma sadece Sonsuz'da; Mochi ko\u015fu ba\u015f\u0131na bir kez canland\u0131r\u0131r",
+          "Penguen, Zencefilli Kurabiye, Yeti ve Kral Kurabiye'ye kendi kayak \u00e7ifti; Kardan Adam k\u0131za\u011f\u0131nda",
+          "Numaralar: havada yukar\u0131ya tekrar bas ve bas\u0131l\u0131 tut; hareketler atlad\u0131\u011f\u0131n \u015feye g\u00f6re de\u011fi\u015fir",
+          "Arkadan kar topunun \u00fcst\u00fcnden atlamak enerji verir; bantlar iter; ince buz \u00e7atlar ve k\u0131r\u0131l\u0131r",
+          "Ta\u015f s\u0131ralar\u0131 yolu asla tamamen kapatmaz"
+        ]
+      },
+      "ja": {
+        "title": "\u30aa\u30fc\u30d7\u30f3\u30d9\u30fc\u30bf",
+        "notes": [
+          "\u30aa\u30fc\u30d7\u30f3\u30d9\u30fc\u30bf \u304b\u3044\u3057!",
+          "\u3042\u305f\u3089\u3057\u3044 \u30b9\u30ad\u30fc\u30e4\u30fc 4\u306b\u3093: \u30d5\u30e9\u30df\u30f3\u30b4\u30fb\u30c0\u30c3\u30af\u30b9\u30d5\u30f3\u30c8\u30fb\u30ab\u30f3\u30ac\u30eb\u30fc\u30fb\u30bf\u30b3\u30c0\u30a4\u30d0\u30fc (\u3058\u3076\u3093\u306e \u30dc\u30fc\u30c9\u30fb\u3068\u304f\u305b\u3044\u30fb\u306e\u3046\u308a\u3087\u304f\u3064\u304d)",
+          "\u3053\u3046\u304b\u304a\u3093\u306e \u3046\u3057\u308d\u306b \u304b\u304f\u308c\u308b \u3084\u308f\u3089\u304b\u3044 \u3042\u305f\u3089\u3057\u3044 \u304a\u3093\u304c\u304f",
+          "\u30d6\u30ed\u30f3\u30ba\u30fb\u304e\u3093\u30fb\u304d\u3093\u306e \u30c1\u30b1\u30c3\u30c8: \u3068\u304a\u3044 \u5c71\u307b\u3069 \u3044\u3044\u3082\u306e\u304c \u3082\u3089\u3048\u3066\u3001\u30c1\u30b1\u30c3\u30c8\u3067 \u304b\u3048\u308b \u30a2\u30a4\u30c6\u30e0\u3082",
+          "\u30b9\u30ad\u30fc\u30e4\u30fc\u306f \u30af\u30c3\u30ad\u30fc\u3068 \u30ad\u30e3\u30f3\u30c7\u30a3\u3067 \u304b\u3044\u307e\u3059\u3002\u304d\u3087\u3046\u304b\u3068 \u30b2\u30fc\u30e0\u3092 \u304b\u3048\u308b \u30a2\u30a4\u30c6\u30e0\u306f \u305a\u3063\u3068 \u305f\u304b\u304f",
+          "\u30ad\u30e3\u30f3\u30c7\u30a3\u3067\u306e \u3075\u3063\u304b\u3064\u306f \u30a8\u30f3\u30c9\u30ec\u30b9\u3060\u3051\u3002\u30e2\u30c1\u306f 1\u304b\u3044\u306e \u30e9\u30f3\u3067 1\u304b\u3044",
+          "\u30da\u30f3\u30ae\u30f3\u30fb\u30b8\u30f3\u30b8\u30e3\u30fc\u30d6\u30ec\u30c3\u30c9\u30fb\u30a4\u30a8\u30c6\u30a3\u30fb\u30ad\u30f3\u30b0\u30af\u30c3\u30ad\u30fc\u306b \u3058\u3076\u3093\u306e \u30b9\u30ad\u30fc\u3002\u3086\u304d\u3060\u308b\u307e\u306f \u304a\u3055\u3089\u306b \u306e\u308b",
+          "\u30c8\u30ea\u30c3\u30af: \u304f\u3046\u3061\u3085\u3046\u3067 \u3082\u3046\u3044\u3061\u3069 \u3046\u3048\u3092 \u304a\u3057\u3066 \u30db\u30fc\u30eb\u30c9\u3002\u30b8\u30e3\u30f3\u30d7\u3057\u305f \u3082\u306e\u306b \u3088\u3063\u3066 \u3046\u3054\u304d\u304c \u304b\u308f\u308b",
+          "\u3046\u3057\u308d\u304b\u3089\u306e \u3086\u304d\u3060\u307e\u3092 \u3068\u3073\u3053\u3048\u308b\u3068 \u30b9\u30bf\u30df\u30ca\u3002\u30d9\u30eb\u30c8\u30b3\u30f3\u30d9\u30a2\u306f \u304a\u3059\u3002\u3046\u3059\u3044 \u3053\u304a\u308a\u306f \u308f\u308c\u308b",
+          "\u3044\u308f\u306e \u306a\u3089\u3073\u304c \u307f\u3061\u3092 \u305c\u3093\u3076 \u3075\u3055\u3050\u3053\u3068\u306f \u3042\u308a\u307e\u305b\u3093"
+        ]
+      }
+    },
+    {
+      "version": "0.29.0",
+      "date": "2026-11-06",
+      "title": "Save slots",
+      "notes": [
+        "3 save slots",
+        "Boards fit every skier",
+        "Calmer aurora",
+        "Pets leave your tracks"
+      ],
+      "tr": {
+        "title": "Kay\u0131t yuvalar\u0131",
+        "notes": [
+          "3 kay\u0131t yuvas\u0131",
+          "Tahtalar her kayak\u00e7\u0131ya uyar",
+          "Daha sakin aurora",
+          "Evcil hayvanlar senin izlerini b\u0131rak\u0131r"
+        ]
+      },
+      "ja": {
+        "title": "\u30bb\u30fc\u30d6\u30b9\u30ed\u30c3\u30c8",
+        "notes": [
+          "\u30bb\u30fc\u30d6\u30b9\u30ed\u30c3\u30c8 3\u3064",
+          "\u30dc\u30fc\u30c9\u304c \u3069\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u306b\u3082 \u3074\u3063\u305f\u308a",
+          "\u304a\u3060\u3084\u304b\u306a \u30aa\u30fc\u30ed\u30e9",
+          "\u30da\u30c3\u30c8\u3082 \u3042\u3068\u3092 \u306e\u3053\u3057\u307e\u3059"
+        ]
+      }
+    }
+  ],
+  "launcher": {
+    "version": "1.5.0",
+    "platforms": {
+      "windows": {
+        "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-Windows.exe",
+        "sha256": "0933a885fe1889e8a8c3be4990e7490dd0f45b832c451dfa50b67724b2494cc9",
+        "size": 84797392
+      },
+      "linux": {
+        "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-Linux.x86_64",
+        "sha256": "9f68e550e13594177b979c0d8ac3d80b58731a47c6432a8961cd47ec84892341",
+        "size": 66657200
+      },
+      "macos": {
+        "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-macOS.zip",
+        "sha256": "1f74bc16dd4e53f0b2b60baab30ef94920a5da54fa5ef3ea1b4e47b270a1948d",
+        "size": 52492869
+      }
+    }
+  },
+  "platforms": {
+    "windows": {
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.36.1.zip",
+      "sha256": "7d5d8fe0746bc2b028541422e14f7b919c7c7359b80be99356a85ebe52f8d5a7",
+      "exe": "SkixelSnowbound.exe",
+      "size": 67375514
+    },
+    "linux": {
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.36.1.zip",
+      "sha256": "a002dfc1e0e9adf6155cf2ce62ed14930d19fbbdb25a2edd8936e8279d24d0cb",
+      "exe": "SkixelSnowbound.x86_64",
+      "size": 61349171
+    },
+    "macos": {
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.36.1.zip",
+      "sha256": "8a2b37fd5d6b4caa00c8fb78d665c7eb1e4dc866c10d33c6e70f69ac58ba3456",
+      "exe": "Skixel RELOADED.app",
+      "size": 89111609
+    }
+  }
+}
