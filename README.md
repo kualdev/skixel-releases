@@ -1,6 +1,6 @@
 # Skixel SNOWBOUND
 
-Latest game / Son sürüm: 0.36.2
+Latest game / Son sürüm: 0.37.0
 
 ## Download the launcher (one click)
 

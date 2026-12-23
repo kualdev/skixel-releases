@@ -1,7 +1,45 @@
 {
-  "version": "0.36.2",
-  "notes": "Hotfix",
+  "version": "0.37.0",
+  "notes": "Everybody takes a turn",
   "history": [
+    {
+      "version": "0.37.0",
+      "date": "2026-12-23",
+      "title": "Everybody takes a turn",
+      "notes": [
+        "The stove: skiers who sit out a run get warm. They start with stamina, do not freeze at first and earn more cookies",
+        "Side ways: two on every mountain, seven kinds. The sign shows who may pass. The pot grows up to x3, one hit and it is gone",
+        "The hut half way down: another skier takes over and keeps half of the perk of the one before",
+        "More cookies: what you pick up counts twice at the finish, and finishing a mountain again pays more",
+        "Pockets are cheaper: 25K, 75K and 180K",
+        "Russian: the shield takes longer to come back, and Bear Hug lasts 5 seconds",
+        "New trophy: Pathfinder"
+      ],
+      "tr": {
+        "title": "Herkese s\u0131ra gelsin",
+        "notes": [
+          "Soba: ko\u015fuya \u00e7\u0131kmayan karakterler \u0131s\u0131n\u0131yor. Staminayla ba\u015fl\u0131yor, bir s\u00fcre donmuyor ve daha \u00e7ok kurabiye kazan\u0131yorlar",
+          "Yan yollar: her da\u011fda iki tane, toplam yedi \u00e7e\u015fit. Kimin ge\u00e7ebildi\u011fi tabelada. Kavanoz x3'e kadar b\u00fcy\u00fcyor, bir \u00e7arpmada gidiyor",
+          "Da\u011f\u0131n yar\u0131s\u0131ndaki kul\u00fcbe: ba\u015fka bir karakter devral\u0131yor, \u00f6ncekinin \u00f6zelli\u011fi yar\u0131 g\u00fc\u00e7le kal\u0131yor",
+          "Daha \u00e7ok kurabiye: toplad\u0131klar\u0131n biti\u015fte iki kat say\u0131l\u0131yor, da\u011f\u0131 yeniden bitirmek daha \u00e7ok kazand\u0131r\u0131yor",
+          "Cepler ucuzlad\u0131: 25K, 75K ve 180K",
+          "Rus: kalkan\u0131n d\u00f6nmesi daha uzun s\u00fcr\u00fcyor, Ay\u0131 Kuca\u011f\u0131 5 saniye",
+          "Yeni kupa: Yol bulan"
+        ]
+      },
+      "ja": {
+        "title": "\u307f\u3093\u306a\u306e \u3067\u3070\u3093",
+        "notes": [
+          "\u30b9\u30c8\u30fc\u30d6\uff1a\u3084\u3059\u3093\u3060 \u30b9\u30ad\u30fc\u30e4\u30fc\u306f \u3042\u305f\u305f\u307e\u308b\u3002\u30b9\u30bf\u30df\u30ca\u3064\u304d\u3067 \u306f\u3058\u307e\u308a\u3001\u3057\u3070\u3089\u304f \u3053\u304a\u3089\u305a\u3001\u30af\u30c3\u30ad\u30fc\u3082 \u3075\u3048\u308b",
+          "\u306c\u3051\u307f\u3061\uff1a\u3069\u306e \u3084\u307e\u306b\u3082 2\u3064\u3001\u305c\u3093\u3076\u3067 7\u3057\u3085\u308b\u3044\u3002\u3068\u304a\u308c\u308b \u30b9\u30ad\u30fc\u30e4\u30fc\u306f \u304b\u3093\u3070\u3093\u306b\u3002\u30dd\u30c3\u30c8\u306f x3\u307e\u3067\u3001\u3076\u3064\u304b\u308b\u3068 \u306a\u304f\u306a\u308b",
+          "\u3068\u3061\u3085\u3046\u306e \u3053\u3084\uff1a\u3079\u3064\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u306b \u3053\u3046\u305f\u3044\u3002\u307e\u3048\u306e \u3068\u304f\u304e\u306f \u306f\u3093\u3076\u3093 \u306e\u3053\u308b",
+          "\u30af\u30c3\u30ad\u30fc\u304c \u3075\u3048\u305f\uff1a\u3072\u308d\u3063\u305f \u3076\u3093\u306f \u30b4\u30fc\u30eb\u3067 2\u3070\u3044\u30012\u304b\u3044\u3081\u304b\u3089\u306e \u30af\u30ea\u30a2\u3082 \u304a\u304a\u304f \u3082\u3089\u3048\u308b",
+          "\u30dd\u30b1\u30c3\u30c8\u304c \u3084\u3059\u304f \u306a\u3063\u305f\uff1a25K\u300175K\u3001180K",
+          "\u30ed\u30b7\u30a2\u3058\u3093\uff1a\u30b7\u30fc\u30eb\u30c9\u304c \u3082\u3069\u308b\u307e\u3067 \u306a\u304c\u304f \u306a\u308a\u3001\u30d9\u30a2\u30cf\u30b0\u306f 5\u3073\u3087\u3046",
+          "\u3042\u305f\u3089\u3057\u3044 \u30c8\u30ed\u30d5\u30a3\u30fc\uff1a\u307f\u3061\u3055\u304c\u3057"
+        ]
+      }
+    },
     {
       "version": "0.36.2",
       "date": "2026-12-22",
@@ -716,22 +754,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.36.2.zip",
-      "sha256": "7064d48f82ad6ba227dc6ab7db98667fedee621e62b24da386807c92a24e8c79",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.37.0.zip",
+      "sha256": "12100ab0c26b5776054cdea6d1d7fd6c41f03792990ad3b9eaa5e008a4d99277",
       "exe": "SkixelSnowbound.exe",
-      "size": 67377228
+      "size": 67435520
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.36.2.zip",
-      "sha256": "0aef4f8bfc6ea020f2684758574af5b8781e9bdf71cdc12c4a88b74c2a07e12a",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.37.0.zip",
+      "sha256": "ae9863dd22d3171306786262b59c043e274903b785d947a16f886be1fae60e2b",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 61350650
+      "size": 61405766
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.36.2.zip",
-      "sha256": "f5f6cd69fb511ad8adb05d1e4fe2bfa92692b425eb05f96a70a131fbab9118ee",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.37.0.zip",
+      "sha256": "b87d19325871ef94c30e916ff026ac2388add459728cb58093dfab875ecc485a",
       "exe": "Skixel RELOADED.app",
-      "size": 89113189
+      "size": 89169828
     }
   }
 }
