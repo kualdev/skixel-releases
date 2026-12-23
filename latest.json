@@ -1,7 +1,42 @@
 {
-  "version": "0.37.0",
-  "notes": "Everybody takes a turn",
+  "version": "0.38.0",
+  "notes": "Head over heels",
   "history": [
+    {
+      "version": "0.38.0",
+      "date": "2026-12-23",
+      "title": "Head over heels",
+      "notes": [
+        "Head to head: come down on a snowman, a skier, a car or a seal and you bounce up again. The more bounces before you touch the snow, the bigger the prize",
+        "Runaway rides: jump on a reindeer, a snowmobile or a dog sled. Jump again to get off",
+        "The chairlift is new: ski on top of three cables, over masts and gaps. The pot grows up to x3, Down jumps off with it",
+        "Boss fights: bounce on three of the boss's shots and you land on its head",
+        "Spring boots pull up everything that lies on the snow below you",
+        "New trophies: Head hopper and Stowaway"
+      ],
+      "tr": {
+        "title": "Kafadan kafaya",
+        "notes": [
+          "Kafadan kafaya: kardan adam\u0131n, kayak\u00e7\u0131n\u0131n, araban\u0131n ya da fokun tepesine inersen yeniden havalan\u0131yorsun. Yere de\u011fmeden ne kadar \u00e7ok sekersen \u00f6d\u00fcl o kadar b\u00fcy\u00fck",
+          "Ka\u00e7ak binekler: ren geyi\u011finin, kar motorunun ya da k\u00f6pekli k\u0131za\u011f\u0131n \u00fcst\u00fcne atla. Yeniden z\u0131play\u0131nca inersin",
+          "Telesiyej ba\u015ftan yap\u0131ld\u0131: \u00fc\u00e7 telin \u00fcst\u00fcnde kay\u0131yor, direklerin ve kopuk yerlerin \u00fcst\u00fcnden atl\u0131yorsun. Kavanoz x3'e kadar b\u00fcy\u00fcyor, a\u015fa\u011f\u0131 tu\u015fuyla al\u0131p iniyorsun",
+          "Boss sava\u015flar\u0131: boss'un \u00fc\u00e7 at\u0131\u015f\u0131n\u0131n \u00fcst\u00fcnde sekersen kafas\u0131na iniyorsun",
+          "Yayl\u0131 Bot, alt\u0131nda kalan her \u015feyi yukar\u0131 \u00e7ekiyor",
+          "Yeni kupalar: Kafa hoplatan ve Ka\u00e7ak yolcu"
+        ]
+      },
+      "ja": {
+        "title": "\u3042\u305f\u307e\u304b\u3089 \u3042\u305f\u307e\u3078",
+        "notes": [
+          "\u3042\u305f\u307e\u30b8\u30e3\u30f3\u30d7\uff1a\u3086\u304d\u3060\u308b\u307e\u3001\u30b9\u30ad\u30fc\u30e4\u30fc\u3001\u304f\u308b\u307e\u3001\u30a2\u30b6\u30e9\u30b7\u306e \u3046\u3048\u306b \u304a\u308a\u308b\u3068 \u307e\u305f \u306f\u306d\u308b\u3002\u3086\u304d\u306b \u3064\u304f\u307e\u3067 \u306f\u306d\u308b\u307b\u3069 \u3054\u307b\u3046\u3073\u304c \u3075\u3048\u308b",
+          "\u306b\u3052\u305f \u306e\u308a\u3082\u306e\uff1a\u30c8\u30ca\u30ab\u30a4\u3001\u30b9\u30ce\u30fc\u30e2\u30fc\u30d3\u30eb\u3001\u3044\u306c\u305e\u308a\u306b \u3068\u3073\u306e\u308c\u308b\u3002\u3082\u3046\u3044\u3061\u3069 \u30b8\u30e3\u30f3\u30d7\u3067 \u304a\u308a\u308b",
+          "\u30ea\u30d5\u30c8\u304c \u3042\u305f\u3089\u3057\u304f \u306a\u3063\u305f\uff1a3\u307c\u3093\u306e \u30b1\u30fc\u30d6\u30eb\u306e \u3046\u3048\u3092 \u3059\u3079\u308b\u3002\u30dd\u30c3\u30c8\u306f x3\u307e\u3067\u3001\u3057\u305f\u3067 \u3082\u3063\u3066 \u304a\u308a\u308b",
+          "\u30dc\u30b9\u305b\u3093\uff1a\u30dc\u30b9\u306e \u305f\u307e\u3067 3\u304b\u3044 \u306f\u306d\u308b\u3068 \u3042\u305f\u307e\u306e \u3046\u3048\u306b \u304a\u308a\u308b",
+          "\u30d0\u30cd\u30d6\u30fc\u30c4\u304c \u3086\u304d\u306e \u3046\u3048\u306e \u3082\u306e\u3092 \u3072\u304d\u3088\u305b\u308b",
+          "\u3042\u305f\u3089\u3057\u3044 \u30c8\u30ed\u30d5\u30a3\u30fc\uff1a\u3042\u305f\u307e\u30b8\u30e3\u30f3\u30d1\u30fc\u3001\u305f\u3060\u306e\u308a \u304d\u3083\u304f"
+        ]
+      }
+    },
     {
       "version": "0.37.0",
       "date": "2026-12-23",
@@ -754,22 +789,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.37.0.zip",
-      "sha256": "12100ab0c26b5776054cdea6d1d7fd6c41f03792990ad3b9eaa5e008a4d99277",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.38.0.zip",
+      "sha256": "e90cf134118477cae41b055c222e16716a51c33af09e50803f94437092f29473",
       "exe": "SkixelSnowbound.exe",
-      "size": 67435520
+      "size": 67481166
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.37.0.zip",
-      "sha256": "ae9863dd22d3171306786262b59c043e274903b785d947a16f886be1fae60e2b",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.38.0.zip",
+      "sha256": "5be73d4db8124b8841ef25da3e5b68c8169fa32d15ad033f5166603e93e29490",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 61405766
+      "size": 61451296
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.37.0.zip",
-      "sha256": "b87d19325871ef94c30e916ff026ac2388add459728cb58093dfab875ecc485a",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.38.0.zip",
+      "sha256": "428525ea3334b769dd4e8d79382b2f54428c71ef620861d3d5a26a62d582e265",
       "exe": "Skixel RELOADED.app",
-      "size": 89169828
+      "size": 89214765
     }
   }
 }
