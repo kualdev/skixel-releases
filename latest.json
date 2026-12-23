@@ -1,7 +1,54 @@
 {
-  "version": "0.39.0",
-  "notes": "Three, two, one",
+  "version": "0.40.0",
+  "notes": "The Big Descent",
   "history": [
+    {
+      "version": "0.40.0",
+      "date": "2026-12-23",
+      "title": "The Big Descent",
+      "notes": [
+        "New way to play: The Big Descent. Three mountains in one run, and your gear is your life: poles, then a ski, then it is over",
+        "After every mountain you ski straight into a camp: walk around, warm up, trade coal for things and choose the next mountain yourself",
+        "Ten things you only find on the descent. They change how you ski and are gone when the run ends",
+        "The Big Bad Snowman and the Walrus King have six attacks each and never do the same one twice in a row",
+        "New gauges: a stove that burns hotter the more boost you have, a clear bar for the way down, a porthole for your ability",
+        "Rockets are three shots now: the ability key fires one down your lane and you fly after it",
+        "Three little shields go round you instead of a bubble",
+        "Rivers have a bridge now, so nobody mixes them up with the sinking floes",
+        "Jumping onto a snowman's head no longer ends in a crash when you are a little late",
+        "The village is full of people, and they have things to tell you"
+      ],
+      "tr": {
+        "title": "B\u00fcy\u00fck \u0130ni\u015f",
+        "notes": [
+          "Yeni oynan\u0131\u015f: B\u00fcy\u00fck \u0130ni\u015f. Tek ko\u015fuda \u00fc\u00e7 da\u011f, ekipman\u0131n da can\u0131n: \u00f6nce batonlar, sonra bir kayak, sonra ko\u015fu biter",
+          "Her da\u011fdan sonra durmadan kampa kay\u0131yorsun: dola\u015f, \u0131s\u0131n, k\u00f6m\u00fcrle e\u015fya al, s\u0131radaki da\u011f\u0131 kendin se\u00e7",
+          "Yaln\u0131zca ini\u015fte bulunan on e\u015fya. Kay\u0131\u015f\u0131n\u0131 de\u011fi\u015ftiriyorlar, ko\u015fu bitince gidiyorlar",
+          "Koca K\u00f6t\u00fc Kardan Adam ile Mors Kral'\u0131n art\u0131k alt\u0131\u015far sald\u0131r\u0131s\u0131 var ve ayn\u0131s\u0131n\u0131 \u00fcst \u00fcste yapm\u0131yorlar",
+          "Yeni g\u00f6stergeler: boost artt\u0131k\u00e7a harlanan bir soba, yolu net g\u00f6steren bir \u00e7ubuk ve \u00f6zelli\u011fin i\u00e7in yuvarlak bir pencere",
+          "Roket art\u0131k \u00fc\u00e7 at\u0131\u015f: \u00f6zellik tu\u015fu \u015feridine bir roket yolluyor, sen de pe\u015finden u\u00e7uyorsun",
+          "Baloncuk yerine \u00e7evrende \u00fc\u00e7 k\u00fc\u00e7\u00fck kalkan d\u00f6n\u00fcyor",
+          "Nehirlerde art\u0131k k\u00f6pr\u00fc var, batan buzlarla kar\u0131\u015fm\u0131yor",
+          "Kardan adam\u0131n kafas\u0131na biraz ge\u00e7 z\u0131play\u0131nca art\u0131k kaza olmuyor",
+          "K\u00f6y kalabal\u0131kla\u015ft\u0131, herkesin s\u00f6yleyecek bir \u015feyi var"
+        ]
+      },
+      "ja": {
+        "title": "\u3044\u3063\u304d\u306b \u304f\u3060\u308c\uff01",
+        "notes": [
+          "\u3042\u305f\u3089\u3057\u3044 \u3042\u305d\u3073\u304b\u305f\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\uff01\u300d\u3084\u307e\uff13\u3064\u3092 \u3044\u3063\u304d\u306b \u3059\u3079\u308b\u3002\u3069\u3046\u3050\u304c \u3044\u306e\u3061\u306e \u304b\u308f\u308a",
+          "\u3084\u307e\u306e \u3042\u3068\u306f \u305d\u306e\u307e\u307e \u30ad\u30e3\u30f3\u30d7\u3078\uff1a\u3042\u308b\u3044\u3066\u3001\u3042\u305f\u305f\u307e\u3063\u3066\u3001\u305b\u304d\u305f\u3093\u3067 \u304b\u3044\u3082\u306e\u3002\u3064\u304e\u306e \u3084\u307e\u306f \u3058\u3076\u3093\u3067 \u3048\u3089\u3076",
+          "\u3053\u306e \u30e2\u30fc\u30c9\u3060\u3051\u306e \u3069\u3046\u3050\u304c 10\u3053\u3002\u30e9\u30f3\u304c \u304a\u308f\u308b\u3068 \u306a\u304f\u306a\u308b",
+          "\u3086\u304d\u3060\u308b\u307e\u3068 \u30bb\u30a4\u30a6\u30c1\u306e \u3053\u3046\u3052\u304d\u304c 6\u3064\u305a\u3064\u306b\u3002\u304a\u306a\u3058 \u3082\u306e\u306f \u3064\u3065\u304b\u306a\u3044",
+          "\u3042\u305f\u3089\u3057\u3044 \u30b2\u30fc\u30b8\uff1a\u30d6\u30fc\u30b9\u30c8\u3067 \u3082\u3048\u308b \u30b9\u30c8\u30fc\u30d6\u3001\u308f\u304b\u308a\u3084\u3059\u3044 \u307f\u3061\u306e \u30d0\u30fc\u3001\u307e\u308b\u3044 \u307e\u3069\u306e \u30b9\u30ad\u30eb",
+          "\u30ed\u30b1\u30c3\u30c8\u306f 3\u3071\u3064\u306b\uff1a\u30b9\u30ad\u30eb\u30ad\u30fc\u3067 \u30ec\u30fc\u30f3\u306b \u3046\u3063\u3066\u3001\u3042\u3068\u3092 \u304a\u3044\u304b\u3051\u3066 \u3068\u3076",
+          "\u30d0\u30d6\u30eb\u306e \u304b\u308f\u308a\u306b \u3061\u3044\u3055\u306a \u305f\u3066\u304c 3\u3064 \u307e\u308f\u308b",
+          "\u304b\u308f\u306b \u306f\u3057\u304c \u3067\u304d\u305f\u3002\u3057\u305a\u3080 \u3053\u304a\u308a\u3068 \u307e\u3061\u304c\u3048\u306a\u3044",
+          "\u3086\u304d\u3060\u308b\u307e\u306e \u3042\u305f\u307e\u306b \u3059\u3053\u3057 \u304a\u304f\u308c\u3066 \u3068\u3093\u3067\u3082 \u3053\u308d\u3070\u306a\u3044",
+          "\u3080\u3089\u306b \u3072\u3068\u304c \u3075\u3048\u305f\u3002\u306f\u306a\u3057\u3082 \u304d\u3051\u308b"
+        ]
+      }
+    },
     {
       "version": "0.39.0",
       "date": "2026-12-23",
@@ -830,22 +877,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.39.0.zip",
-      "sha256": "95dd3595da76f1013b9e1c3920805a73c3e66d51209688fb8b73f3e394f0b769",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.40.0.zip",
+      "sha256": "b885743da165a4c3cf36b0b98af41540fea1d7780fbead5b2f515b17afb0c9f3",
       "exe": "SkixelSnowbound.exe",
-      "size": 67524520
+      "size": 67639650
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.39.0.zip",
-      "sha256": "b7643a792c38b3cbceff37721772330ec36a69751ad34bd8f34a4721057f57d5",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.40.0.zip",
+      "sha256": "c5beb26986b6c6ae1e28350975dffb9f741fa81170a3139ab66ca30be042273c",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 61493658
+      "size": 61608877
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.39.0.zip",
-      "sha256": "4c2c591731dfed8c4f01f7d4fff2d9abb185631e79eca909401138636cca4bb7",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.40.0.zip",
+      "sha256": "7d121df2f938c747a1ad162996ecdae7b70a6748a2c6c9afc921dfc250ea7173",
       "exe": "Skixel RELOADED.app",
-      "size": 89257305
+      "size": 89372149
     }
   }
 }
