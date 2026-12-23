@@ -1,7 +1,75 @@
 {
-  "version": "0.41.0",
-  "notes": "Somebody Lives Here",
+  "version": "0.42.0",
+  "notes": "The Long Way Down",
   "history": [
+    {
+      "version": "0.42.0",
+      "date": "2026-12-24",
+      "title": "The Long Way Down",
+      "notes": [
+        "The Big Descent is seven mountains now. You choose the order. The mountains do not mind",
+        "There is no finish line any more. The slope simply becomes a camp",
+        "No two camps look alike. One of them is made of sugar. Do not lean on it",
+        "What you bought in the village stays in the village",
+        "There is a forge now. It eats burnt cookies and nothing else",
+        "Take a whole mountain without a fall. Something burnt will be waiting",
+        "37 finds. Some of them are cursed. The trader calls them special",
+        "The trader talks. He knows a shorter way. You cannot afford it",
+        "Somebody sits in the camps under a cloth. Somebody else is in the ice",
+        "A raccoon has been seen with coal that was not his",
+        "What you lose in a fall is really gone. Skiing on one ski leaves one line",
+        "Bosses may now be understood. Not all of them wanted this",
+        "Rockets wait until you ask them",
+        "Pets are hungry after a descent. The bowl is by the house",
+        "Sugar falls off by itself. Eventually",
+        "The picture has some grain in it. It came with the dark",
+        "Further down it gets warmer. We have not found out why"
+      ],
+      "tr": {
+        "title": "Uzun Yol",
+        "notes": [
+          "B\u00fcy\u00fck \u0130ni\u015f art\u0131k yedi da\u011f. S\u0131ras\u0131n\u0131 sen se\u00e7iyorsun. Da\u011flar ald\u0131rm\u0131yor",
+          "Biti\u015f \u00e7izgisi kalkt\u0131. Pist bir yerde kampa d\u00f6n\u00fc\u015f\u00fcyor",
+          "Hi\u00e7bir kamp \u00f6tekine benzemiyor. Biri \u015fekerden. Yaslanma",
+          "K\u00f6yde ald\u0131klar\u0131n k\u00f6yde kal\u0131yor",
+          "Art\u0131k bir Ocak var. Yan\u0131k kurabiye yiyor, ba\u015fka bir \u015fey yemiyor",
+          "Bir da\u011f\u0131 hi\u00e7 d\u00fc\u015fmeden in, sonunda yan\u0131k bir \u015fey bekliyor olacak",
+          "37 e\u015fya. Baz\u0131lar\u0131 lanetli. Sat\u0131c\u0131 onlara \u00f6zel diyor",
+          "Sat\u0131c\u0131 konu\u015fuyor. Kestirme bir yol biliyor. Paran yetmez",
+          "Kamplarda \u00f6rt\u00fcn\u00fcn alt\u0131nda biri oturuyor. Bir ba\u015fkas\u0131 buzun i\u00e7inde",
+          "Bir rakun, kendisine ait olmayan k\u00f6m\u00fcrle g\u00f6r\u00fcld\u00fc",
+          "D\u00fc\u015f\u00fcnce kaybetti\u011fin ger\u00e7ekten gidiyor. Tek kayak tek iz b\u0131rak\u0131yor",
+          "Bosslar art\u0131k anla\u015f\u0131labiliyor. Hepsi bunu istemedi",
+          "Roketler sen isteyene kadar bekliyor",
+          "Evcil hayvanlar ini\u015ften a\u00e7 d\u00f6n\u00fcyor. Kap evin \u00f6n\u00fcnde",
+          "\u00dcst\u00fcne yap\u0131\u015fan \u015feker kendili\u011finden d\u00f6k\u00fcl\u00fcyor. Eninde sonunda",
+          "G\u00f6r\u00fcnt\u00fcde biraz gren var. Karanl\u0131kla birlikte geldi",
+          "A\u015fa\u011f\u0131 indik\u00e7e hava \u0131s\u0131n\u0131yor. Nedenini bulamad\u0131k"
+        ]
+      },
+      "ja": {
+        "title": "\u306a\u304c\u3044 \u304f\u3060\u308a\u307f\u3061",
+        "notes": [
+          "\u3044\u3063\u304d\u306b \u304f\u3060\u308c\uff01\u306f \uff17\u3064\u306e \u3084\u307e\u306b \u306a\u3063\u305f\u3002\u3058\u3085\u3093\u3070\u3093\u306f \u3042\u306a\u305f\u304c \u304d\u3081\u308b",
+          "\u30b4\u30fc\u30eb\u306f \u3082\u3046 \u306a\u3044\u3002\u30b2\u30ec\u30f3\u30c7\u304c \u305d\u306e\u307e\u307e \u30ad\u30e3\u30f3\u30d7\u306b \u306a\u308b",
+          "\u304a\u306a\u3058 \u30ad\u30e3\u30f3\u30d7\u306f \uff11\u3064\u3082 \u306a\u3044\u3002\uff11\u3064\u306f \u304a\u3055\u3068\u3046\u3067 \u3067\u304d\u3066\u3044\u308b\u3002\u3088\u308a\u304b\u304b\u3089\u306a\u3044\u3067",
+          "\u3080\u3089\u3067 \u304b\u3063\u305f \u3082\u306e\u306f \u3080\u3089\u306b \u306e\u3053\u308b",
+          "\u304b\u3058\u3070\u304c \u3067\u304d\u305f\u3002\u3053\u3052\u305f \u30af\u30c3\u30ad\u30fc\u3057\u304b \u305f\u3079\u306a\u3044",
+          "\uff11\u304b\u3044\u3082 \u3053\u308d\u3070\u306a\u3051\u308c\u3070\u3001\u3053\u3052\u305f \u306a\u306b\u304b\u304c \u307e\u3063\u3066\u3044\u308b",
+          "\u307f\u3064\u304b\u308b \u3082\u306e\u306f \uff13\uff17\u3053\u3002\u306e\u308d\u308f\u308c\u305f \u3082\u306e\u3082 \u3042\u308b\u3002\u3057\u3087\u3046\u306b\u3093\u306f \u3068\u304f\u3079\u3064\u3060\u3068 \u3044\u3046",
+          "\u3057\u3087\u3046\u306b\u3093\u304c \u306f\u306a\u3059\u3002\u3061\u304b\u307f\u3061\u3092 \u3057\u3063\u3066\u3044\u308b\u3002\u3042\u306a\u305f\u306b\u306f \u305f\u304b\u3059\u304e\u308b",
+          "\u30ad\u30e3\u30f3\u30d7\u306b \u306c\u306e\u3092 \u304b\u3076\u3063\u305f \u3060\u308c\u304b\u304c \u3044\u308b\u3002\u3053\u304a\u308a\u306e \u306a\u304b\u306b\u3082 \u3044\u308b",
+          "\u3058\u3076\u3093\u306e\u3067\u306f \u306a\u3044 \u305b\u304d\u305f\u3093\u3092 \u3082\u3063\u305f \u30a2\u30e9\u30a4\u30b0\u30de\u304c \u307f\u3064\u304b\u3063\u305f",
+          "\u3053\u308d\u3093\u3067 \u306a\u304f\u3057\u305f \u3082\u306e\u306f \u307b\u3093\u3068\u3046\u306b \u306a\u304f\u306a\u308b\u3002\u30b9\u30ad\u30fc\uff11\u3064\u306a\u3089 \u3042\u3068\u3082 \uff11\u3064",
+          "\u30dc\u30b9\u306e \u3053\u3068\u304c \u308f\u304b\u308b\u3088\u3046\u306b \u306a\u3063\u305f\u3002\u3044\u3084\u304c\u308b \u30dc\u30b9\u3082 \u3044\u305f",
+          "\u30ed\u30b1\u30c3\u30c8\u306f \u3088\u3070\u308c\u308b\u307e\u3067 \u307e\u3064",
+          "\u30da\u30c3\u30c8\u306f \u304a\u306a\u304b\u3092 \u3059\u304b\u305b\u3066 \u304b\u3048\u308b\u3002\u304a\u3055\u3089\u306f \u3044\u3048\u306e \u307e\u3048",
+          "\u304f\u3063\u3064\u3044\u305f \u304a\u3055\u3068\u3046\u306f \u3057\u305c\u3093\u306b \u304a\u3061\u308b\u3002\u3044\u3064\u304b\u306f",
+          "\u3048\u306b \u3059\u3053\u3057 \u3056\u3089\u3064\u304d\u304c \u3042\u308b\u3002\u304f\u3089\u3084\u307f\u3068 \u3044\u3063\u3057\u3087\u306b \u304d\u305f",
+          "\u3057\u305f\u3078 \u3044\u304f\u307b\u3069 \u3042\u305f\u305f\u304b\u3044\u3002\u308a\u3086\u3046\u306f \u308f\u304b\u3063\u3066\u3044\u306a\u3044"
+        ]
+      }
+    },
     {
       "version": "0.41.0",
       "date": "2026-12-23",
@@ -942,22 +1010,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.41.0.zip",
-      "sha256": "485abdf6f4f795937c32db0cd6128f2dda22b6d194169a323646a60a70a89017",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.42.0.zip",
+      "sha256": "b736bed7a649180730f543c3b2688c9a2ad001e7e7a898bce41c4b57cb07c898",
       "exe": "SkixelSnowbound.exe",
-      "size": 71951568
+      "size": 72124660
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.41.0.zip",
-      "sha256": "8d36c9bf500c255a86de2a07ccd0ba9c5f279940e7d4ccab9fa9fd2066f6ba5d",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.42.0.zip",
+      "sha256": "ad8ce8b5e3409c7c8c8fcc656a08f144e0b2ed668223f95757d182782fe4485b",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 65942936
+      "size": 66114415
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.41.0.zip",
-      "sha256": "f6a42b03015895abc004462374dd7c0f994f151d4feb6a73493ccc254ff01504",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.42.0.zip",
+      "sha256": "db44eef25ffc9432fa227bd65b5ac0b59062ad1ecbfbccc4776d4fe956aaf24b",
       "exe": "Skixel RELOADED.app",
-      "size": 93741415
+      "size": 93912122
     }
   }
 }
