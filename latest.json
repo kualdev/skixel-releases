@@ -1,7 +1,66 @@
 {
-  "version": "0.40.0",
-  "notes": "The Big Descent",
+  "version": "0.41.0",
+  "notes": "Somebody Lives Here",
   "history": [
+    {
+      "version": "0.41.0",
+      "date": "2026-12-23",
+      "title": "Somebody Lives Here",
+      "notes": [
+        "The Big Descent is closed. It opens when the seventh one has moved in",
+        "Only YOU can go down it. You start with nothing. You will not end with nothing",
+        "What you had already bought for YOU has been paid back. In full. We counted twice",
+        "YOU can now be taller, wider, bearded, striped. The village has not commented",
+        "The village can be walked. Somebody has been living there all along",
+        "Everybody has something to say. Some of them wait for an answer",
+        "Day and night now apply to everyone",
+        "Pick a mountain and you are driven up. The driver does not talk. The lift creaks",
+        "The others stay at the hotel. You have a house. It has a stove",
+        "Score can be spent on furniture. The bathtub is not for guests",
+        "Things have been left lying about on the slopes. We are not sure whose they are",
+        "The bosses say it was not them. Something makes it worse",
+        "All the light has been replaced. The dark is still the old one",
+        "The icon wears goggles now. Look into them"
+      ],
+      "tr": {
+        "title": "Burada Birileri Ya\u015f\u0131yor",
+        "notes": [
+          "B\u00fcy\u00fck \u0130ni\u015f kapal\u0131. Yedincisi de ta\u015f\u0131n\u0131nca a\u00e7\u0131lacak",
+          "Oradan yaln\u0131zca SEN inebilirsin. Hi\u00e7bir \u015feyin olmadan ba\u015fl\u0131yorsun. \u00d6yle bitmeyecek",
+          "SEN i\u00e7in daha \u00f6nce ald\u0131klar\u0131n geri \u00f6dendi. Eksiksiz. \u0130ki kere sayd\u0131k",
+          "SEN art\u0131k daha uzun, daha geni\u015f, sakall\u0131 ya da \u00e7izgili olabilir. K\u00f6yden yorum gelmedi",
+          "K\u00f6yde y\u00fcr\u00fcnebiliyor. Me\u011fer orada hep birileri ya\u015f\u0131yormu\u015f",
+          "Herkesin bir diyece\u011fi var. Baz\u0131lar\u0131 cevap bekliyor",
+          "Gece ve g\u00fcnd\u00fcz art\u0131k herkes i\u00e7in ge\u00e7erli",
+          "Da\u011f\u0131 se\u00e7ince yukar\u0131 g\u00f6t\u00fcr\u00fcl\u00fcyorsun. S\u00fcr\u00fcc\u00fc konu\u015fmuyor. Teleferik g\u0131c\u0131rd\u0131yor",
+          "Di\u011ferleri otelde kal\u0131yor. Senin bir evin var. \u0130\u00e7inde bir soba",
+          "Puanla mobilya al\u0131n\u0131yor. K\u00fcvet misafirler i\u00e7in de\u011fil",
+          "Pistlerde sa\u011fda solda bir \u015feyler b\u0131rak\u0131lm\u0131\u015f. Kimin oldu\u011fundan emin de\u011filiz",
+          "Bosslar kendilerinin yapmad\u0131\u011f\u0131n\u0131 s\u00f6yl\u00fcyor. Bir \u015fey i\u00e7lerini k\u00f6t\u00fcle\u015ftiriyormu\u015f",
+          "B\u00fct\u00fcn \u0131\u015f\u0131klar de\u011fi\u015fti. Karanl\u0131k h\u00e2l\u00e2 eskisi",
+          "Simge art\u0131k g\u00f6zl\u00fck tak\u0131yor. Cam\u0131na yak\u0131ndan bak"
+        ]
+      },
+      "ja": {
+        "title": "\u3060\u308c\u304b\u304c \u3059\u3093\u3067\u3044\u308b",
+        "notes": [
+          "\u3044\u3063\u304d\u306b \u304f\u3060\u308c\uff01\u306f \u3068\u3058\u3066\u3044\u308b\u3002\uff17\u306b\u3093\u3081\u304c \u3072\u3063\u3053\u3057\u3066 \u304d\u305f\u3089 \u3072\u3089\u304f",
+          "\u304f\u3060\u308c\u308b\u306e\u306f \u3042\u306a\u305f\u3060\u3051\u3002\u306a\u306b\u3082 \u3082\u305f\u305a\u306b \u306f\u3058\u307e\u308b\u3002\u304a\u308f\u308a\u306f \u3061\u304c\u3046",
+          "\u3042\u306a\u305f\u306e \u305f\u3081\u306b \u304b\u3063\u305f \u3082\u306e\u306f \u305c\u3093\u3076 \u304b\u3048\u3057\u305f\u3002\uff12\u304b\u3044 \u304b\u305e\u3048\u305f",
+          "\u3042\u306a\u305f\u306f \u305b\u304c \u305f\u304b\u304f\u3082\u3001\u3072\u3052\u3082\u3001\u3057\u307e\u3057\u307e\u306b\u3082 \u306a\u308c\u308b\u3002\u3080\u3089\u306f \u306a\u306b\u3082 \u3044\u308f\u306a\u3044",
+          "\u3080\u3089\u3092 \u3042\u308b\u3051\u308b\u3002\u305a\u3063\u3068 \u3060\u308c\u304b\u304c \u3059\u3093\u3067\u3044\u305f \u3089\u3057\u3044",
+          "\u307f\u3093\u306a \u306a\u306b\u304b \u3044\u3044\u305f\u3044\u3002\u3078\u3093\u3058\u3092 \u307e\u3064 \u3072\u3068\u3082 \u3044\u308b",
+          "\u3072\u308b\u3068 \u3088\u308b\u306f \u307f\u3093\u306a\u306b \u304f\u308b",
+          "\u3084\u307e\u3092 \u3048\u3089\u3076\u3068 \u3046\u3048\u307e\u3067 \u306f\u3053\u3070\u308c\u308b\u3002\u3046\u3093\u3066\u3093\u3057\u3085\u306f \u3060\u307e\u3063\u3066\u3044\u308b\u3002\u30ea\u30d5\u30c8\u306f \u304d\u3057\u3080",
+          "\u307b\u304b\u306e \u307f\u3093\u306a\u306f \u30db\u30c6\u30eb\u3002\u3042\u306a\u305f\u306b\u306f \u3044\u3048\u304c \u3042\u308b\u3002\u30b9\u30c8\u30fc\u30d6\u3082 \u3042\u308b",
+          "\u30b9\u30b3\u30a2\u3067 \u304b\u3050\u304c \u304b\u3048\u308b\u3002\u304a\u3075\u308d\u306f \u304a\u304d\u3083\u304f\u3055\u3093 \u3088\u3046\u3067\u306f \u306a\u3044",
+          "\u30b2\u30ec\u30f3\u30c7\u306b \u3044\u308d\u3044\u308d \u304a\u3061\u3066\u3044\u308b\u3002\u3060\u308c\u306e \u3082\u306e\u304b\u306f \u308f\u304b\u3089\u306a\u3044",
+          "\u30dc\u30b9\u305f\u3061\u306f \u3058\u3076\u3093\u3067\u306f \u306a\u3044\u3068 \u3044\u3046\u3002\u306a\u306b\u304b\u304c \u308f\u308b\u304f \u3059\u308b\u3089\u3057\u3044",
+          "\u3042\u304b\u308a\u3092 \u305c\u3093\u3076 \u304b\u3048\u305f\u3002\u304f\u3089\u3084\u307f\u306f \u3080\u304b\u3057\u306e \u307e\u307e",
+          "\u30a2\u30a4\u30b3\u30f3\u304c \u30b4\u30fc\u30b0\u30eb\u3092 \u3064\u3051\u305f\u3002\u306a\u304b\u3092 \u306e\u305e\u3044\u3066 \u307f\u3066"
+        ]
+      }
+    },
     {
       "version": "0.40.0",
       "date": "2026-12-23",
@@ -21,37 +80,37 @@
         "The villagers have started to talk"
       ],
       "tr": {
-        "title": "Büyük İniş",
+        "title": "B\u00fcy\u00fck \u0130ni\u015f",
         "notes": [
-          "Üç dağ birbirine bağlandı. Nasıl olduğunu sorma",
-          "Ekipman artık can sayılıyor. Batonlarına iyi davran",
-          "Dağların arasında bir kamp bulundu. Ateş zaten yanıyordu",
-          "Satıcı kömür kabul ediyor. Ne yaptığını söylemiyor",
-          "Yalnızca inişte var olan on eşya eklendi. Koşu bitince kayboluyorlar. Nereye gittiklerini bulamadık",
-          "Koca Kötü Kardan Adam ile Mors Kral çalışmış. Altışar saldırıları var",
-          "Boost artık bir sobada yanıyor",
-          "Roket artık üç roket. Özellik tuşu ne yapacağını biliyor",
-          "Kalkan baloncuğu kaldırıldı. Üç kalkan eklendi. Dönüyorlar",
-          "Nehirlerde köprü var. Biz yapmadık",
-          "Kardan adamın kafasına geç kalmak artık kaza sayılmıyor",
-          "Köydekiler konuşmaya başladı"
+          "\u00dc\u00e7 da\u011f birbirine ba\u011fland\u0131. Nas\u0131l oldu\u011funu sorma",
+          "Ekipman art\u0131k can say\u0131l\u0131yor. Batonlar\u0131na iyi davran",
+          "Da\u011flar\u0131n aras\u0131nda bir kamp bulundu. Ate\u015f zaten yan\u0131yordu",
+          "Sat\u0131c\u0131 k\u00f6m\u00fcr kabul ediyor. Ne yapt\u0131\u011f\u0131n\u0131 s\u00f6ylemiyor",
+          "Yaln\u0131zca ini\u015fte var olan on e\u015fya eklendi. Ko\u015fu bitince kayboluyorlar. Nereye gittiklerini bulamad\u0131k",
+          "Koca K\u00f6t\u00fc Kardan Adam ile Mors Kral \u00e7al\u0131\u015fm\u0131\u015f. Alt\u0131\u015far sald\u0131r\u0131lar\u0131 var",
+          "Boost art\u0131k bir sobada yan\u0131yor",
+          "Roket art\u0131k \u00fc\u00e7 roket. \u00d6zellik tu\u015fu ne yapaca\u011f\u0131n\u0131 biliyor",
+          "Kalkan baloncu\u011fu kald\u0131r\u0131ld\u0131. \u00dc\u00e7 kalkan eklendi. D\u00f6n\u00fcyorlar",
+          "Nehirlerde k\u00f6pr\u00fc var. Biz yapmad\u0131k",
+          "Kardan adam\u0131n kafas\u0131na ge\u00e7 kalmak art\u0131k kaza say\u0131lm\u0131yor",
+          "K\u00f6ydekiler konu\u015fmaya ba\u015flad\u0131"
         ]
       },
       "ja": {
-        "title": "いっきに くだれ！",
+        "title": "\u3044\u3063\u304d\u306b \u304f\u3060\u308c\uff01",
         "notes": [
-          "３つの やまが つながった。どうやってかは きかないで",
-          "どうぐが いのちの かわりに なった。ストックは たいせつに",
-          "やまの あいだに キャンプを みつけた。ひは もう ついていた",
-          "しょうにんは せきたんを うけとる。なにに つかうかは ひみつ",
-          "くだりにだけ ある どうぐを 10こ ついか。おわると きえる。どこへ いくのかは わからない",
-          "わるい ゆきだるまと セイウチの おうは れんしゅうしていた。こうげきは 6つずつ",
-          "ブーストは ストーブの なかで もえる",
-          "ロケットは 3ぼんに なった。スキルキーが しっている",
-          "たての バブルを なくした。たてを 3つ ついか。まわっている",
-          "かわに はしが ある。つくったのは わたしたちでは ない",
-          "ゆきだるまの あたまに おくれても もう クラッシュでは ない",
-          "むらの ひとたちが はなしはじめた"
+          "\uff13\u3064\u306e \u3084\u307e\u304c \u3064\u306a\u304c\u3063\u305f\u3002\u3069\u3046\u3084\u3063\u3066\u304b\u306f \u304d\u304b\u306a\u3044\u3067",
+          "\u3069\u3046\u3050\u304c \u3044\u306e\u3061\u306e \u304b\u308f\u308a\u306b \u306a\u3063\u305f\u3002\u30b9\u30c8\u30c3\u30af\u306f \u305f\u3044\u305b\u3064\u306b",
+          "\u3084\u307e\u306e \u3042\u3044\u3060\u306b \u30ad\u30e3\u30f3\u30d7\u3092 \u307f\u3064\u3051\u305f\u3002\u3072\u306f \u3082\u3046 \u3064\u3044\u3066\u3044\u305f",
+          "\u3057\u3087\u3046\u306b\u3093\u306f \u305b\u304d\u305f\u3093\u3092 \u3046\u3051\u3068\u308b\u3002\u306a\u306b\u306b \u3064\u304b\u3046\u304b\u306f \u3072\u307f\u3064",
+          "\u304f\u3060\u308a\u306b\u3060\u3051 \u3042\u308b \u3069\u3046\u3050\u3092 10\u3053 \u3064\u3044\u304b\u3002\u304a\u308f\u308b\u3068 \u304d\u3048\u308b\u3002\u3069\u3053\u3078 \u3044\u304f\u306e\u304b\u306f \u308f\u304b\u3089\u306a\u3044",
+          "\u308f\u308b\u3044 \u3086\u304d\u3060\u308b\u307e\u3068 \u30bb\u30a4\u30a6\u30c1\u306e \u304a\u3046\u306f \u308c\u3093\u3057\u3085\u3046\u3057\u3066\u3044\u305f\u3002\u3053\u3046\u3052\u304d\u306f 6\u3064\u305a\u3064",
+          "\u30d6\u30fc\u30b9\u30c8\u306f \u30b9\u30c8\u30fc\u30d6\u306e \u306a\u304b\u3067 \u3082\u3048\u308b",
+          "\u30ed\u30b1\u30c3\u30c8\u306f 3\u307c\u3093\u306b \u306a\u3063\u305f\u3002\u30b9\u30ad\u30eb\u30ad\u30fc\u304c \u3057\u3063\u3066\u3044\u308b",
+          "\u305f\u3066\u306e \u30d0\u30d6\u30eb\u3092 \u306a\u304f\u3057\u305f\u3002\u305f\u3066\u3092 3\u3064 \u3064\u3044\u304b\u3002\u307e\u308f\u3063\u3066\u3044\u308b",
+          "\u304b\u308f\u306b \u306f\u3057\u304c \u3042\u308b\u3002\u3064\u304f\u3063\u305f\u306e\u306f \u308f\u305f\u3057\u305f\u3061\u3067\u306f \u306a\u3044",
+          "\u3086\u304d\u3060\u308b\u307e\u306e \u3042\u305f\u307e\u306b \u304a\u304f\u308c\u3066\u3082 \u3082\u3046 \u30af\u30e9\u30c3\u30b7\u30e5\u3067\u306f \u306a\u3044",
+          "\u3080\u3089\u306e \u3072\u3068\u305f\u3061\u304c \u306f\u306a\u3057\u306f\u3058\u3081\u305f"
         ]
       }
     },
@@ -70,29 +129,29 @@
         "Settings: the New Year theme can be switched off"
       ],
       "tr": {
-        "title": "Üç, iki, bir",
+        "title": "\u00dc\u00e7, iki, bir",
         "notes": [
-          "Kaza artık bir sahne: kayaklar savruluyor, kara yuvarlanıyorsun, 3-2-1 sayarken ayağa kalkma şansın oluyor",
-          "Yeni: nazar boncuğu. Geri sayımda kullanırsan kaldığın yerden devam edersin. Her koşuda bir tane, ilki herkese bedava",
-          "Yeni hızlanma efektleri: basılı tuttukça üç kademede güçleniyor, tam boost arkanda rengârenk yanıyor",
-          "Tam boost artık toz karda, sakızda ve su birikintisinde yavaşlamıyor",
-          "Hızlı atlayışlar hem daha uzağa hem daha yükseğe gidiyor. Nereye ineceğin, ne kadar yüksekte olduğun ve kaç metre uçtuğun görünüyor",
-          "Dolu stamina barı artık gözden kaçmıyor",
-          "Şerit değiştirmek daha hızlı, kamera daha canlı, kırılan şeyler gerçekten parçalanıyor",
-          "Ayarlar: yılbaşı teması kapatılabiliyor"
+          "Kaza art\u0131k bir sahne: kayaklar savruluyor, kara yuvarlan\u0131yorsun, 3-2-1 sayarken aya\u011fa kalkma \u015fans\u0131n oluyor",
+          "Yeni: nazar boncu\u011fu. Geri say\u0131mda kullan\u0131rsan kald\u0131\u011f\u0131n yerden devam edersin. Her ko\u015fuda bir tane, ilki herkese bedava",
+          "Yeni h\u0131zlanma efektleri: bas\u0131l\u0131 tuttuk\u00e7a \u00fc\u00e7 kademede g\u00fc\u00e7leniyor, tam boost arkanda reng\u00e2renk yan\u0131yor",
+          "Tam boost art\u0131k toz karda, sak\u0131zda ve su birikintisinde yava\u015flam\u0131yor",
+          "H\u0131zl\u0131 atlay\u0131\u015flar hem daha uza\u011fa hem daha y\u00fckse\u011fe gidiyor. Nereye inece\u011fin, ne kadar y\u00fcksekte oldu\u011fun ve ka\u00e7 metre u\u00e7tu\u011fun g\u00f6r\u00fcn\u00fcyor",
+          "Dolu stamina bar\u0131 art\u0131k g\u00f6zden ka\u00e7m\u0131yor",
+          "\u015eerit de\u011fi\u015ftirmek daha h\u0131zl\u0131, kamera daha canl\u0131, k\u0131r\u0131lan \u015feyler ger\u00e7ekten par\u00e7alan\u0131yor",
+          "Ayarlar: y\u0131lba\u015f\u0131 temas\u0131 kapat\u0131labiliyor"
         ]
       },
       "ja": {
-        "title": "3、2、1",
+        "title": "3\u30012\u30011",
         "notes": [
-          "ころぶと スキーが とんで ゆきに ころがる。3、2、1の あいだに おきあがる チャンス",
-          "あたらしい おまもり：カウントダウンで つかうと そこから つづけられる。1かいに 1こ、さいしょの 1こは むりょう",
-          "ブーストの こうかが あたらしく なった：おしつづけると 3だんかいで つよくなる",
-          "フルブーストは ふかい ゆき、ガム、みずたまりで おそく ならない",
-          "はやい ジャンプは もっと たかく とおくへ。おりる ばしょと たかさと きょりが みえる",
-          "スタミナが まんたんに なると すぐ わかる",
-          "レーンの いどうが はやく なり、カメラも いきいき。ものは こなごなに こわれる",
-          "せってい：しんねんの かざりを けせる"
+          "\u3053\u308d\u3076\u3068 \u30b9\u30ad\u30fc\u304c \u3068\u3093\u3067 \u3086\u304d\u306b \u3053\u308d\u304c\u308b\u30023\u30012\u30011\u306e \u3042\u3044\u3060\u306b \u304a\u304d\u3042\u304c\u308b \u30c1\u30e3\u30f3\u30b9",
+          "\u3042\u305f\u3089\u3057\u3044 \u304a\u307e\u3082\u308a\uff1a\u30ab\u30a6\u30f3\u30c8\u30c0\u30a6\u30f3\u3067 \u3064\u304b\u3046\u3068 \u305d\u3053\u304b\u3089 \u3064\u3065\u3051\u3089\u308c\u308b\u30021\u304b\u3044\u306b 1\u3053\u3001\u3055\u3044\u3057\u3087\u306e 1\u3053\u306f \u3080\u308a\u3087\u3046",
+          "\u30d6\u30fc\u30b9\u30c8\u306e \u3053\u3046\u304b\u304c \u3042\u305f\u3089\u3057\u304f \u306a\u3063\u305f\uff1a\u304a\u3057\u3064\u3065\u3051\u308b\u3068 3\u3060\u3093\u304b\u3044\u3067 \u3064\u3088\u304f\u306a\u308b",
+          "\u30d5\u30eb\u30d6\u30fc\u30b9\u30c8\u306f \u3075\u304b\u3044 \u3086\u304d\u3001\u30ac\u30e0\u3001\u307f\u305a\u305f\u307e\u308a\u3067 \u304a\u305d\u304f \u306a\u3089\u306a\u3044",
+          "\u306f\u3084\u3044 \u30b8\u30e3\u30f3\u30d7\u306f \u3082\u3063\u3068 \u305f\u304b\u304f \u3068\u304a\u304f\u3078\u3002\u304a\u308a\u308b \u3070\u3057\u3087\u3068 \u305f\u304b\u3055\u3068 \u304d\u3087\u308a\u304c \u307f\u3048\u308b",
+          "\u30b9\u30bf\u30df\u30ca\u304c \u307e\u3093\u305f\u3093\u306b \u306a\u308b\u3068 \u3059\u3050 \u308f\u304b\u308b",
+          "\u30ec\u30fc\u30f3\u306e \u3044\u3069\u3046\u304c \u306f\u3084\u304f \u306a\u308a\u3001\u30ab\u30e1\u30e9\u3082 \u3044\u304d\u3044\u304d\u3002\u3082\u306e\u306f \u3053\u306a\u3054\u306a\u306b \u3053\u308f\u308c\u308b",
+          "\u305b\u3063\u3066\u3044\uff1a\u3057\u3093\u306d\u3093\u306e \u304b\u3056\u308a\u3092 \u3051\u305b\u308b"
         ]
       }
     },
@@ -111,23 +170,23 @@
       "tr": {
         "title": "Kafadan kafaya",
         "notes": [
-          "Kafadan kafaya: kardan adamın, kayakçının, arabanın ya da fokun tepesine inersen yeniden havalanıyorsun. Yere değmeden ne kadar çok sekersen ödül o kadar büyük",
-          "Kaçak binekler: ren geyiğinin, kar motorunun ya da köpekli kızağın üstüne atla. Yeniden zıplayınca inersin",
-          "Telesiyej baştan yapıldı: üç telin üstünde kayıyor, direklerin ve kopuk yerlerin üstünden atlıyorsun. Kavanoz x3'e kadar büyüyor, aşağı tuşuyla alıp iniyorsun",
-          "Boss savaşları: boss'un üç atışının üstünde sekersen kafasına iniyorsun",
-          "Yaylı Bot, altında kalan her şeyi yukarı çekiyor",
-          "Yeni kupalar: Kafa hoplatan ve Kaçak yolcu"
+          "Kafadan kafaya: kardan adam\u0131n, kayak\u00e7\u0131n\u0131n, araban\u0131n ya da fokun tepesine inersen yeniden havalan\u0131yorsun. Yere de\u011fmeden ne kadar \u00e7ok sekersen \u00f6d\u00fcl o kadar b\u00fcy\u00fck",
+          "Ka\u00e7ak binekler: ren geyi\u011finin, kar motorunun ya da k\u00f6pekli k\u0131za\u011f\u0131n \u00fcst\u00fcne atla. Yeniden z\u0131play\u0131nca inersin",
+          "Telesiyej ba\u015ftan yap\u0131ld\u0131: \u00fc\u00e7 telin \u00fcst\u00fcnde kay\u0131yor, direklerin ve kopuk yerlerin \u00fcst\u00fcnden atl\u0131yorsun. Kavanoz x3'e kadar b\u00fcy\u00fcyor, a\u015fa\u011f\u0131 tu\u015fuyla al\u0131p iniyorsun",
+          "Boss sava\u015flar\u0131: boss'un \u00fc\u00e7 at\u0131\u015f\u0131n\u0131n \u00fcst\u00fcnde sekersen kafas\u0131na iniyorsun",
+          "Yayl\u0131 Bot, alt\u0131nda kalan her \u015feyi yukar\u0131 \u00e7ekiyor",
+          "Yeni kupalar: Kafa hoplatan ve Ka\u00e7ak yolcu"
         ]
       },
       "ja": {
-        "title": "あたまから あたまへ",
+        "title": "\u3042\u305f\u307e\u304b\u3089 \u3042\u305f\u307e\u3078",
         "notes": [
-          "あたまジャンプ：ゆきだるま、スキーヤー、くるま、アザラシの うえに おりると また はねる。ゆきに つくまで はねるほど ごほうびが ふえる",
-          "にげた のりもの：トナカイ、スノーモービル、いぬぞりに とびのれる。もういちど ジャンプで おりる",
-          "リフトが あたらしく なった：3ぼんの ケーブルの うえを すべる。ポットは x3まで、したで もって おりる",
-          "ボスせん：ボスの たまで 3かい はねると あたまの うえに おりる",
-          "バネブーツが ゆきの うえの ものを ひきよせる",
-          "あたらしい トロフィー：あたまジャンパー、ただのり きゃく"
+          "\u3042\u305f\u307e\u30b8\u30e3\u30f3\u30d7\uff1a\u3086\u304d\u3060\u308b\u307e\u3001\u30b9\u30ad\u30fc\u30e4\u30fc\u3001\u304f\u308b\u307e\u3001\u30a2\u30b6\u30e9\u30b7\u306e \u3046\u3048\u306b \u304a\u308a\u308b\u3068 \u307e\u305f \u306f\u306d\u308b\u3002\u3086\u304d\u306b \u3064\u304f\u307e\u3067 \u306f\u306d\u308b\u307b\u3069 \u3054\u307b\u3046\u3073\u304c \u3075\u3048\u308b",
+          "\u306b\u3052\u305f \u306e\u308a\u3082\u306e\uff1a\u30c8\u30ca\u30ab\u30a4\u3001\u30b9\u30ce\u30fc\u30e2\u30fc\u30d3\u30eb\u3001\u3044\u306c\u305e\u308a\u306b \u3068\u3073\u306e\u308c\u308b\u3002\u3082\u3046\u3044\u3061\u3069 \u30b8\u30e3\u30f3\u30d7\u3067 \u304a\u308a\u308b",
+          "\u30ea\u30d5\u30c8\u304c \u3042\u305f\u3089\u3057\u304f \u306a\u3063\u305f\uff1a3\u307c\u3093\u306e \u30b1\u30fc\u30d6\u30eb\u306e \u3046\u3048\u3092 \u3059\u3079\u308b\u3002\u30dd\u30c3\u30c8\u306f x3\u307e\u3067\u3001\u3057\u305f\u3067 \u3082\u3063\u3066 \u304a\u308a\u308b",
+          "\u30dc\u30b9\u305b\u3093\uff1a\u30dc\u30b9\u306e \u305f\u307e\u3067 3\u304b\u3044 \u306f\u306d\u308b\u3068 \u3042\u305f\u307e\u306e \u3046\u3048\u306b \u304a\u308a\u308b",
+          "\u30d0\u30cd\u30d6\u30fc\u30c4\u304c \u3086\u304d\u306e \u3046\u3048\u306e \u3082\u306e\u3092 \u3072\u304d\u3088\u305b\u308b",
+          "\u3042\u305f\u3089\u3057\u3044 \u30c8\u30ed\u30d5\u30a3\u30fc\uff1a\u3042\u305f\u307e\u30b8\u30e3\u30f3\u30d1\u30fc\u3001\u305f\u3060\u306e\u308a \u304d\u3083\u304f"
         ]
       }
     },
@@ -145,27 +204,27 @@
         "New trophy: Pathfinder"
       ],
       "tr": {
-        "title": "Herkese sıra gelsin",
+        "title": "Herkese s\u0131ra gelsin",
         "notes": [
-          "Soba: koşuya çıkmayan karakterler ısınıyor. Staminayla başlıyor, bir süre donmuyor ve daha çok kurabiye kazanıyorlar",
-          "Yan yollar: her dağda iki tane, toplam yedi çeşit. Kimin geçebildiği tabelada. Kavanoz x3'e kadar büyüyor, bir çarpmada gidiyor",
-          "Dağın yarısındaki kulübe: başka bir karakter devralıyor, öncekinin özelliği yarı güçle kalıyor",
-          "Daha çok kurabiye: topladıkların bitişte iki kat sayılıyor, dağı yeniden bitirmek daha çok kazandırıyor",
-          "Cepler ucuzladı: 25K, 75K ve 180K",
-          "Rus: kalkanın dönmesi daha uzun sürüyor, Ayı Kucağı 5 saniye",
+          "Soba: ko\u015fuya \u00e7\u0131kmayan karakterler \u0131s\u0131n\u0131yor. Staminayla ba\u015fl\u0131yor, bir s\u00fcre donmuyor ve daha \u00e7ok kurabiye kazan\u0131yorlar",
+          "Yan yollar: her da\u011fda iki tane, toplam yedi \u00e7e\u015fit. Kimin ge\u00e7ebildi\u011fi tabelada. Kavanoz x3'e kadar b\u00fcy\u00fcyor, bir \u00e7arpmada gidiyor",
+          "Da\u011f\u0131n yar\u0131s\u0131ndaki kul\u00fcbe: ba\u015fka bir karakter devral\u0131yor, \u00f6ncekinin \u00f6zelli\u011fi yar\u0131 g\u00fc\u00e7le kal\u0131yor",
+          "Daha \u00e7ok kurabiye: toplad\u0131klar\u0131n biti\u015fte iki kat say\u0131l\u0131yor, da\u011f\u0131 yeniden bitirmek daha \u00e7ok kazand\u0131r\u0131yor",
+          "Cepler ucuzlad\u0131: 25K, 75K ve 180K",
+          "Rus: kalkan\u0131n d\u00f6nmesi daha uzun s\u00fcr\u00fcyor, Ay\u0131 Kuca\u011f\u0131 5 saniye",
           "Yeni kupa: Yol bulan"
         ]
       },
       "ja": {
-        "title": "みんなの でばん",
+        "title": "\u307f\u3093\u306a\u306e \u3067\u3070\u3093",
         "notes": [
-          "ストーブ：やすんだ スキーヤーは あたたまる。スタミナつきで はじまり、しばらく こおらず、クッキーも ふえる",
-          "ぬけみち：どの やまにも 2つ、ぜんぶで 7しゅるい。とおれる スキーヤーは かんばんに。ポットは x3まで、ぶつかると なくなる",
-          "とちゅうの こや：べつの スキーヤーに こうたい。まえの とくぎは はんぶん のこる",
-          "クッキーが ふえた：ひろった ぶんは ゴールで 2ばい、2かいめからの クリアも おおく もらえる",
-          "ポケットが やすく なった：25K、75K、180K",
-          "ロシアじん：シールドが もどるまで ながく なり、ベアハグは 5びょう",
-          "あたらしい トロフィー：みちさがし"
+          "\u30b9\u30c8\u30fc\u30d6\uff1a\u3084\u3059\u3093\u3060 \u30b9\u30ad\u30fc\u30e4\u30fc\u306f \u3042\u305f\u305f\u307e\u308b\u3002\u30b9\u30bf\u30df\u30ca\u3064\u304d\u3067 \u306f\u3058\u307e\u308a\u3001\u3057\u3070\u3089\u304f \u3053\u304a\u3089\u305a\u3001\u30af\u30c3\u30ad\u30fc\u3082 \u3075\u3048\u308b",
+          "\u306c\u3051\u307f\u3061\uff1a\u3069\u306e \u3084\u307e\u306b\u3082 2\u3064\u3001\u305c\u3093\u3076\u3067 7\u3057\u3085\u308b\u3044\u3002\u3068\u304a\u308c\u308b \u30b9\u30ad\u30fc\u30e4\u30fc\u306f \u304b\u3093\u3070\u3093\u306b\u3002\u30dd\u30c3\u30c8\u306f x3\u307e\u3067\u3001\u3076\u3064\u304b\u308b\u3068 \u306a\u304f\u306a\u308b",
+          "\u3068\u3061\u3085\u3046\u306e \u3053\u3084\uff1a\u3079\u3064\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u306b \u3053\u3046\u305f\u3044\u3002\u307e\u3048\u306e \u3068\u304f\u304e\u306f \u306f\u3093\u3076\u3093 \u306e\u3053\u308b",
+          "\u30af\u30c3\u30ad\u30fc\u304c \u3075\u3048\u305f\uff1a\u3072\u308d\u3063\u305f \u3076\u3093\u306f \u30b4\u30fc\u30eb\u3067 2\u3070\u3044\u30012\u304b\u3044\u3081\u304b\u3089\u306e \u30af\u30ea\u30a2\u3082 \u304a\u304a\u304f \u3082\u3089\u3048\u308b",
+          "\u30dd\u30b1\u30c3\u30c8\u304c \u3084\u3059\u304f \u306a\u3063\u305f\uff1a25K\u300175K\u3001180K",
+          "\u30ed\u30b7\u30a2\u3058\u3093\uff1a\u30b7\u30fc\u30eb\u30c9\u304c \u3082\u3069\u308b\u307e\u3067 \u306a\u304c\u304f \u306a\u308a\u3001\u30d9\u30a2\u30cf\u30b0\u306f 5\u3073\u3087\u3046",
+          "\u3042\u305f\u3089\u3057\u3044 \u30c8\u30ed\u30d5\u30a3\u30fc\uff1a\u307f\u3061\u3055\u304c\u3057"
         ]
       }
     },
@@ -179,19 +238,19 @@
         "The shield now saves you from gaps, water and thin ice, too: it breaks and throws you out"
       ],
       "tr": {
-        "title": "Hızlı düzeltme",
+        "title": "H\u0131zl\u0131 d\u00fczeltme",
         "notes": [
-          "Aurora Zirvesi'ni ilk kez bitirince oyun artık kapanmıyor",
-          "Orada kapandıysa: oyunu açınca son sahne oynuyor ve kendi kayakçın sana katılıyor",
-          "Kalkan artık yarıkta, suda ve ince buzda da koruyor: kırılıyor ve seni dışarı fırlatıyor"
+          "Aurora Zirvesi'ni ilk kez bitirince oyun art\u0131k kapanm\u0131yor",
+          "Orada kapand\u0131ysa: oyunu a\u00e7\u0131nca son sahne oynuyor ve kendi kayak\u00e7\u0131n sana kat\u0131l\u0131yor",
+          "Kalkan art\u0131k yar\u0131kta, suda ve ince buzda da koruyor: k\u0131r\u0131l\u0131yor ve seni d\u0131\u015far\u0131 f\u0131rlat\u0131yor"
         ]
       },
       "ja": {
-        "title": "しゅうせい",
+        "title": "\u3057\u3085\u3046\u305b\u3044",
         "notes": [
-          "オーロラピークを はじめて クリアした あとに ゲームが とじなく なりました",
-          "とじて しまった ひとは、つぎに ひらくと さいごの シーンが はじまり、じぶんの スキーヤーが なかまに なります",
-          "シールドが われめ、みず、うすい こおりからも まもって くれます"
+          "\u30aa\u30fc\u30ed\u30e9\u30d4\u30fc\u30af\u3092 \u306f\u3058\u3081\u3066 \u30af\u30ea\u30a2\u3057\u305f \u3042\u3068\u306b \u30b2\u30fc\u30e0\u304c \u3068\u3058\u306a\u304f \u306a\u308a\u307e\u3057\u305f",
+          "\u3068\u3058\u3066 \u3057\u307e\u3063\u305f \u3072\u3068\u306f\u3001\u3064\u304e\u306b \u3072\u3089\u304f\u3068 \u3055\u3044\u3054\u306e \u30b7\u30fc\u30f3\u304c \u306f\u3058\u307e\u308a\u3001\u3058\u3076\u3093\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u304c \u306a\u304b\u307e\u306b \u306a\u308a\u307e\u3059",
+          "\u30b7\u30fc\u30eb\u30c9\u304c \u308f\u308c\u3081\u3001\u307f\u305a\u3001\u3046\u3059\u3044 \u3053\u304a\u308a\u304b\u3089\u3082 \u307e\u3082\u3063\u3066 \u304f\u308c\u307e\u3059"
         ]
       }
     },
@@ -208,25 +267,25 @@
         "Gumball machine and wooden windows: text no longer runs under the buttons"
       ],
       "tr": {
-        "title": "Hızlı düzeltme",
+        "title": "H\u0131zl\u0131 d\u00fczeltme",
         "notes": [
-          "Kayak izi bıraktığın yerde kalıyor, şerit değiştirirken de",
-          "Kayakçılar: bütün tahtalar, şapkalar ve kıyafetler tek listede. Dokun, giy ya da dene",
-          "Kayak ve tahta oklarının yeri ayrıldı, ikisi de seçilebiliyor",
-          "Mağazada ve kayakçılarda filtre: hepsi, sende olanlar, olmayanlar",
-          "İngilizce kalan yazılar Türkçe oldu",
-          "Sakız makinesi ve ahşap pencereler: yazılar artık düğmelerin altına girmiyor"
+          "Kayak izi b\u0131rakt\u0131\u011f\u0131n yerde kal\u0131yor, \u015ferit de\u011fi\u015ftirirken de",
+          "Kayak\u00e7\u0131lar: b\u00fct\u00fcn tahtalar, \u015fapkalar ve k\u0131yafetler tek listede. Dokun, giy ya da dene",
+          "Kayak ve tahta oklar\u0131n\u0131n yeri ayr\u0131ld\u0131, ikisi de se\u00e7ilebiliyor",
+          "Ma\u011fazada ve kayak\u00e7\u0131larda filtre: hepsi, sende olanlar, olmayanlar",
+          "\u0130ngilizce kalan yaz\u0131lar T\u00fcrk\u00e7e oldu",
+          "Sak\u0131z makinesi ve ah\u015fap pencereler: yaz\u0131lar art\u0131k d\u00fc\u011fmelerin alt\u0131na girmiyor"
         ]
       },
       "ja": {
-        "title": "しゅうせい",
+        "title": "\u3057\u3085\u3046\u305b\u3044",
         "notes": [
-          "スキーの あとが その ばしょに のこるように なりました",
-          "スキーヤー：ボード、ぼうし、ふくを ひとつの リストで えらべます",
-          "スキーと ボードの やじるしを べつべつに しました",
-          "ショップと スキーヤーに フィルター：ぜんぶ、もっているもの、まだのもの",
-          "えいごの ままだった ことばを ほんやくしました",
-          "ガムボールマシンなどの まどの もじが ボタンに かくれません"
+          "\u30b9\u30ad\u30fc\u306e \u3042\u3068\u304c \u305d\u306e \u3070\u3057\u3087\u306b \u306e\u3053\u308b\u3088\u3046\u306b \u306a\u308a\u307e\u3057\u305f",
+          "\u30b9\u30ad\u30fc\u30e4\u30fc\uff1a\u30dc\u30fc\u30c9\u3001\u307c\u3046\u3057\u3001\u3075\u304f\u3092 \u3072\u3068\u3064\u306e \u30ea\u30b9\u30c8\u3067 \u3048\u3089\u3079\u307e\u3059",
+          "\u30b9\u30ad\u30fc\u3068 \u30dc\u30fc\u30c9\u306e \u3084\u3058\u308b\u3057\u3092 \u3079\u3064\u3079\u3064\u306b \u3057\u307e\u3057\u305f",
+          "\u30b7\u30e7\u30c3\u30d7\u3068 \u30b9\u30ad\u30fc\u30e4\u30fc\u306b \u30d5\u30a3\u30eb\u30bf\u30fc\uff1a\u305c\u3093\u3076\u3001\u3082\u3063\u3066\u3044\u308b\u3082\u306e\u3001\u307e\u3060\u306e\u3082\u306e",
+          "\u3048\u3044\u3054\u306e \u307e\u307e\u3060\u3063\u305f \u3053\u3068\u3070\u3092 \u307b\u3093\u3084\u304f\u3057\u307e\u3057\u305f",
+          "\u30ac\u30e0\u30dc\u30fc\u30eb\u30de\u30b7\u30f3\u306a\u3069\u306e \u307e\u3069\u306e \u3082\u3058\u304c \u30dc\u30bf\u30f3\u306b \u304b\u304f\u308c\u307e\u305b\u3093"
         ]
       }
     },
@@ -250,39 +309,39 @@
         "There is a secret for those who finish everything"
       ],
       "tr": {
-        "title": "Kış güncellemesi",
+        "title": "K\u0131\u015f g\u00fcncellemesi",
         "notes": [
-          "Oyunun tamamı yenilendi: menü, ekranlar, çizimler, müzikler, sesler ve kayma hissi",
-          "Ana menü artık bir dağ köyü. Launcher da yenilendi",
-          "Boss savaşları üç aşamalı ve boss yenilene kadar sürüyor. Her boss'un kendi numarası var, yenilenler köye taşınıyor",
-          "Her dağın kendine özel bir kuralı var",
-          "Yeni dağ: Kar Küresi. Biri onu durmadan sallıyor",
-          "Yeni Oyun+: daha uzun, daha zor, daha çok ödül. Bitişten sonra kaymaya devam da edebilirsin",
-          "Altı mini oyun baştan yapıldı: dev atlayış, hırsız tilki, kendine karşı slalom, balonlar, kartopu bovlingi ve dahası",
-          "Güçler mağazadan alınıp geliştiriliyor. Yenileri de var: dev kartopu, pist ezici, kayak eklentileri",
-          "Seviyeler, günlük çark, günlük hediyeler, sakız makinesi, günün kelimesi",
-          "Bütün hikâye sahneleri yenilendi",
-          "İstersen sıfırdan başla: harcadığın her şey geri gelir, eski kaydın saklanır",
-          "Fiyatlar ve ödüller yeniden dengelendi",
-          "Her şeyi bitirenleri bir sır bekliyor"
+          "Oyunun tamam\u0131 yenilendi: men\u00fc, ekranlar, \u00e7izimler, m\u00fczikler, sesler ve kayma hissi",
+          "Ana men\u00fc art\u0131k bir da\u011f k\u00f6y\u00fc. Launcher da yenilendi",
+          "Boss sava\u015flar\u0131 \u00fc\u00e7 a\u015famal\u0131 ve boss yenilene kadar s\u00fcr\u00fcyor. Her boss'un kendi numaras\u0131 var, yenilenler k\u00f6ye ta\u015f\u0131n\u0131yor",
+          "Her da\u011f\u0131n kendine \u00f6zel bir kural\u0131 var",
+          "Yeni da\u011f: Kar K\u00fcresi. Biri onu durmadan sall\u0131yor",
+          "Yeni Oyun+: daha uzun, daha zor, daha \u00e7ok \u00f6d\u00fcl. Biti\u015ften sonra kaymaya devam da edebilirsin",
+          "Alt\u0131 mini oyun ba\u015ftan yap\u0131ld\u0131: dev atlay\u0131\u015f, h\u0131rs\u0131z tilki, kendine kar\u015f\u0131 slalom, balonlar, kartopu bovlingi ve dahas\u0131",
+          "G\u00fc\u00e7ler ma\u011fazadan al\u0131n\u0131p geli\u015ftiriliyor. Yenileri de var: dev kartopu, pist ezici, kayak eklentileri",
+          "Seviyeler, g\u00fcnl\u00fck \u00e7ark, g\u00fcnl\u00fck hediyeler, sak\u0131z makinesi, g\u00fcn\u00fcn kelimesi",
+          "B\u00fct\u00fcn hik\u00e2ye sahneleri yenilendi",
+          "\u0130stersen s\u0131f\u0131rdan ba\u015fla: harcad\u0131\u011f\u0131n her \u015fey geri gelir, eski kayd\u0131n saklan\u0131r",
+          "Fiyatlar ve \u00f6d\u00fcller yeniden dengelendi",
+          "Her \u015feyi bitirenleri bir s\u0131r bekliyor"
         ]
       },
       "ja": {
-        "title": "ふゆの アップデート",
+        "title": "\u3075\u3086\u306e \u30a2\u30c3\u30d7\u30c7\u30fc\u30c8",
         "notes": [
-          "ゲームが ぜんぶ あたらしく: メニュー、えがら、おんがく、おと、すべりごこち",
-          "メニューは やまの むらに。ランチャーも あたらしく なりました",
-          "ボスせんは 3だんかい、たおすまで つづきます。たおした ボスは むらに ひっこします",
-          "どの やまにも とくべつな ルール",
-          "あたらしい やま: スノードーム。だれかが ずっと ふっています",
-          "ニューゲーム+: もっと ながく、むずかしく、ごうかに。ゴールの さきへも すべれます",
-          "ミニゲーム 6つを つくりなおしました",
-          "パワーは ショップで かって そだてます。おおゆきだまなど あたらしい パワーも",
-          "レベル、きょうの ルーレット、デイリーギフト、ガムマシン、きょうの ことば",
-          "ストーリーの シーンを ぜんぶ つくりなおしました",
-          "さいしょから はじめると つかった ものが もどります。むかしの セーブも のこります",
-          "ねだんと ほうしゅうを ちょうせい",
-          "ぜんぶ クリアした ひとには ひみつが…"
+          "\u30b2\u30fc\u30e0\u304c \u305c\u3093\u3076 \u3042\u305f\u3089\u3057\u304f: \u30e1\u30cb\u30e5\u30fc\u3001\u3048\u304c\u3089\u3001\u304a\u3093\u304c\u304f\u3001\u304a\u3068\u3001\u3059\u3079\u308a\u3054\u3053\u3061",
+          "\u30e1\u30cb\u30e5\u30fc\u306f \u3084\u307e\u306e \u3080\u3089\u306b\u3002\u30e9\u30f3\u30c1\u30e3\u30fc\u3082 \u3042\u305f\u3089\u3057\u304f \u306a\u308a\u307e\u3057\u305f",
+          "\u30dc\u30b9\u305b\u3093\u306f 3\u3060\u3093\u304b\u3044\u3001\u305f\u304a\u3059\u307e\u3067 \u3064\u3065\u304d\u307e\u3059\u3002\u305f\u304a\u3057\u305f \u30dc\u30b9\u306f \u3080\u3089\u306b \u3072\u3063\u3053\u3057\u307e\u3059",
+          "\u3069\u306e \u3084\u307e\u306b\u3082 \u3068\u304f\u3079\u3064\u306a \u30eb\u30fc\u30eb",
+          "\u3042\u305f\u3089\u3057\u3044 \u3084\u307e: \u30b9\u30ce\u30fc\u30c9\u30fc\u30e0\u3002\u3060\u308c\u304b\u304c \u305a\u3063\u3068 \u3075\u3063\u3066\u3044\u307e\u3059",
+          "\u30cb\u30e5\u30fc\u30b2\u30fc\u30e0+: \u3082\u3063\u3068 \u306a\u304c\u304f\u3001\u3080\u305a\u304b\u3057\u304f\u3001\u3054\u3046\u304b\u306b\u3002\u30b4\u30fc\u30eb\u306e \u3055\u304d\u3078\u3082 \u3059\u3079\u308c\u307e\u3059",
+          "\u30df\u30cb\u30b2\u30fc\u30e0 6\u3064\u3092 \u3064\u304f\u308a\u306a\u304a\u3057\u307e\u3057\u305f",
+          "\u30d1\u30ef\u30fc\u306f \u30b7\u30e7\u30c3\u30d7\u3067 \u304b\u3063\u3066 \u305d\u3060\u3066\u307e\u3059\u3002\u304a\u304a\u3086\u304d\u3060\u307e\u306a\u3069 \u3042\u305f\u3089\u3057\u3044 \u30d1\u30ef\u30fc\u3082",
+          "\u30ec\u30d9\u30eb\u3001\u304d\u3087\u3046\u306e \u30eb\u30fc\u30ec\u30c3\u30c8\u3001\u30c7\u30a4\u30ea\u30fc\u30ae\u30d5\u30c8\u3001\u30ac\u30e0\u30de\u30b7\u30f3\u3001\u304d\u3087\u3046\u306e \u3053\u3068\u3070",
+          "\u30b9\u30c8\u30fc\u30ea\u30fc\u306e \u30b7\u30fc\u30f3\u3092 \u305c\u3093\u3076 \u3064\u304f\u308a\u306a\u304a\u3057\u307e\u3057\u305f",
+          "\u3055\u3044\u3057\u3087\u304b\u3089 \u306f\u3058\u3081\u308b\u3068 \u3064\u304b\u3063\u305f \u3082\u306e\u304c \u3082\u3069\u308a\u307e\u3059\u3002\u3080\u304b\u3057\u306e \u30bb\u30fc\u30d6\u3082 \u306e\u3053\u308a\u307e\u3059",
+          "\u306d\u3060\u3093\u3068 \u307b\u3046\u3057\u3085\u3046\u3092 \u3061\u3087\u3046\u305b\u3044",
+          "\u305c\u3093\u3076 \u30af\u30ea\u30a2\u3057\u305f \u3072\u3068\u306b\u306f \u3072\u307f\u3064\u304c\u2026"
         ]
       }
     },
@@ -294,15 +353,15 @@
         "Settings > About has a place for cheat codes"
       ],
       "tr": {
-        "title": "Hile kodları",
+        "title": "Hile kodlar\u0131",
         "notes": [
-          "Ayarlar > Hakkında'da hile kodları için bir yer var"
+          "Ayarlar > Hakk\u0131nda'da hile kodlar\u0131 i\u00e7in bir yer var"
         ]
       },
       "ja": {
-        "title": "チートコード",
+        "title": "\u30c1\u30fc\u30c8\u30b3\u30fc\u30c9",
         "notes": [
-          "せってい > じょうほう に チートコードを いれる ばしょが できました"
+          "\u305b\u3063\u3066\u3044 > \u3058\u3087\u3046\u307b\u3046 \u306b \u30c1\u30fc\u30c8\u30b3\u30fc\u30c9\u3092 \u3044\u308c\u308b \u3070\u3057\u3087\u304c \u3067\u304d\u307e\u3057\u305f"
         ]
       }
     },
@@ -314,15 +373,15 @@
         "Launcher 1.4.7 on Mac: after an update, if the old game is still open, it tells you to quit it (Cmd+Q) instead of showing the old version again"
       ],
       "tr": {
-        "title": "Mac için launcher düzeltmesi",
+        "title": "Mac i\u00e7in launcher d\u00fczeltmesi",
         "notes": [
-          "Mac'te launcher 1.4.7: güncellemeden sonra eski oyun hâlâ açıksa, eski sürümü yeniden göstermek yerine onu Cmd+Q ile kapatmanı söylüyor"
+          "Mac'te launcher 1.4.7: g\u00fcncellemeden sonra eski oyun h\u00e2l\u00e2 a\u00e7\u0131ksa, eski s\u00fcr\u00fcm\u00fc yeniden g\u00f6stermek yerine onu Cmd+Q ile kapatman\u0131 s\u00f6yl\u00fcyor"
         ]
       },
       "ja": {
-        "title": "Mac の ランチャー しゅうせい",
+        "title": "Mac \u306e \u30e9\u30f3\u30c1\u30e3\u30fc \u3057\u3085\u3046\u305b\u3044",
         "notes": [
-          "Mac の ランチャー 1.4.7: アップデートの あと ふるい ゲームが ひらいたままなら、Cmd+Q で とじるように おしらせします"
+          "Mac \u306e \u30e9\u30f3\u30c1\u30e3\u30fc 1.4.7: \u30a2\u30c3\u30d7\u30c7\u30fc\u30c8\u306e \u3042\u3068 \u3075\u308b\u3044 \u30b2\u30fc\u30e0\u304c \u3072\u3089\u3044\u305f\u307e\u307e\u306a\u3089\u3001Cmd+Q \u3067 \u3068\u3058\u308b\u3088\u3046\u306b \u304a\u3057\u3089\u305b\u3057\u307e\u3059"
         ]
       }
     },
@@ -336,19 +395,19 @@
         "Prices on buy buttons are icons with short numbers: a cookie and 15K, a candy cane and 150, a ticket in its colour"
       ],
       "tr": {
-        "title": "Yeni evcil hayvan: Yavru geyik Bambi, Nihal'in tamamı",
+        "title": "Yeni evcil hayvan: Yavru geyik Bambi, Nihal'in tamam\u0131",
         "notes": [
-          "Yavru geyik Bambi evcil hayvanlara katıldı, yapuraku (OG) yaptı: çizimi ve otomatik zıplaması (zıplanabilecek şeylerin üstünden seni zıplatır) onun",
-          "Kedi Nihal artık sadece bir kafa değil, bütün bir kedi: kafa, gövde, patiler ve kuyruğu",
-          "Satın alma düğmelerinde fiyatlar simge ve kısa sayı: kurabiye ve 15K, şeker kamışı ve 150, renginde bir bilet"
+          "Yavru geyik Bambi evcil hayvanlara kat\u0131ld\u0131, yapuraku (OG) yapt\u0131: \u00e7izimi ve otomatik z\u0131plamas\u0131 (z\u0131planabilecek \u015feylerin \u00fcst\u00fcnden seni z\u0131plat\u0131r) onun",
+          "Kedi Nihal art\u0131k sadece bir kafa de\u011fil, b\u00fct\u00fcn bir kedi: kafa, g\u00f6vde, patiler ve kuyru\u011fu",
+          "Sat\u0131n alma d\u00fc\u011fmelerinde fiyatlar simge ve k\u0131sa say\u0131: kurabiye ve 15K, \u015feker kam\u0131\u015f\u0131 ve 150, renginde bir bilet"
         ]
       },
       "ja": {
-        "title": "あたらしい ペット: こじかの バンビ、ニハルの からだ",
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u30da\u30c3\u30c8: \u3053\u3058\u304b\u306e \u30d0\u30f3\u30d3\u3001\u30cb\u30cf\u30eb\u306e \u304b\u3089\u3060",
         "notes": [
-          "こじかの バンビが なかまに。yapuraku (OG) が つくりました: えと オートジャンプ (とびこえられる ものを いっしょに とびこえる)",
-          "ネコの ニハルが あたまだけでなく、からだ、あし、しっぽの ある ネコに なりました",
-          "かうボタンの ねだんは アイコンと みじかい すうじに: クッキーと 15K、キャンディケインと 150、いろつきの チケット"
+          "\u3053\u3058\u304b\u306e \u30d0\u30f3\u30d3\u304c \u306a\u304b\u307e\u306b\u3002yapuraku (OG) \u304c \u3064\u304f\u308a\u307e\u3057\u305f: \u3048\u3068 \u30aa\u30fc\u30c8\u30b8\u30e3\u30f3\u30d7 (\u3068\u3073\u3053\u3048\u3089\u308c\u308b \u3082\u306e\u3092 \u3044\u3063\u3057\u3087\u306b \u3068\u3073\u3053\u3048\u308b)",
+          "\u30cd\u30b3\u306e \u30cb\u30cf\u30eb\u304c \u3042\u305f\u307e\u3060\u3051\u3067\u306a\u304f\u3001\u304b\u3089\u3060\u3001\u3042\u3057\u3001\u3057\u3063\u307d\u306e \u3042\u308b \u30cd\u30b3\u306b \u306a\u308a\u307e\u3057\u305f",
+          "\u304b\u3046\u30dc\u30bf\u30f3\u306e \u306d\u3060\u3093\u306f \u30a2\u30a4\u30b3\u30f3\u3068 \u307f\u3058\u304b\u3044 \u3059\u3046\u3058\u306b: \u30af\u30c3\u30ad\u30fc\u3068 15K\u3001\u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u3068 150\u3001\u3044\u308d\u3064\u304d\u306e \u30c1\u30b1\u30c3\u30c8"
         ]
       }
     },
@@ -361,17 +420,17 @@
         "Launcher 1.4.6: remembers its version so the game can check it"
       ],
       "tr": {
-        "title": "Yeni başlatıcı bildirimi",
+        "title": "Yeni ba\u015flat\u0131c\u0131 bildirimi",
         "notes": [
-          "Başlatıcın kendini güncelleyemeyecek kadar eskiyse oyun bunu söylüyor ve yenisinin indirmesini açıyor",
-          "Başlatıcı 1.4.6: sürümünü kaydediyor, oyun bunu kontrol edebiliyor"
+          "Ba\u015flat\u0131c\u0131n kendini g\u00fcncelleyemeyecek kadar eskiyse oyun bunu s\u00f6yl\u00fcyor ve yenisinin indirmesini a\u00e7\u0131yor",
+          "Ba\u015flat\u0131c\u0131 1.4.6: s\u00fcr\u00fcm\u00fcn\u00fc kaydediyor, oyun bunu kontrol edebiliyor"
         ]
       },
       "ja": {
-        "title": "あたらしい ランチャーの おしらせ",
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u30e9\u30f3\u30c1\u30e3\u30fc\u306e \u304a\u3057\u3089\u305b",
         "notes": [
-          "ランチャーが ふるくて じどうこうしん できないとき、ゲームが おしえて ダウンロードを ひらきます",
-          "ランチャー 1.4.6: じぶんの バージョンを きろくし、ゲームが かくにん できます"
+          "\u30e9\u30f3\u30c1\u30e3\u30fc\u304c \u3075\u308b\u304f\u3066 \u3058\u3069\u3046\u3053\u3046\u3057\u3093 \u3067\u304d\u306a\u3044\u3068\u304d\u3001\u30b2\u30fc\u30e0\u304c \u304a\u3057\u3048\u3066 \u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u3092 \u3072\u3089\u304d\u307e\u3059",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc 1.4.6: \u3058\u3076\u3093\u306e \u30d0\u30fc\u30b8\u30e7\u30f3\u3092 \u304d\u308d\u304f\u3057\u3001\u30b2\u30fc\u30e0\u304c \u304b\u304f\u306b\u3093 \u3067\u304d\u307e\u3059"
         ]
       }
     },
@@ -389,27 +448,27 @@
         "Two new secret-door minigames: Slalom (gates in a row pay more) and Balloon Pop"
       ],
       "tr": {
-        "title": "Yeni şapkalar, engeller, hava ve mini oyunlar",
+        "title": "Yeni \u015fapkalar, engeller, hava ve mini oyunlar",
         "notes": [
-          "Yuvarlanan kaya artık gerçek, yuvarlak bir taş: havaya fırlamıyor, karda yuvarlanıyor",
-          "Robot ve Dağ Keçisi şapka ve kıyafet giyebiliyor; kendi kayakçın artık her şapkayı giyebiliyor",
-          "Yeni şapkalar: Madenci bareti, Kayak gözlüğü (sisi aşar), Geyik boynuzları, Kürk şapka",
-          "Yeni kıyafetler: Bandana (rüzgâr seni itemez) ve Papyon",
-          "Yeni engeller: Stone Canyon'da yuvarlanan çalı topları, buzda foklar, kasabada kızaklar, demiryolunda fıçılar",
-          "Yeni hava: dolu (donma artar) ve elmas tozu (kurabiyeler çift sayılabilir)",
-          "Gizli kapılarda iki yeni mini oyun: Slalom (art arda kapılar daha çok kazandırır) ve Balon Patlat"
+          "Yuvarlanan kaya art\u0131k ger\u00e7ek, yuvarlak bir ta\u015f: havaya f\u0131rlam\u0131yor, karda yuvarlan\u0131yor",
+          "Robot ve Da\u011f Ke\u00e7isi \u015fapka ve k\u0131yafet giyebiliyor; kendi kayak\u00e7\u0131n art\u0131k her \u015fapkay\u0131 giyebiliyor",
+          "Yeni \u015fapkalar: Madenci bareti, Kayak g\u00f6zl\u00fc\u011f\u00fc (sisi a\u015far), Geyik boynuzlar\u0131, K\u00fcrk \u015fapka",
+          "Yeni k\u0131yafetler: Bandana (r\u00fczg\u00e2r seni itemez) ve Papyon",
+          "Yeni engeller: Stone Canyon'da yuvarlanan \u00e7al\u0131 toplar\u0131, buzda foklar, kasabada k\u0131zaklar, demiryolunda f\u0131\u00e7\u0131lar",
+          "Yeni hava: dolu (donma artar) ve elmas tozu (kurabiyeler \u00e7ift say\u0131labilir)",
+          "Gizli kap\u0131larda iki yeni mini oyun: Slalom (art arda kap\u0131lar daha \u00e7ok kazand\u0131r\u0131r) ve Balon Patlat"
         ]
       },
       "ja": {
-        "title": "あたらしい ぼうし、しょうがいぶつ、てんき、ミニゲーム",
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u307c\u3046\u3057\u3001\u3057\u3087\u3046\u304c\u3044\u3076\u3064\u3001\u3066\u3093\u304d\u3001\u30df\u30cb\u30b2\u30fc\u30e0",
         "notes": [
-          "ころがる いわが まるい いしに: とびあがらず、ゆきの うえを ころがります",
-          "ロボットと ヤギが ぼうしと ふくを きられるように。じぶんの スキーヤーは ぜんぶの ぼうしを きられます",
-          "あたらしい ぼうし: こうふの ヘルメット、スキーゴーグル (きりでも みえる)、シカの つの、けがわの ぼうし",
-          "あたらしい ふく: バンダナ (かぜに おされない)、ちょうネクタイ",
-          "あたらしい しょうがいぶつ: ストーンキャニオンの ころがりぐさ、こおりの うえの アザラシ、まちの そり、てつどうの たる",
-          "あたらしい てんき: ひょう (こおりつきが たまる)、ダイヤモンドダスト (クッキーが 2ばいに なることも)",
-          "ひみつの とびらに ミニゲームが 2つ: スラローム (れんぞくで ボーナス) と ふうせんわり"
+          "\u3053\u308d\u304c\u308b \u3044\u308f\u304c \u307e\u308b\u3044 \u3044\u3057\u306b: \u3068\u3073\u3042\u304c\u3089\u305a\u3001\u3086\u304d\u306e \u3046\u3048\u3092 \u3053\u308d\u304c\u308a\u307e\u3059",
+          "\u30ed\u30dc\u30c3\u30c8\u3068 \u30e4\u30ae\u304c \u307c\u3046\u3057\u3068 \u3075\u304f\u3092 \u304d\u3089\u308c\u308b\u3088\u3046\u306b\u3002\u3058\u3076\u3093\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u306f \u305c\u3093\u3076\u306e \u307c\u3046\u3057\u3092 \u304d\u3089\u308c\u307e\u3059",
+          "\u3042\u305f\u3089\u3057\u3044 \u307c\u3046\u3057: \u3053\u3046\u3075\u306e \u30d8\u30eb\u30e1\u30c3\u30c8\u3001\u30b9\u30ad\u30fc\u30b4\u30fc\u30b0\u30eb (\u304d\u308a\u3067\u3082 \u307f\u3048\u308b)\u3001\u30b7\u30ab\u306e \u3064\u306e\u3001\u3051\u304c\u308f\u306e \u307c\u3046\u3057",
+          "\u3042\u305f\u3089\u3057\u3044 \u3075\u304f: \u30d0\u30f3\u30c0\u30ca (\u304b\u305c\u306b \u304a\u3055\u308c\u306a\u3044)\u3001\u3061\u3087\u3046\u30cd\u30af\u30bf\u30a4",
+          "\u3042\u305f\u3089\u3057\u3044 \u3057\u3087\u3046\u304c\u3044\u3076\u3064: \u30b9\u30c8\u30fc\u30f3\u30ad\u30e3\u30cb\u30aa\u30f3\u306e \u3053\u308d\u304c\u308a\u3050\u3055\u3001\u3053\u304a\u308a\u306e \u3046\u3048\u306e \u30a2\u30b6\u30e9\u30b7\u3001\u307e\u3061\u306e \u305d\u308a\u3001\u3066\u3064\u3069\u3046\u306e \u305f\u308b",
+          "\u3042\u305f\u3089\u3057\u3044 \u3066\u3093\u304d: \u3072\u3087\u3046 (\u3053\u304a\u308a\u3064\u304d\u304c \u305f\u307e\u308b)\u3001\u30c0\u30a4\u30e4\u30e2\u30f3\u30c9\u30c0\u30b9\u30c8 (\u30af\u30c3\u30ad\u30fc\u304c 2\u3070\u3044\u306b \u306a\u308b\u3053\u3068\u3082)",
+          "\u3072\u307f\u3064\u306e \u3068\u3073\u3089\u306b \u30df\u30cb\u30b2\u30fc\u30e0\u304c 2\u3064: \u30b9\u30e9\u30ed\u30fc\u30e0 (\u308c\u3093\u305e\u304f\u3067 \u30dc\u30fc\u30ca\u30b9) \u3068 \u3075\u3046\u305b\u3093\u308f\u308a"
         ]
       }
     },
@@ -426,25 +485,25 @@
         "Launcher: choose the window size in Settings"
       ],
       "tr": {
-        "title": "Daha küçük indirme, küçük ses düzeltmeleri",
+        "title": "Daha k\u00fc\u00e7\u00fck indirme, k\u00fc\u00e7\u00fck ses d\u00fczeltmeleri",
         "notes": [
-          "Müzik yaklaşık beşte bir yer kaplıyor, indirme çok daha küçük",
-          "Müzik biraz daha yüksek",
-          "Kurabiye halkaları melodilerinin her notasını yine çalıyor, yavaş çekimde de melodi devam ediyor",
-          "Efektler kapalıyken duyulmayan jingle'lar için müzik artık kısılmıyor",
-          "Mağazadaki gümüş ve altın bilet fiyatları çevrildi",
-          "Launcher: pencere boyutu Ayarlar'dan seçilebiliyor"
+          "M\u00fczik yakla\u015f\u0131k be\u015fte bir yer kapl\u0131yor, indirme \u00e7ok daha k\u00fc\u00e7\u00fck",
+          "M\u00fczik biraz daha y\u00fcksek",
+          "Kurabiye halkalar\u0131 melodilerinin her notas\u0131n\u0131 yine \u00e7al\u0131yor, yava\u015f \u00e7ekimde de melodi devam ediyor",
+          "Efektler kapal\u0131yken duyulmayan jingle'lar i\u00e7in m\u00fczik art\u0131k k\u0131s\u0131lm\u0131yor",
+          "Ma\u011fazadaki g\u00fcm\u00fc\u015f ve alt\u0131n bilet fiyatlar\u0131 \u00e7evrildi",
+          "Launcher: pencere boyutu Ayarlar'dan se\u00e7ilebiliyor"
         ]
       },
       "ja": {
-        "title": "ダウンロードが ちいさく、おとの こまかい しゅうせい",
+        "title": "\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u304c \u3061\u3044\u3055\u304f\u3001\u304a\u3068\u306e \u3053\u307e\u304b\u3044 \u3057\u3085\u3046\u305b\u3044",
         "notes": [
-          "おんがくの サイズが やく 5ぶんの1 に なり、ダウンロードが ずっと ちいさく",
-          "おんがくが すこし おおきく",
-          "クッキーの わの メロディが また ぜんぶの おとを ならし、スローモーションでも つづきます",
-          "こうかおんを ミュートしているとき、きこえない ジングルで おんがくが さがらなく なりました",
-          "ショップの ぎん・きん チケットの ねだんが ほんやく されました",
-          "ランチャー: せっていで ウィンドウの サイズを えらべます"
+          "\u304a\u3093\u304c\u304f\u306e \u30b5\u30a4\u30ba\u304c \u3084\u304f 5\u3076\u3093\u306e1 \u306b \u306a\u308a\u3001\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u304c \u305a\u3063\u3068 \u3061\u3044\u3055\u304f",
+          "\u304a\u3093\u304c\u304f\u304c \u3059\u3053\u3057 \u304a\u304a\u304d\u304f",
+          "\u30af\u30c3\u30ad\u30fc\u306e \u308f\u306e \u30e1\u30ed\u30c7\u30a3\u304c \u307e\u305f \u305c\u3093\u3076\u306e \u304a\u3068\u3092 \u306a\u3089\u3057\u3001\u30b9\u30ed\u30fc\u30e2\u30fc\u30b7\u30e7\u30f3\u3067\u3082 \u3064\u3065\u304d\u307e\u3059",
+          "\u3053\u3046\u304b\u304a\u3093\u3092 \u30df\u30e5\u30fc\u30c8\u3057\u3066\u3044\u308b\u3068\u304d\u3001\u304d\u3053\u3048\u306a\u3044 \u30b8\u30f3\u30b0\u30eb\u3067 \u304a\u3093\u304c\u304f\u304c \u3055\u304c\u3089\u306a\u304f \u306a\u308a\u307e\u3057\u305f",
+          "\u30b7\u30e7\u30c3\u30d7\u306e \u304e\u3093\u30fb\u304d\u3093 \u30c1\u30b1\u30c3\u30c8\u306e \u306d\u3060\u3093\u304c \u307b\u3093\u3084\u304f \u3055\u308c\u307e\u3057\u305f",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc: \u305b\u3063\u3066\u3044\u3067 \u30a6\u30a3\u30f3\u30c9\u30a6\u306e \u30b5\u30a4\u30ba\u3092 \u3048\u3089\u3079\u307e\u3059"
         ]
       }
     },
@@ -462,27 +521,27 @@
         "Jukebox in Settings > Sound"
       ],
       "tr": {
-        "title": "Yepyeni ses ve müzik",
+        "title": "Yepyeni ses ve m\u00fczik",
         "notes": [
-          "Bütün ses efektleri, müzikler ve ortam sesleri sıfırdan yapıldı; hepsi piksellere yakışan tek bir retro çip tarzında",
-          "Efektler ve müzik hep aynı tonda; kurabiyeler çalan parçanın gamında yukarı tırmanıyor",
-          "Müziğin ikinci bir katmanı var (davul ve parıltı): hızlanınca, turboda, final bölümünde ve boss dövüşlerinde devreye giriyor",
-          "Rivermouth Run, Iron Line ve Stone Canyon artık kendi müziğine sahip",
-          "Her kayakçının bir sesi, her evcil hayvanın bir sesi var; her güçlendirme, kombo ve malzeme farklı ses çıkarıyor",
-          "Jingle'larda müzik geri çekiliyor; duraklatınca ve düşünce boğuklaşıyor",
-          "Ayarlar > Ses içinde müzik kutusu"
+          "B\u00fct\u00fcn ses efektleri, m\u00fczikler ve ortam sesleri s\u0131f\u0131rdan yap\u0131ld\u0131; hepsi piksellere yak\u0131\u015fan tek bir retro \u00e7ip tarz\u0131nda",
+          "Efektler ve m\u00fczik hep ayn\u0131 tonda; kurabiyeler \u00e7alan par\u00e7an\u0131n gam\u0131nda yukar\u0131 t\u0131rman\u0131yor",
+          "M\u00fczi\u011fin ikinci bir katman\u0131 var (davul ve par\u0131lt\u0131): h\u0131zlan\u0131nca, turboda, final b\u00f6l\u00fcm\u00fcnde ve boss d\u00f6v\u00fc\u015flerinde devreye giriyor",
+          "Rivermouth Run, Iron Line ve Stone Canyon art\u0131k kendi m\u00fczi\u011fine sahip",
+          "Her kayak\u00e7\u0131n\u0131n bir sesi, her evcil hayvan\u0131n bir sesi var; her g\u00fc\u00e7lendirme, kombo ve malzeme farkl\u0131 ses \u00e7\u0131kar\u0131yor",
+          "Jingle'larda m\u00fczik geri \u00e7ekiliyor; duraklat\u0131nca ve d\u00fc\u015f\u00fcnce bo\u011fukla\u015f\u0131yor",
+          "Ayarlar > Ses i\u00e7inde m\u00fczik kutusu"
         ]
       },
       "ja": {
-        "title": "あたらしい サウンドと おんがく",
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u30b5\u30a6\u30f3\u30c9\u3068 \u304a\u3093\u304c\u304f",
         "notes": [
-          "こうかおん、おんがく、かんきょうおんを ぜんぶ つくりなおしました。ドットえに あう レトロな チップおんげんです",
-          "こうかおんと おんがくは いつも おなじ キー。クッキーは ながれている きょくの おんかいを のぼります",
-          "おんがくに 2ばんめの レイヤー (ドラムと きらめき): スピードアップ、ターボ、ラストスパート、ボスせんで はいります",
-          "Rivermouth Run、Iron Line、Stone Canyon に せんようの きょくが できました",
-          "スキーヤーごとに こえ、ペットごとに なきごえ。パワーアップ、コンボ、そざいで おとが ちがいます",
-          "ジングルの あいだ おんがくは ひかえめに。ポーズや クラッシュでは こもった おとに なります",
-          "せってい > サウンドに ジュークボックス"
+          "\u3053\u3046\u304b\u304a\u3093\u3001\u304a\u3093\u304c\u304f\u3001\u304b\u3093\u304d\u3087\u3046\u304a\u3093\u3092 \u305c\u3093\u3076 \u3064\u304f\u308a\u306a\u304a\u3057\u307e\u3057\u305f\u3002\u30c9\u30c3\u30c8\u3048\u306b \u3042\u3046 \u30ec\u30c8\u30ed\u306a \u30c1\u30c3\u30d7\u304a\u3093\u3052\u3093\u3067\u3059",
+          "\u3053\u3046\u304b\u304a\u3093\u3068 \u304a\u3093\u304c\u304f\u306f \u3044\u3064\u3082 \u304a\u306a\u3058 \u30ad\u30fc\u3002\u30af\u30c3\u30ad\u30fc\u306f \u306a\u304c\u308c\u3066\u3044\u308b \u304d\u3087\u304f\u306e \u304a\u3093\u304b\u3044\u3092 \u306e\u307c\u308a\u307e\u3059",
+          "\u304a\u3093\u304c\u304f\u306b 2\u3070\u3093\u3081\u306e \u30ec\u30a4\u30e4\u30fc (\u30c9\u30e9\u30e0\u3068 \u304d\u3089\u3081\u304d): \u30b9\u30d4\u30fc\u30c9\u30a2\u30c3\u30d7\u3001\u30bf\u30fc\u30dc\u3001\u30e9\u30b9\u30c8\u30b9\u30d1\u30fc\u30c8\u3001\u30dc\u30b9\u305b\u3093\u3067 \u306f\u3044\u308a\u307e\u3059",
+          "Rivermouth Run\u3001Iron Line\u3001Stone Canyon \u306b \u305b\u3093\u3088\u3046\u306e \u304d\u3087\u304f\u304c \u3067\u304d\u307e\u3057\u305f",
+          "\u30b9\u30ad\u30fc\u30e4\u30fc\u3054\u3068\u306b \u3053\u3048\u3001\u30da\u30c3\u30c8\u3054\u3068\u306b \u306a\u304d\u3054\u3048\u3002\u30d1\u30ef\u30fc\u30a2\u30c3\u30d7\u3001\u30b3\u30f3\u30dc\u3001\u305d\u3056\u3044\u3067 \u304a\u3068\u304c \u3061\u304c\u3044\u307e\u3059",
+          "\u30b8\u30f3\u30b0\u30eb\u306e \u3042\u3044\u3060 \u304a\u3093\u304c\u304f\u306f \u3072\u304b\u3048\u3081\u306b\u3002\u30dd\u30fc\u30ba\u3084 \u30af\u30e9\u30c3\u30b7\u30e5\u3067\u306f \u3053\u3082\u3063\u305f \u304a\u3068\u306b \u306a\u308a\u307e\u3059",
+          "\u305b\u3063\u3066\u3044 > \u30b5\u30a6\u30f3\u30c9\u306b \u30b8\u30e5\u30fc\u30af\u30dc\u30c3\u30af\u30b9"
         ]
       }
     },
@@ -496,19 +555,19 @@
         "The @ & ; ' ` ~ symbols are crisp pixels instead of blurry ones (game and launcher)"
       ],
       "tr": {
-        "title": "Daha şirin Nihal, net işaretler",
+        "title": "Daha \u015firin Nihal, net i\u015faretler",
         "notes": [
-          "Kedi Nihal daha şirin: iri parlak gözler, pembe yanaklar ve minik bir burun",
-          "İletişim adresi artık dev@kual.me",
-          "@ & ; ' ` ~ işaretleri artık bulanık değil, net piksellerle çiziliyor (oyun ve launcher)"
+          "Kedi Nihal daha \u015firin: iri parlak g\u00f6zler, pembe yanaklar ve minik bir burun",
+          "\u0130leti\u015fim adresi art\u0131k dev@kual.me",
+          "@ & ; ' ` ~ i\u015faretleri art\u0131k bulan\u0131k de\u011fil, net piksellerle \u00e7iziliyor (oyun ve launcher)"
         ]
       },
       "ja": {
-        "title": "もっと かわいい ニハル、くっきり きごう",
+        "title": "\u3082\u3063\u3068 \u304b\u308f\u3044\u3044 \u30cb\u30cf\u30eb\u3001\u304f\u3063\u304d\u308a \u304d\u3054\u3046",
         "notes": [
-          "ネコの ニハルが もっと かわいく: おおきな きらきらの め、ほっぺ、ちいさな はな",
-          "れんらくさきは dev@kual.me に なりました",
-          "@ & ; ' ` ~ の きごうが ぼやけず くっきり (ゲームと ランチャー)"
+          "\u30cd\u30b3\u306e \u30cb\u30cf\u30eb\u304c \u3082\u3063\u3068 \u304b\u308f\u3044\u304f: \u304a\u304a\u304d\u306a \u304d\u3089\u304d\u3089\u306e \u3081\u3001\u307b\u3063\u307a\u3001\u3061\u3044\u3055\u306a \u306f\u306a",
+          "\u308c\u3093\u3089\u304f\u3055\u304d\u306f dev@kual.me \u306b \u306a\u308a\u307e\u3057\u305f",
+          "@ & ; ' ` ~ \u306e \u304d\u3054\u3046\u304c \u307c\u3084\u3051\u305a \u304f\u3063\u304d\u308a (\u30b2\u30fc\u30e0\u3068 \u30e9\u30f3\u30c1\u30e3\u30fc)"
         ]
       }
     },
@@ -517,7 +576,7 @@
       "date": "2026-11-08",
       "title": "Logos, OG and Nihal",
       "notes": [
-        "The word under SKIXEL follows your language, drawn like the English SNOWBOUND: KARA GÖMÜLÜ in Turkish, スノーバウンド in Japanese (game and launcher)",
+        "The word under SKIXEL follows your language, drawn like the English SNOWBOUND: KARA G\u00d6M\u00dcL\u00dc in Turkish, \u30b9\u30ce\u30fc\u30d0\u30a6\u30f3\u30c9 in Japanese (game and launcher)",
         "The game stays in the language you chose after an update, and starts in English until you choose",
         "Features for closed-beta players have arrived",
         "Mochi the cat is now Nihal, drawn after a real calico cat",
@@ -526,21 +585,21 @@
       "tr": {
         "title": "Logolar, OG ve Nihal",
         "notes": [
-          "SKIXEL'in altındaki yazı diline göre değişir ve İngilizce SNOWBOUND gibi çizilir: Türkçede KARA GÖMÜLÜ, Japoncada スノーバウンド (oyun ve launcher)",
-          "Güncellemeden sonra oyun seçtiğin dilde kalır; sen seçene kadar İngilizce başlar",
-          "Kapalı beta oyuncuları için özellikler geldi",
-          "Kedi Mochi artık Nihal: gerçek bir üç renkli kediye göre çizildi",
-          "Skor tablosu: durum yazısı artık isim kutusunun üstüne binmiyor"
+          "SKIXEL'in alt\u0131ndaki yaz\u0131 diline g\u00f6re de\u011fi\u015fir ve \u0130ngilizce SNOWBOUND gibi \u00e7izilir: T\u00fcrk\u00e7ede KARA G\u00d6M\u00dcL\u00dc, Japoncada \u30b9\u30ce\u30fc\u30d0\u30a6\u30f3\u30c9 (oyun ve launcher)",
+          "G\u00fcncellemeden sonra oyun se\u00e7ti\u011fin dilde kal\u0131r; sen se\u00e7ene kadar \u0130ngilizce ba\u015flar",
+          "Kapal\u0131 beta oyuncular\u0131 i\u00e7in \u00f6zellikler geldi",
+          "Kedi Mochi art\u0131k Nihal: ger\u00e7ek bir \u00fc\u00e7 renkli kediye g\u00f6re \u00e7izildi",
+          "Skor tablosu: durum yaz\u0131s\u0131 art\u0131k isim kutusunun \u00fcst\u00fcne binmiyor"
         ]
       },
       "ja": {
-        "title": "ロゴ、OG、ニハル",
+        "title": "\u30ed\u30b4\u3001OG\u3001\u30cb\u30cf\u30eb",
         "notes": [
-          "SKIXEL の したの ことばが げんごに あわせて かわり、えいごの SNOWBOUND と おなじ デザインに: トルコごは KARA GÖMÜLÜ、にほんごは スノーバウンド (ゲームと ランチャー)",
-          "アップデートの あとも えらんだ げんごの まま。えらぶまでは えいごで はじまります",
-          "クローズドベータの プレイヤー むけの きのうが とうじょうしました",
-          "ネコの モチは ニハルに。ほんものの みけねこを モデルに かきました",
-          "ランキング: ステータスの もじが なまえの ランに かさならなく なりました"
+          "SKIXEL \u306e \u3057\u305f\u306e \u3053\u3068\u3070\u304c \u3052\u3093\u3054\u306b \u3042\u308f\u305b\u3066 \u304b\u308f\u308a\u3001\u3048\u3044\u3054\u306e SNOWBOUND \u3068 \u304a\u306a\u3058 \u30c7\u30b6\u30a4\u30f3\u306b: \u30c8\u30eb\u30b3\u3054\u306f KARA G\u00d6M\u00dcL\u00dc\u3001\u306b\u307b\u3093\u3054\u306f \u30b9\u30ce\u30fc\u30d0\u30a6\u30f3\u30c9 (\u30b2\u30fc\u30e0\u3068 \u30e9\u30f3\u30c1\u30e3\u30fc)",
+          "\u30a2\u30c3\u30d7\u30c7\u30fc\u30c8\u306e \u3042\u3068\u3082 \u3048\u3089\u3093\u3060 \u3052\u3093\u3054\u306e \u307e\u307e\u3002\u3048\u3089\u3076\u307e\u3067\u306f \u3048\u3044\u3054\u3067 \u306f\u3058\u307e\u308a\u307e\u3059",
+          "\u30af\u30ed\u30fc\u30ba\u30c9\u30d9\u30fc\u30bf\u306e \u30d7\u30ec\u30a4\u30e4\u30fc \u3080\u3051\u306e \u304d\u306e\u3046\u304c \u3068\u3046\u3058\u3087\u3046\u3057\u307e\u3057\u305f",
+          "\u30cd\u30b3\u306e \u30e2\u30c1\u306f \u30cb\u30cf\u30eb\u306b\u3002\u307b\u3093\u3082\u306e\u306e \u307f\u3051\u306d\u3053\u3092 \u30e2\u30c7\u30eb\u306b \u304b\u304d\u307e\u3057\u305f",
+          "\u30e9\u30f3\u30ad\u30f3\u30b0: \u30b9\u30c6\u30fc\u30bf\u30b9\u306e \u3082\u3058\u304c \u306a\u307e\u3048\u306e \u30e9\u30f3\u306b \u304b\u3055\u306a\u3089\u306a\u304f \u306a\u308a\u307e\u3057\u305f"
         ]
       }
     },
@@ -556,23 +615,23 @@
         "Notices at the side of the screen fit in Turkish and Japanese; Turkish uses 'enerji' for stamina"
       ],
       "tr": {
-        "title": "Seviyeler ve donanım",
+        "title": "Seviyeler ve donan\u0131m",
         "notes": [
-          "Kupalar seviye seviye ilerler: 500 m, 1000 m, 3000 m ... her seviye kurabiye öder, büyük adımlarda şeker ve bilet de verir (20 zincir, her biri en çok 14 seviye)",
-          "Daha çok görev: aynı anda 5 görev (ve 5 günlük görev), daha geniş bir havuzdan",
-          "Skor tablosu: bir skora dokun, nasıl yapıldığını gör: kayakçı, görünüm, evcil hayvan, aletler, canlanma sayısı, sürüm",
-          "Skor tablosundaki isimler benzersiz; Kual geliştiriciye ait ve DEV rozeti taşır",
-          "Ekranın yanındaki bildirimler Türkçe ve Japoncada sığıyor; Türkçede dayanıklılık yerine 'enerji' kullanılıyor"
+          "Kupalar seviye seviye ilerler: 500 m, 1000 m, 3000 m ... her seviye kurabiye \u00f6der, b\u00fcy\u00fck ad\u0131mlarda \u015feker ve bilet de verir (20 zincir, her biri en \u00e7ok 14 seviye)",
+          "Daha \u00e7ok g\u00f6rev: ayn\u0131 anda 5 g\u00f6rev (ve 5 g\u00fcnl\u00fck g\u00f6rev), daha geni\u015f bir havuzdan",
+          "Skor tablosu: bir skora dokun, nas\u0131l yap\u0131ld\u0131\u011f\u0131n\u0131 g\u00f6r: kayak\u00e7\u0131, g\u00f6r\u00fcn\u00fcm, evcil hayvan, aletler, canlanma say\u0131s\u0131, s\u00fcr\u00fcm",
+          "Skor tablosundaki isimler benzersiz; Kual geli\u015ftiriciye ait ve DEV rozeti ta\u015f\u0131r",
+          "Ekran\u0131n yan\u0131ndaki bildirimler T\u00fcrk\u00e7e ve Japoncada s\u0131\u011f\u0131yor; T\u00fcrk\u00e7ede dayan\u0131kl\u0131l\u0131k yerine 'enerji' kullan\u0131l\u0131yor"
         ]
       },
       "ja": {
-        "title": "レベルと そうび",
+        "title": "\u30ec\u30d9\u30eb\u3068 \u305d\u3046\u3073",
         "notes": [
-          "トロフィーが レベルアップ: 500m、1000m、3000m ... レベルごとに クッキー、おおきな ステップでは キャンディと チケットも (20シリーズ、さいだい 14レベル)",
-          "ミッションが ふえました: 5つ どうじに (デイリーも 5つ)、もっと ひろい プールから",
-          "ランキング: スコアを タップすると つくりかたが わかります: スキーヤー・おしゃれ・ペット・ガジェット・ふっかつ・バージョン",
-          "ランキングの なまえは 1人 1つ。Kual は かいはつしゃ せんようで DEV バッジが つきます",
-          "がめんの よこの おしらせが トルコごと にほんごでも はみだしません"
+          "\u30c8\u30ed\u30d5\u30a3\u30fc\u304c \u30ec\u30d9\u30eb\u30a2\u30c3\u30d7: 500m\u30011000m\u30013000m ... \u30ec\u30d9\u30eb\u3054\u3068\u306b \u30af\u30c3\u30ad\u30fc\u3001\u304a\u304a\u304d\u306a \u30b9\u30c6\u30c3\u30d7\u3067\u306f \u30ad\u30e3\u30f3\u30c7\u30a3\u3068 \u30c1\u30b1\u30c3\u30c8\u3082 (20\u30b7\u30ea\u30fc\u30ba\u3001\u3055\u3044\u3060\u3044 14\u30ec\u30d9\u30eb)",
+          "\u30df\u30c3\u30b7\u30e7\u30f3\u304c \u3075\u3048\u307e\u3057\u305f: 5\u3064 \u3069\u3046\u3058\u306b (\u30c7\u30a4\u30ea\u30fc\u3082 5\u3064)\u3001\u3082\u3063\u3068 \u3072\u308d\u3044 \u30d7\u30fc\u30eb\u304b\u3089",
+          "\u30e9\u30f3\u30ad\u30f3\u30b0: \u30b9\u30b3\u30a2\u3092 \u30bf\u30c3\u30d7\u3059\u308b\u3068 \u3064\u304f\u308a\u304b\u305f\u304c \u308f\u304b\u308a\u307e\u3059: \u30b9\u30ad\u30fc\u30e4\u30fc\u30fb\u304a\u3057\u3083\u308c\u30fb\u30da\u30c3\u30c8\u30fb\u30ac\u30b8\u30a7\u30c3\u30c8\u30fb\u3075\u3063\u304b\u3064\u30fb\u30d0\u30fc\u30b8\u30e7\u30f3",
+          "\u30e9\u30f3\u30ad\u30f3\u30b0\u306e \u306a\u307e\u3048\u306f 1\u4eba 1\u3064\u3002Kual \u306f \u304b\u3044\u306f\u3064\u3057\u3083 \u305b\u3093\u3088\u3046\u3067 DEV \u30d0\u30c3\u30b8\u304c \u3064\u304d\u307e\u3059",
+          "\u304c\u3081\u3093\u306e \u3088\u3053\u306e \u304a\u3057\u3089\u305b\u304c \u30c8\u30eb\u30b3\u3054\u3068 \u306b\u307b\u3093\u3054\u3067\u3082 \u306f\u307f\u3060\u3057\u307e\u305b\u3093"
         ]
       }
     },
@@ -585,17 +644,17 @@
         "Names with bad words (English, Turkish, Japanese) are removed from the leaderboard for good"
       ],
       "tr": {
-        "title": "Skor tablosu canlı",
+        "title": "Skor tablosu canl\u0131",
         "notes": [
-          "Skor tablosu açık: menüden Sıra'ya bas, bir isim seç ve en iyi skorunu gönder",
-          "Küfürlü ve kötü kelime içeren isimler skor tablosundan kalıcı olarak çıkarılır (İngilizce, Türkçe, Japonca)"
+          "Skor tablosu a\u00e7\u0131k: men\u00fcden S\u0131ra'ya bas, bir isim se\u00e7 ve en iyi skorunu g\u00f6nder",
+          "K\u00fcf\u00fcrl\u00fc ve k\u00f6t\u00fc kelime i\u00e7eren isimler skor tablosundan kal\u0131c\u0131 olarak \u00e7\u0131kar\u0131l\u0131r (\u0130ngilizce, T\u00fcrk\u00e7e, Japonca)"
         ]
       },
       "ja": {
-        "title": "ランキング こうかい",
+        "title": "\u30e9\u30f3\u30ad\u30f3\u30b0 \u3053\u3046\u304b\u3044",
         "notes": [
-          "ランキングが ひらきました: メニューの 順位を おして なまえを きめ、ベストスコアを おくろう",
-          "わるい ことばを ふくむ なまえは ランキングから えいきゅうに のぞかれます (えいご・トルコご・にほんご)"
+          "\u30e9\u30f3\u30ad\u30f3\u30b0\u304c \u3072\u3089\u304d\u307e\u3057\u305f: \u30e1\u30cb\u30e5\u30fc\u306e \u9806\u4f4d\u3092 \u304a\u3057\u3066 \u306a\u307e\u3048\u3092 \u304d\u3081\u3001\u30d9\u30b9\u30c8\u30b9\u30b3\u30a2\u3092 \u304a\u304f\u308d\u3046",
+          "\u308f\u308b\u3044 \u3053\u3068\u3070\u3092 \u3075\u304f\u3080 \u306a\u307e\u3048\u306f \u30e9\u30f3\u30ad\u30f3\u30b0\u304b\u3089 \u3048\u3044\u304d\u3085\u3046\u306b \u306e\u305e\u304b\u308c\u307e\u3059 (\u3048\u3044\u3054\u30fb\u30c8\u30eb\u30b3\u3054\u30fb\u306b\u307b\u3093\u3054)"
         ]
       }
     },
@@ -615,25 +674,25 @@
       "tr": {
         "title": "Skor tablosu",
         "notes": [
-          "Skor tablosu (menüde Sıra): Sonsuz, Günlük ve Haftalık için canlı tablolar; tüm oyun için tek isim, skorlar sadece Gönder'e basınca gönderilir (çevrimiçi sunucu gerekir)",
-          "Ara sahneleri atlamak için BOŞLUK'a (veya fareye / parmağa) basılı tut: yanlışlıkla basılan bir tuş artık atlatmaz",
-          "Şeker kamışı çok daha değerli: kayakçılar, görünüşler ve evcil hayvanlar çok daha fazla şeker ister (1000 kurabiye = 15 şeker); sadece şekerle kayakçı fiyatları da aynı orana uyar",
-          "Logodaki SNOWBOUND artık altın renginde, SKIXEL ile karışmaz",
-          "Oyun sen bir dil seçene kadar İngilizce açılır; başlatıcı oyunun dilini izler",
-          "Düğmeler üstüne gelince artık yerinden oynamaz",
-          "Başlatıcı bundan sonra kendini günceller: tekrar indirmene gerek yok"
+          "Skor tablosu (men\u00fcde S\u0131ra): Sonsuz, G\u00fcnl\u00fck ve Haftal\u0131k i\u00e7in canl\u0131 tablolar; t\u00fcm oyun i\u00e7in tek isim, skorlar sadece G\u00f6nder'e bas\u0131nca g\u00f6nderilir (\u00e7evrimi\u00e7i sunucu gerekir)",
+          "Ara sahneleri atlamak i\u00e7in BO\u015eLUK'a (veya fareye / parma\u011fa) bas\u0131l\u0131 tut: yanl\u0131\u015fl\u0131kla bas\u0131lan bir tu\u015f art\u0131k atlatmaz",
+          "\u015eeker kam\u0131\u015f\u0131 \u00e7ok daha de\u011ferli: kayak\u00e7\u0131lar, g\u00f6r\u00fcn\u00fc\u015fler ve evcil hayvanlar \u00e7ok daha fazla \u015feker ister (1000 kurabiye = 15 \u015feker); sadece \u015fekerle kayak\u00e7\u0131 fiyatlar\u0131 da ayn\u0131 orana uyar",
+          "Logodaki SNOWBOUND art\u0131k alt\u0131n renginde, SKIXEL ile kar\u0131\u015fmaz",
+          "Oyun sen bir dil se\u00e7ene kadar \u0130ngilizce a\u00e7\u0131l\u0131r; ba\u015flat\u0131c\u0131 oyunun dilini izler",
+          "D\u00fc\u011fmeler \u00fcst\u00fcne gelince art\u0131k yerinden oynamaz",
+          "Ba\u015flat\u0131c\u0131 bundan sonra kendini g\u00fcnceller: tekrar indirmene gerek yok"
         ]
       },
       "ja": {
-        "title": "ランキング",
+        "title": "\u30e9\u30f3\u30ad\u30f3\u30b0",
         "notes": [
-          "ランキング (メニューの 順位): エンドレス・デイリー・ウィークリーの ライブランキング。なまえは ゲームぜんたいで 1つ、スコアは「とうこう」を おしたときだけ おくられます (オンラインサーバーが ひつよう)",
-          "ムービーの スキップは スペース (または マウス / ゆび) の ながおし: まちがえて おしても とばされません",
-          "キャンディケインの かちが ぐんと あがりました: スキーヤー・おしゃれ・ペットは ずっと おおくの キャンディが ひつよう (クッキー1000こ = キャンディ15こ)。キャンディだけで かう スキーヤーの ねだんも おなじ わりあい",
-          "ロゴの SNOWBOUND を きんいろに: SKIXEL と まざりません",
-          "げんごを えらぶまでは えいごで はじまります。ランチャーは ゲームの げんごに あわせます",
-          "ボタンに カーソルを あわせても うごかなく なりました",
-          "ランチャーは これから じぶんで こうしんします: もう ダウンロードしなおす ひつようは ありません"
+          "\u30e9\u30f3\u30ad\u30f3\u30b0 (\u30e1\u30cb\u30e5\u30fc\u306e \u9806\u4f4d): \u30a8\u30f3\u30c9\u30ec\u30b9\u30fb\u30c7\u30a4\u30ea\u30fc\u30fb\u30a6\u30a3\u30fc\u30af\u30ea\u30fc\u306e \u30e9\u30a4\u30d6\u30e9\u30f3\u30ad\u30f3\u30b0\u3002\u306a\u307e\u3048\u306f \u30b2\u30fc\u30e0\u305c\u3093\u305f\u3044\u3067 1\u3064\u3001\u30b9\u30b3\u30a2\u306f\u300c\u3068\u3046\u3053\u3046\u300d\u3092 \u304a\u3057\u305f\u3068\u304d\u3060\u3051 \u304a\u304f\u3089\u308c\u307e\u3059 (\u30aa\u30f3\u30e9\u30a4\u30f3\u30b5\u30fc\u30d0\u30fc\u304c \u3072\u3064\u3088\u3046)",
+          "\u30e0\u30fc\u30d3\u30fc\u306e \u30b9\u30ad\u30c3\u30d7\u306f \u30b9\u30da\u30fc\u30b9 (\u307e\u305f\u306f \u30de\u30a6\u30b9 / \u3086\u3073) \u306e \u306a\u304c\u304a\u3057: \u307e\u3061\u304c\u3048\u3066 \u304a\u3057\u3066\u3082 \u3068\u3070\u3055\u308c\u307e\u305b\u3093",
+          "\u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u306e \u304b\u3061\u304c \u3050\u3093\u3068 \u3042\u304c\u308a\u307e\u3057\u305f: \u30b9\u30ad\u30fc\u30e4\u30fc\u30fb\u304a\u3057\u3083\u308c\u30fb\u30da\u30c3\u30c8\u306f \u305a\u3063\u3068 \u304a\u304a\u304f\u306e \u30ad\u30e3\u30f3\u30c7\u30a3\u304c \u3072\u3064\u3088\u3046 (\u30af\u30c3\u30ad\u30fc1000\u3053 = \u30ad\u30e3\u30f3\u30c7\u30a315\u3053)\u3002\u30ad\u30e3\u30f3\u30c7\u30a3\u3060\u3051\u3067 \u304b\u3046 \u30b9\u30ad\u30fc\u30e4\u30fc\u306e \u306d\u3060\u3093\u3082 \u304a\u306a\u3058 \u308f\u308a\u3042\u3044",
+          "\u30ed\u30b4\u306e SNOWBOUND \u3092 \u304d\u3093\u3044\u308d\u306b: SKIXEL \u3068 \u307e\u3056\u308a\u307e\u305b\u3093",
+          "\u3052\u3093\u3054\u3092 \u3048\u3089\u3076\u307e\u3067\u306f \u3048\u3044\u3054\u3067 \u306f\u3058\u307e\u308a\u307e\u3059\u3002\u30e9\u30f3\u30c1\u30e3\u30fc\u306f \u30b2\u30fc\u30e0\u306e \u3052\u3093\u3054\u306b \u3042\u308f\u305b\u307e\u3059",
+          "\u30dc\u30bf\u30f3\u306b \u30ab\u30fc\u30bd\u30eb\u3092 \u3042\u308f\u305b\u3066\u3082 \u3046\u3054\u304b\u306a\u304f \u306a\u308a\u307e\u3057\u305f",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc\u306f \u3053\u308c\u304b\u3089 \u3058\u3076\u3093\u3067 \u3053\u3046\u3057\u3093\u3057\u307e\u3059: \u3082\u3046 \u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u3057\u306a\u304a\u3059 \u3072\u3064\u3088\u3046\u306f \u3042\u308a\u307e\u305b\u3093"
         ]
       }
     },
@@ -649,17 +708,17 @@
       "tr": {
         "title": "Diller",
         "notes": [
-          "Türkçe ve Japonca: dili Ayarlar > Oyun'dan seç (sen seçene kadar İngilizce)",
-          "Başlatıcı da bu dilleri konuşur ve bu listeyi senin dilinde gösterir",
-          "Oyundaki, mağazadaki, ara sahnelerdeki ve rehberdeki tüm metinler çevrildi"
+          "T\u00fcrk\u00e7e ve Japonca: dili Ayarlar > Oyun'dan se\u00e7 (sen se\u00e7ene kadar \u0130ngilizce)",
+          "Ba\u015flat\u0131c\u0131 da bu dilleri konu\u015fur ve bu listeyi senin dilinde g\u00f6sterir",
+          "Oyundaki, ma\u011fazadaki, ara sahnelerdeki ve rehberdeki t\u00fcm metinler \u00e7evrildi"
         ]
       },
       "ja": {
-        "title": "げんご",
+        "title": "\u3052\u3093\u3054",
         "notes": [
-          "トルコごと にほんごに たいおう: せってい > ゲームで げんごを えらべます (えらぶまでは えいご)",
-          "ランチャーも おなじ げんごで、この リストも じぶんの げんごで ひょうじ",
-          "ゲーム・ショップ・ムービー・ガイドの すべての テキストを ほんやく"
+          "\u30c8\u30eb\u30b3\u3054\u3068 \u306b\u307b\u3093\u3054\u306b \u305f\u3044\u304a\u3046: \u305b\u3063\u3066\u3044 > \u30b2\u30fc\u30e0\u3067 \u3052\u3093\u3054\u3092 \u3048\u3089\u3079\u307e\u3059 (\u3048\u3089\u3076\u307e\u3067\u306f \u3048\u3044\u3054)",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc\u3082 \u304a\u306a\u3058 \u3052\u3093\u3054\u3067\u3001\u3053\u306e \u30ea\u30b9\u30c8\u3082 \u3058\u3076\u3093\u306e \u3052\u3093\u3054\u3067 \u3072\u3087\u3046\u3058",
+          "\u30b2\u30fc\u30e0\u30fb\u30b7\u30e7\u30c3\u30d7\u30fb\u30e0\u30fc\u30d3\u30fc\u30fb\u30ac\u30a4\u30c9\u306e \u3059\u3079\u3066\u306e \u30c6\u30ad\u30b9\u30c8\u3092 \u307b\u3093\u3084\u304f"
         ]
       }
     },
@@ -672,17 +731,17 @@
         "Grandfather can do tricks like everyone else again; Russian's shield returns at its old pace"
       ],
       "tr": {
-        "title": "Artık kusur yok",
+        "title": "Art\u0131k kusur yok",
         "notes": [
-          "Tüm kayakçıların kusurları kalktı: sadece özellikleri ve yetenekleri var",
-          "Dede artık herkes gibi numara yapabilir; Rus'un kalkanı eski hızında geri gelir"
+          "T\u00fcm kayak\u00e7\u0131lar\u0131n kusurlar\u0131 kalkt\u0131: sadece \u00f6zellikleri ve yetenekleri var",
+          "Dede art\u0131k herkes gibi numara yapabilir; Rus'un kalkan\u0131 eski h\u0131z\u0131nda geri gelir"
         ]
       },
       "ja": {
-        "title": "デバフなし",
+        "title": "\u30c7\u30d0\u30d5\u306a\u3057",
         "notes": [
-          "すべての スキーヤーの デバフを なくしました: とくせいと のうりょくだけです",
-          "おじいちゃんも ふつうに トリックが できます。ロシアじんの シールドも もとの はやさで ふっかつ"
+          "\u3059\u3079\u3066\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u306e \u30c7\u30d0\u30d5\u3092 \u306a\u304f\u3057\u307e\u3057\u305f: \u3068\u304f\u305b\u3044\u3068 \u306e\u3046\u308a\u3087\u304f\u3060\u3051\u3067\u3059",
+          "\u304a\u3058\u3044\u3061\u3083\u3093\u3082 \u3075\u3064\u3046\u306b \u30c8\u30ea\u30c3\u30af\u304c \u3067\u304d\u307e\u3059\u3002\u30ed\u30b7\u30a2\u3058\u3093\u306e \u30b7\u30fc\u30eb\u30c9\u3082 \u3082\u3068\u306e \u306f\u3084\u3055\u3067 \u3075\u3063\u304b\u3064"
         ]
       }
     },
@@ -695,17 +754,17 @@
         "Launcher 1.2 always fetches a fresh changelog"
       ],
       "tr": {
-        "title": "Rus düzeltmesi",
+        "title": "Rus d\u00fczeltmesi",
         "notes": [
-          "Rus: sadece kalkanı kusurlu oldu (çok daha geç geri gelir); şerit değiştirme yine %15 yavaş, zıplama normal",
-          "Başlatıcı 1.2 her zaman güncel değişiklik listesini getirir"
+          "Rus: sadece kalkan\u0131 kusurlu oldu (\u00e7ok daha ge\u00e7 geri gelir); \u015ferit de\u011fi\u015ftirme yine %15 yava\u015f, z\u0131plama normal",
+          "Ba\u015flat\u0131c\u0131 1.2 her zaman g\u00fcncel de\u011fi\u015fiklik listesini getirir"
         ]
       },
       "ja": {
-        "title": "ロシアじん しゅうせい",
+        "title": "\u30ed\u30b7\u30a2\u3058\u3093 \u3057\u3085\u3046\u305b\u3044",
         "notes": [
-          "ロシアじん: シールドだけ よわく なりました (ふっかつが おそい)。レーンいどうは また 15%おそく、ジャンプは ふつう",
-          "ランチャー1.2は いつも さいしんの こうしんれきしを とってきます"
+          "\u30ed\u30b7\u30a2\u3058\u3093: \u30b7\u30fc\u30eb\u30c9\u3060\u3051 \u3088\u308f\u304f \u306a\u308a\u307e\u3057\u305f (\u3075\u3063\u304b\u3064\u304c \u304a\u305d\u3044)\u3002\u30ec\u30fc\u30f3\u3044\u3069\u3046\u306f \u307e\u305f 15%\u304a\u305d\u304f\u3001\u30b8\u30e3\u30f3\u30d7\u306f \u3075\u3064\u3046",
+          "\u30e9\u30f3\u30c1\u30e3\u30fc1.2\u306f \u3044\u3064\u3082 \u3055\u3044\u3057\u3093\u306e \u3053\u3046\u3057\u3093\u308c\u304d\u3057\u3092 \u3068\u3063\u3066\u304d\u307e\u3059"
         ]
       }
     },
@@ -721,17 +780,17 @@
       "tr": {
         "title": "Adil fiyatlar",
         "notes": [
-          "Fiyatlar artık eşyanın gerçekten ne yaptığına göre: görünüşler ve küçük özellikler ucuz",
-          "Oyunu değiştiren güçlü eşyalar pahalı kaldı: termos, yağ, eldiven, atkı, karışık kuruyemiş, kızak; en güçlüleri gümüş veya altın bilet ister",
-          "Birçok görünüş ve iz daha ucuz (izler 1000, altın parçalar 4000, sörf tahtası 4300)"
+          "Fiyatlar art\u0131k e\u015fyan\u0131n ger\u00e7ekten ne yapt\u0131\u011f\u0131na g\u00f6re: g\u00f6r\u00fcn\u00fc\u015fler ve k\u00fc\u00e7\u00fck \u00f6zellikler ucuz",
+          "Oyunu de\u011fi\u015ftiren g\u00fc\u00e7l\u00fc e\u015fyalar pahal\u0131 kald\u0131: termos, ya\u011f, eldiven, atk\u0131, kar\u0131\u015f\u0131k kuruyemi\u015f, k\u0131zak; en g\u00fc\u00e7l\u00fcleri g\u00fcm\u00fc\u015f veya alt\u0131n bilet ister",
+          "Bir\u00e7ok g\u00f6r\u00fcn\u00fc\u015f ve iz daha ucuz (izler 1000, alt\u0131n par\u00e7alar 4000, s\u00f6rf tahtas\u0131 4300)"
         ]
       },
       "ja": {
-        "title": "てきせいかかく",
+        "title": "\u3066\u304d\u305b\u3044\u304b\u304b\u304f",
         "notes": [
-          "かかくは アイテムの こうかに あわせました: みための ものや ちいさな とくせいは やすい",
-          "ゲームを かえる つよい アイテムは たかいまま: すいとう・ワックス・ミトン・マフラー・トレイルミックス・そり。いちばん つよいものは ぎんか きんの チケットが ひつよう",
-          "おしゃれと あとの かかくを さげました (あと 1000、きんパーツ 4000、サーフボード 4300)"
+          "\u304b\u304b\u304f\u306f \u30a2\u30a4\u30c6\u30e0\u306e \u3053\u3046\u304b\u306b \u3042\u308f\u305b\u307e\u3057\u305f: \u307f\u305f\u3081\u306e \u3082\u306e\u3084 \u3061\u3044\u3055\u306a \u3068\u304f\u305b\u3044\u306f \u3084\u3059\u3044",
+          "\u30b2\u30fc\u30e0\u3092 \u304b\u3048\u308b \u3064\u3088\u3044 \u30a2\u30a4\u30c6\u30e0\u306f \u305f\u304b\u3044\u307e\u307e: \u3059\u3044\u3068\u3046\u30fb\u30ef\u30c3\u30af\u30b9\u30fb\u30df\u30c8\u30f3\u30fb\u30de\u30d5\u30e9\u30fc\u30fb\u30c8\u30ec\u30a4\u30eb\u30df\u30c3\u30af\u30b9\u30fb\u305d\u308a\u3002\u3044\u3061\u3070\u3093 \u3064\u3088\u3044\u3082\u306e\u306f \u304e\u3093\u304b \u304d\u3093\u306e \u30c1\u30b1\u30c3\u30c8\u304c \u3072\u3064\u3088\u3046",
+          "\u304a\u3057\u3083\u308c\u3068 \u3042\u3068\u306e \u304b\u304b\u304f\u3092 \u3055\u3052\u307e\u3057\u305f (\u3042\u3068 1000\u3001\u304d\u3093\u30d1\u30fc\u30c4 4000\u3001\u30b5\u30fc\u30d5\u30dc\u30fc\u30c9 4300)"
         ]
       }
     },
@@ -745,13 +804,13 @@
       "tr": {
         "title": "Dede ve Rus",
         "notes": [
-          "Dede: rampa ve uçurumlardan iki numara, üçüncüsü imza hareketi, en fazla üç"
+          "Dede: rampa ve u\u00e7urumlardan iki numara, \u00fc\u00e7\u00fcnc\u00fcs\u00fc imza hareketi, en fazla \u00fc\u00e7"
         ]
       },
       "ja": {
-        "title": "おじいちゃんと ロシアじん",
+        "title": "\u304a\u3058\u3044\u3061\u3083\u3093\u3068 \u30ed\u30b7\u30a2\u3058\u3093",
         "notes": [
-          "おじいちゃん: ジャンプだいと がけで トリック2かい、3かいめは シグネチャー。さいだい 3かい"
+          "\u304a\u3058\u3044\u3061\u3083\u3093: \u30b8\u30e3\u30f3\u30d7\u3060\u3044\u3068 \u304c\u3051\u3067 \u30c8\u30ea\u30c3\u30af2\u304b\u3044\u30013\u304b\u3044\u3081\u306f \u30b7\u30b0\u30cd\u30c1\u30e3\u30fc\u3002\u3055\u3044\u3060\u3044 3\u304b\u3044"
         ]
       }
     },
@@ -766,21 +825,21 @@
         "Debug check for buttons and text that do not fit (--uicheck)"
       ],
       "tr": {
-        "title": "Şeker kamışları",
+        "title": "\u015eeker kam\u0131\u015flar\u0131",
         "notes": [
-          "Her kayakçı sadece şeker kamışıyla (kurabiyesiz) ya da kurabiye + şekerle satın alınabilir",
-          "Hikaye kayakçıları (Penguen, Su Samuru...) sadece kendi dağında tanışılır; yine KAYAKÇILAR'dan satın alırsın",
-          "Oyun, fiyatların gerçek oyuna uyması için her koşuyu economy_log.csv dosyasına yazar",
-          "Sığmayan düğme ve yazıları bulan hata ayıklama kontrolü (--uicheck)"
+          "Her kayak\u00e7\u0131 sadece \u015feker kam\u0131\u015f\u0131yla (kurabiyesiz) ya da kurabiye + \u015fekerle sat\u0131n al\u0131nabilir",
+          "Hikaye kayak\u00e7\u0131lar\u0131 (Penguen, Su Samuru...) sadece kendi da\u011f\u0131nda tan\u0131\u015f\u0131l\u0131r; yine KAYAK\u00c7ILAR'dan sat\u0131n al\u0131rs\u0131n",
+          "Oyun, fiyatlar\u0131n ger\u00e7ek oyuna uymas\u0131 i\u00e7in her ko\u015fuyu economy_log.csv dosyas\u0131na yazar",
+          "S\u0131\u011fmayan d\u00fc\u011fme ve yaz\u0131lar\u0131 bulan hata ay\u0131klama kontrol\u00fc (--uicheck)"
         ]
       },
       "ja": {
-        "title": "キャンディケイン",
+        "title": "\u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3",
         "notes": [
-          "すべての スキーヤーを キャンディケインだけ (クッキーなし) でも、クッキー+キャンディでも かえます",
-          "ストーリーの スキーヤー (ペンギン・カワウソなど) は その山で であうだけ。かうのは スキーヤーがめんで",
-          "ゲームは かかくを じっさいの プレイに あわせるため、まいかい economy_log.csv に きろくします",
-          "はみだす ボタンと もじを みつける デバッグチェック (--uicheck)"
+          "\u3059\u3079\u3066\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u3092 \u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u3060\u3051 (\u30af\u30c3\u30ad\u30fc\u306a\u3057) \u3067\u3082\u3001\u30af\u30c3\u30ad\u30fc+\u30ad\u30e3\u30f3\u30c7\u30a3\u3067\u3082 \u304b\u3048\u307e\u3059",
+          "\u30b9\u30c8\u30fc\u30ea\u30fc\u306e \u30b9\u30ad\u30fc\u30e4\u30fc (\u30da\u30f3\u30ae\u30f3\u30fb\u30ab\u30ef\u30a6\u30bd\u306a\u3069) \u306f \u305d\u306e\u5c71\u3067 \u3067\u3042\u3046\u3060\u3051\u3002\u304b\u3046\u306e\u306f \u30b9\u30ad\u30fc\u30e4\u30fc\u304c\u3081\u3093\u3067",
+          "\u30b2\u30fc\u30e0\u306f \u304b\u304b\u304f\u3092 \u3058\u3063\u3055\u3044\u306e \u30d7\u30ec\u30a4\u306b \u3042\u308f\u305b\u308b\u305f\u3081\u3001\u307e\u3044\u304b\u3044 economy_log.csv \u306b \u304d\u308d\u304f\u3057\u307e\u3059",
+          "\u306f\u307f\u3060\u3059 \u30dc\u30bf\u30f3\u3068 \u3082\u3058\u3092 \u307f\u3064\u3051\u308b \u30c7\u30d0\u30c3\u30b0\u30c1\u30a7\u30c3\u30af (--uicheck)"
         ]
       }
     },
@@ -801,33 +860,33 @@
         "Rock rows never wall off the whole road"
       ],
       "tr": {
-        "title": "Açık Beta",
+        "title": "A\u00e7\u0131k Beta",
         "notes": [
-          "Açık beta!",
-          "4 yeni kayakçı: Flamingo, Sosis Köpek, Kanguru, Ahtapot Dalgıç (kendi tahtaları, özellikleri ve yetenekleri)",
-          "Efektlerin arkasında kalan yumuşak yeni müzik",
-          "Bronz, gümüş ve altın biletler: uzak dağlar daha iyi öder, bazı eşyalar bilet ister",
-          "Kayakçılar kurabiye ve şekerle satın alınır; geliştirmeler ve oyunu değiştiren eşyalar çok daha pahalı",
-          "Şeker ile canlanma sadece Sonsuz'da; Mochi koşu başına bir kez canlandırır",
-          "Penguen, Zencefilli Kurabiye, Yeti ve Kral Kurabiye'ye kendi kayak çifti; Kardan Adam kızağında",
-          "Numaralar: havada yukarıya tekrar bas ve basılı tut; hareketler atladığın şeye göre değişir",
-          "Arkadan kar topunun üstünden atlamak enerji verir; bantlar iter; ince buz çatlar ve kırılır",
-          "Taş sıraları yolu asla tamamen kapatmaz"
+          "A\u00e7\u0131k beta!",
+          "4 yeni kayak\u00e7\u0131: Flamingo, Sosis K\u00f6pek, Kanguru, Ahtapot Dalg\u0131\u00e7 (kendi tahtalar\u0131, \u00f6zellikleri ve yetenekleri)",
+          "Efektlerin arkas\u0131nda kalan yumu\u015fak yeni m\u00fczik",
+          "Bronz, g\u00fcm\u00fc\u015f ve alt\u0131n biletler: uzak da\u011flar daha iyi \u00f6der, baz\u0131 e\u015fyalar bilet ister",
+          "Kayak\u00e7\u0131lar kurabiye ve \u015fekerle sat\u0131n al\u0131n\u0131r; geli\u015ftirmeler ve oyunu de\u011fi\u015ftiren e\u015fyalar \u00e7ok daha pahal\u0131",
+          "\u015eeker ile canlanma sadece Sonsuz'da; Mochi ko\u015fu ba\u015f\u0131na bir kez canland\u0131r\u0131r",
+          "Penguen, Zencefilli Kurabiye, Yeti ve Kral Kurabiye'ye kendi kayak \u00e7ifti; Kardan Adam k\u0131za\u011f\u0131nda",
+          "Numaralar: havada yukar\u0131ya tekrar bas ve bas\u0131l\u0131 tut; hareketler atlad\u0131\u011f\u0131n \u015feye g\u00f6re de\u011fi\u015fir",
+          "Arkadan kar topunun \u00fcst\u00fcnden atlamak enerji verir; bantlar iter; ince buz \u00e7atlar ve k\u0131r\u0131l\u0131r",
+          "Ta\u015f s\u0131ralar\u0131 yolu asla tamamen kapatmaz"
         ]
       },
       "ja": {
-        "title": "オープンベータ",
+        "title": "\u30aa\u30fc\u30d7\u30f3\u30d9\u30fc\u30bf",
         "notes": [
-          "オープンベータ かいし!",
-          "あたらしい スキーヤー 4にん: フラミンゴ・ダックスフント・カンガルー・タコダイバー (じぶんの ボード・とくせい・のうりょくつき)",
-          "こうかおんの うしろに かくれる やわらかい あたらしい おんがく",
-          "ブロンズ・ぎん・きんの チケット: とおい 山ほど いいものが もらえて、チケットで かえる アイテムも",
-          "スキーヤーは クッキーと キャンディで かいます。きょうかと ゲームを かえる アイテムは ずっと たかく",
-          "キャンディでの ふっかつは エンドレスだけ。モチは 1かいの ランで 1かい",
-          "ペンギン・ジンジャーブレッド・イエティ・キングクッキーに じぶんの スキー。ゆきだるまは おさらに のる",
-          "トリック: くうちゅうで もういちど うえを おして ホールド。ジャンプした ものに よって うごきが かわる",
-          "うしろからの ゆきだまを とびこえると スタミナ。ベルトコンベアは おす。うすい こおりは われる",
-          "いわの ならびが みちを ぜんぶ ふさぐことは ありません"
+          "\u30aa\u30fc\u30d7\u30f3\u30d9\u30fc\u30bf \u304b\u3044\u3057!",
+          "\u3042\u305f\u3089\u3057\u3044 \u30b9\u30ad\u30fc\u30e4\u30fc 4\u306b\u3093: \u30d5\u30e9\u30df\u30f3\u30b4\u30fb\u30c0\u30c3\u30af\u30b9\u30d5\u30f3\u30c8\u30fb\u30ab\u30f3\u30ac\u30eb\u30fc\u30fb\u30bf\u30b3\u30c0\u30a4\u30d0\u30fc (\u3058\u3076\u3093\u306e \u30dc\u30fc\u30c9\u30fb\u3068\u304f\u305b\u3044\u30fb\u306e\u3046\u308a\u3087\u304f\u3064\u304d)",
+          "\u3053\u3046\u304b\u304a\u3093\u306e \u3046\u3057\u308d\u306b \u304b\u304f\u308c\u308b \u3084\u308f\u3089\u304b\u3044 \u3042\u305f\u3089\u3057\u3044 \u304a\u3093\u304c\u304f",
+          "\u30d6\u30ed\u30f3\u30ba\u30fb\u304e\u3093\u30fb\u304d\u3093\u306e \u30c1\u30b1\u30c3\u30c8: \u3068\u304a\u3044 \u5c71\u307b\u3069 \u3044\u3044\u3082\u306e\u304c \u3082\u3089\u3048\u3066\u3001\u30c1\u30b1\u30c3\u30c8\u3067 \u304b\u3048\u308b \u30a2\u30a4\u30c6\u30e0\u3082",
+          "\u30b9\u30ad\u30fc\u30e4\u30fc\u306f \u30af\u30c3\u30ad\u30fc\u3068 \u30ad\u30e3\u30f3\u30c7\u30a3\u3067 \u304b\u3044\u307e\u3059\u3002\u304d\u3087\u3046\u304b\u3068 \u30b2\u30fc\u30e0\u3092 \u304b\u3048\u308b \u30a2\u30a4\u30c6\u30e0\u306f \u305a\u3063\u3068 \u305f\u304b\u304f",
+          "\u30ad\u30e3\u30f3\u30c7\u30a3\u3067\u306e \u3075\u3063\u304b\u3064\u306f \u30a8\u30f3\u30c9\u30ec\u30b9\u3060\u3051\u3002\u30e2\u30c1\u306f 1\u304b\u3044\u306e \u30e9\u30f3\u3067 1\u304b\u3044",
+          "\u30da\u30f3\u30ae\u30f3\u30fb\u30b8\u30f3\u30b8\u30e3\u30fc\u30d6\u30ec\u30c3\u30c9\u30fb\u30a4\u30a8\u30c6\u30a3\u30fb\u30ad\u30f3\u30b0\u30af\u30c3\u30ad\u30fc\u306b \u3058\u3076\u3093\u306e \u30b9\u30ad\u30fc\u3002\u3086\u304d\u3060\u308b\u307e\u306f \u304a\u3055\u3089\u306b \u306e\u308b",
+          "\u30c8\u30ea\u30c3\u30af: \u304f\u3046\u3061\u3085\u3046\u3067 \u3082\u3046\u3044\u3061\u3069 \u3046\u3048\u3092 \u304a\u3057\u3066 \u30db\u30fc\u30eb\u30c9\u3002\u30b8\u30e3\u30f3\u30d7\u3057\u305f \u3082\u306e\u306b \u3088\u3063\u3066 \u3046\u3054\u304d\u304c \u304b\u308f\u308b",
+          "\u3046\u3057\u308d\u304b\u3089\u306e \u3086\u304d\u3060\u307e\u3092 \u3068\u3073\u3053\u3048\u308b\u3068 \u30b9\u30bf\u30df\u30ca\u3002\u30d9\u30eb\u30c8\u30b3\u30f3\u30d9\u30a2\u306f \u304a\u3059\u3002\u3046\u3059\u3044 \u3053\u304a\u308a\u306f \u308f\u308c\u308b",
+          "\u3044\u308f\u306e \u306a\u3089\u3073\u304c \u307f\u3061\u3092 \u305c\u3093\u3076 \u3075\u3055\u3050\u3053\u3068\u306f \u3042\u308a\u307e\u305b\u3093"
         ]
       }
     },
@@ -842,63 +901,63 @@
         "Pets leave your tracks"
       ],
       "tr": {
-        "title": "Kayıt yuvaları",
+        "title": "Kay\u0131t yuvalar\u0131",
         "notes": [
-          "3 kayıt yuvası",
-          "Tahtalar her kayakçıya uyar",
+          "3 kay\u0131t yuvas\u0131",
+          "Tahtalar her kayak\u00e7\u0131ya uyar",
           "Daha sakin aurora",
-          "Evcil hayvanlar senin izlerini bırakır"
+          "Evcil hayvanlar senin izlerini b\u0131rak\u0131r"
         ]
       },
       "ja": {
-        "title": "セーブスロット",
+        "title": "\u30bb\u30fc\u30d6\u30b9\u30ed\u30c3\u30c8",
         "notes": [
-          "セーブスロット 3つ",
-          "ボードが どの スキーヤーにも ぴったり",
-          "おだやかな オーロラ",
-          "ペットも あとを のこします"
+          "\u30bb\u30fc\u30d6\u30b9\u30ed\u30c3\u30c8 3\u3064",
+          "\u30dc\u30fc\u30c9\u304c \u3069\u306e \u30b9\u30ad\u30fc\u30e4\u30fc\u306b\u3082 \u3074\u3063\u305f\u308a",
+          "\u304a\u3060\u3084\u304b\u306a \u30aa\u30fc\u30ed\u30e9",
+          "\u30da\u30c3\u30c8\u3082 \u3042\u3068\u3092 \u306e\u3053\u3057\u307e\u3059"
         ]
       }
     }
   ],
   "launcher": {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "platforms": {
       "windows": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-Windows.exe",
-        "sha256": "0933a885fe1889e8a8c3be4990e7490dd0f45b832c451dfa50b67724b2494cc9",
-        "size": 84797392
+        "sha256": "44cffeb34d163b34b089ccbdb9a9aa3dd61ce68f7feadfb46cf9151477e91448",
+        "size": 84782336
       },
       "linux": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-Linux.x86_64",
-        "sha256": "9f68e550e13594177b979c0d8ac3d80b58731a47c6432a8961cd47ec84892341",
-        "size": 66657200
+        "sha256": "d51a1fa315719d0a1438640ff022abf5db904e1790ecbf846aa9db48cf1f6ada",
+        "size": 66642128
       },
       "macos": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-macOS.zip",
-        "sha256": "1f74bc16dd4e53f0b2b60baab30ef94920a5da54fa5ef3ea1b4e47b270a1948d",
-        "size": 52492869
+        "sha256": "af1607b34095fbc547d8793c9bd61bf2be2b6fe126154979b6d0c1b23eabb3ab",
+        "size": 52515273
       }
     }
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.40.0.zip",
-      "sha256": "b885743da165a4c3cf36b0b98af41540fea1d7780fbead5b2f515b17afb0c9f3",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.41.0.zip",
+      "sha256": "485abdf6f4f795937c32db0cd6128f2dda22b6d194169a323646a60a70a89017",
       "exe": "SkixelSnowbound.exe",
-      "size": 67639650
+      "size": 71951568
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.40.0.zip",
-      "sha256": "c5beb26986b6c6ae1e28350975dffb9f741fa81170a3139ab66ca30be042273c",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.41.0.zip",
+      "sha256": "8d36c9bf500c255a86de2a07ccd0ba9c5f279940e7d4ccab9fa9fd2066f6ba5d",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 61608877
+      "size": 65942936
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.40.0.zip",
-      "sha256": "7d121df2f938c747a1ad162996ecdae7b70a6748a2c6c9afc921dfc250ea7173",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.41.0.zip",
+      "sha256": "f6a42b03015895abc004462374dd7c0f994f151d4feb6a73493ccc254ff01504",
       "exe": "Skixel RELOADED.app",
-      "size": 89372149
+      "size": 93741415
     }
   }
 }
