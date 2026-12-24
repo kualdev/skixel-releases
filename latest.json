@@ -1,7 +1,33 @@
 {
-  "version": "0.46.0",
-  "notes": "Light and sound",
+  "version": "0.47.0",
+  "notes": "New cutscenes",
   "history": [
+    {
+      "version": "0.47.0",
+      "date": "2026-12-24",
+      "title": "New cutscenes",
+      "notes": [
+        "Cutscenes: all of them made again, with light and shadow, close-ups and subtitles",
+        "New lines: once you have finished the Big Descent, the camps, the slopes, the bosses and your home have other things to say. It keeps changing with every finish",
+        "Fixed: cookies and other things to pick up could hang in the air during a boss fight"
+      ],
+      "tr": {
+        "title": "Yeni ara sahneler",
+        "notes": [
+          "Ara sahneler: hepsi \u0131\u015f\u0131k ve g\u00f6lge, yak\u0131n \u00e7ekim ve altyaz\u0131yla ba\u015ftan yap\u0131ld\u0131",
+          "Yeni konu\u015fmalar: B\u00fcy\u00fck \u0130ni\u015f'i bitirdikten sonra kamplarda, pistte, boss'larda ve evde ba\u015fka s\u00f6zler duyars\u0131n. Her bitiri\u015fte yine de\u011fi\u015fir",
+          "D\u00fczeltildi: boss d\u00f6v\u00fc\u015f\u00fcnde kurabiyeler ve toplanan ba\u015fka \u015feyler havada as\u0131l\u0131 kalabiliyordu"
+        ]
+      },
+      "ja": {
+        "title": "\u3042\u305f\u3089\u3057\u3044 \u30e0\u30fc\u30d3\u30fc",
+        "notes": [
+          "\u30e0\u30fc\u30d3\u30fc: \u305c\u3093\u3076 \u3064\u304f\u308a\u306a\u304a\u3057\u305f\u3002\u3072\u304b\u308a\u3068 \u304b\u3052\u3001\u30af\u30ed\u30fc\u30ba\u30a2\u30c3\u30d7\u3001\u3058\u307e\u304f \u3064\u304d",
+          "\u3042\u305f\u3089\u3057\u3044 \u30bb\u30ea\u30d5: \u3044\u3063\u304d\u306b \u304f\u3060\u308c\uff01\u3092 \u30af\u30ea\u30a2\u3059\u308b\u3068\u3001\u30ad\u30e3\u30f3\u30d7\u3084 \u30b3\u30fc\u30b9\u3001\u30dc\u30b9\u3001\u3044\u3048\u3067\u306e \u3053\u3068\u3070\u304c \u304b\u308f\u308b\u3002\u30af\u30ea\u30a2\u3059\u308b\u305f\u3073\u306b \u307e\u305f \u304b\u308f\u308b",
+          "\u3057\u3085\u3046\u305b\u3044: \u30dc\u30b9\u305b\u3093\u3067 \u30af\u30c3\u30ad\u30fc\u306a\u3069\u304c \u304f\u3046\u3061\u3085\u3046\u306b \u3068\u307e\u308b\u3053\u3068\u304c \u3042\u3063\u305f"
+        ]
+      }
+    },
     {
       "version": "0.46.0",
       "date": "2026-12-24",
@@ -1432,22 +1458,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.46.0.zip",
-      "sha256": "6025f750c763115abee7b635266eaf7d3343b05f9762cfc4010fb1746a437394",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.47.0.zip",
+      "sha256": "c3f3dcc74fe926078a845a46070f63263641aefaf8fbe5775ad9fba364d356fd",
       "exe": "SkixelSnowbound.exe",
-      "size": 84250829
+      "size": 83907347
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.46.0.zip",
-      "sha256": "aabbbd54fdc2abfa4202694ac5a16e4197d47675d7cc396548af2cb4843788e2",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.47.0.zip",
+      "sha256": "390cbdc0bf554c21fe1bda9af9f6ef0192fb35b850e157363b29c5e2443b7681",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 78238839
+      "size": 77897311
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.46.0.zip",
-      "sha256": "d8449a32586c912cfcb6b279dc079e307147639bb8bc6eb0f684dc6967bf9f0b",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.47.0.zip",
+      "sha256": "7741a91a659e91e493ea3e81207248ef4f307c685bc806b682a791e2c36112e2",
       "exe": "Skixel RELOADED.app",
-      "size": 104127530
+      "size": 103796119
     }
   }
 }
