@@ -1,7 +1,75 @@
 {
-  "version": "0.43.0",
-  "notes": "Steeper",
+  "version": "0.44.0",
+  "notes": "Leave the Light On",
   "history": [
+    {
+      "version": "0.44.0",
+      "date": "2026-12-24",
+      "title": "Leave the Light On",
+      "notes": [
+        "The shop is closed. You own a hotel now. Nobody remembers you signing anything",
+        "Everything you buy ends up in a room. The rooms notice",
+        "The hotel has stars. They can be counted from outside",
+        "A guest who has slept well leaves a tip. A guest who has not, does not",
+        "The doors in the village open. There was always something behind them",
+        "The Forge has grown branches. There are three. Each one ends in a question",
+        "You may change your mind at the Forge. The Forge does not judge. It eats",
+        "Coal lies in heaps. Three in a row and the fourth is warm",
+        "Carry too much coal and the bag will have an opinion when you fall",
+        "The trader keeps one cheap thing. He is not proud of it",
+        "You can ask him to keep something for you. He writes it down",
+        "Look into your rucksack at any time. It looks back",
+        "Lose a ski and your arms will know",
+        "In the air, somebody used to shout \"let go\". They have calmed down",
+        "The mushroom man stands on his own feet. He had it upside down",
+        "The youngest tree has stopped wearing the board to bed",
+        "Windows and cards have dressed up. We do not know for whom"
+      ],
+      "tr": {
+        "title": "I\u015f\u0131\u011f\u0131 A\u00e7\u0131k B\u0131rak",
+        "notes": [
+          "D\u00fckkan kapand\u0131. Art\u0131k bir otelin var. \u0130mza att\u0131\u011f\u0131n\u0131 hat\u0131rlayan yok",
+          "Ald\u0131\u011f\u0131n her \u015fey bir odaya gidiyor. Odalar bunu fark ediyor",
+          "Otelin y\u0131ld\u0131zlar\u0131 var. D\u0131\u015far\u0131dan say\u0131labiliyor",
+          "\u0130yi uyuyan misafir bah\u015fi\u015f b\u0131rak\u0131yor. Uyumayan b\u0131rakm\u0131yor",
+          "K\u00f6ydeki kap\u0131lar a\u00e7\u0131l\u0131yor. Arkalar\u0131nda hep bir \u015fey vard\u0131",
+          "Ocak dal verdi. \u00dc\u00e7 tane. Her birinin ucunda bir soru var",
+          "Ocak'ta fikrini de\u011fi\u015ftirebilirsin. Ocak yarg\u0131lamaz. Yer",
+          "K\u00f6m\u00fcr \u00f6bek \u00f6bek duruyor. \u00dcst \u00fcste \u00fc\u00e7 tane al, d\u00f6rd\u00fcnc\u00fcs\u00fc s\u0131cak",
+          "Fazla k\u00f6m\u00fcr ta\u015f\u0131rsan, d\u00fc\u015ft\u00fc\u011f\u00fcnde \u00e7antan\u0131n da s\u00f6yleyecekleri olur",
+          "Sat\u0131c\u0131da hep ucuz bir \u015fey var. Bununla \u00f6v\u00fcnm\u00fcyor",
+          "Bir \u015feyi sana ay\u0131rmas\u0131n\u0131 isteyebilirsin. Not al\u0131yor",
+          "\u00c7antana istedi\u011fin an bak. O da sana bak\u0131yor",
+          "Kaya\u011f\u0131n\u0131n tekini kaybedersen kollar\u0131n bunu anl\u0131yor",
+          "Havadayken biri s\u00fcrekli \"b\u0131rak\" diye ba\u011f\u0131r\u0131yordu. Sakinle\u015fti",
+          "Mantar Adam kendi ayaklar\u0131 \u00fcst\u00fcnde duruyor. Ters tutuyormu\u015f",
+          "En k\u00fc\u00e7\u00fck a\u011fa\u00e7 art\u0131k tahtas\u0131n\u0131 \u00e7\u0131kar\u0131p geziyor",
+          "Pencereler ve kartlar s\u00fcslendi. Kimin i\u00e7in, bilmiyoruz"
+        ]
+      },
+      "ja": {
+        "title": "\u3042\u304b\u308a\u306f \u3064\u3051\u305f\u307e\u307e\u3067",
+        "notes": [
+          "\u304a\u307f\u305b\u306f \u3057\u307e\u3063\u305f\u3002\u3044\u307e\u306f \u30db\u30c6\u30eb\u306e \u3082\u3061\u306c\u3057\u3002\u30b5\u30a4\u30f3\u3057\u305f \u304a\u307c\u3048\u306f \u3060\u308c\u306b\u3082 \u306a\u3044",
+          "\u304b\u3063\u305f \u3082\u306e\u306f \u3069\u308c\u3082 \u3078\u3084\u306b \u3044\u304f\u3002\u3078\u3084\u306f \u304d\u3065\u3044\u3066\u3044\u308b",
+          "\u30db\u30c6\u30eb\u306b \u307b\u3057\u304c \u3064\u3044\u305f\u3002\u305d\u3068\u304b\u3089 \u304b\u305e\u3048\u3089\u308c\u308b",
+          "\u3088\u304f \u306d\u3080\u3063\u305f \u304a\u304d\u3083\u304f\u306f \u30c1\u30c3\u30d7\u3092 \u304a\u3044\u3066\u3044\u304f\u3002\u306d\u3080\u308c\u306a\u304b\u3063\u305f \u3072\u3068\u306f \u304a\u3044\u3066\u3044\u304b\u306a\u3044",
+          "\u3080\u3089\u306e \u3068\u3073\u3089\u304c \u3072\u3089\u304f\u3002\u3046\u3057\u308d\u306b\u306f \u305a\u3063\u3068 \u306a\u306b\u304b \u3042\u3063\u305f",
+          "\u304b\u3058\u3070\u306b \u3048\u3060\u304c \u306f\u3048\u305f\u3002\uff13\u307c\u3093\u3002\u3055\u304d\u306b\u306f \u305d\u308c\u305e\u308c \u3057\u3064\u3082\u3093\u304c \u3042\u308b",
+          "\u304b\u3058\u3070\u3067\u306f \u304d\u304c \u304b\u308f\u3063\u3066\u3082 \u3044\u3044\u3002\u304b\u3058\u3070\u306f \u305b\u3081\u306a\u3044\u3002\u305f\u3079\u308b\u3060\u3051",
+          "\u305b\u304d\u305f\u3093\u306f \u3084\u307e\u306b \u306a\u3063\u3066\u3044\u308b\u3002\uff13\u3064 \u3064\u3065\u3051\u3066 \u3068\u308b\u3068 \uff14\u3064\u3081\u306f \u3042\u305f\u305f\u304b\u3044",
+          "\u305b\u304d\u305f\u3093\u3092 \u3082\u3061\u3059\u304e\u308b\u3068\u3001\u3053\u308d\u3093\u3060\u3068\u304d \u3075\u304f\u308d\u306b\u3082 \u3044\u3044\u3076\u3093\u304c \u3042\u308b",
+          "\u3057\u3087\u3046\u306b\u3093\u306f \u3044\u3064\u3082 \u3084\u3059\u3044 \u3082\u306e\u3092 \uff11\u3064 \u3082\u3063\u3066\u3044\u308b\u3002\u3058\u307e\u3093\u306f \u3057\u306a\u3044",
+          "\u3068\u3063\u3066\u304a\u3044\u3066\u3001\u3068 \u305f\u306e\u3081\u308b\u3002\u3061\u3083\u3093\u3068 \u30e1\u30e2\u3057\u3066\u3044\u308b",
+          "\u30ea\u30e5\u30c3\u30af\u306f \u3044\u3064\u3067\u3082 \u306e\u305e\u3051\u308b\u3002\u3080\u3053\u3046\u3082 \u306e\u305e\u3044\u3066\u3044\u308b",
+          "\u30b9\u30ad\u30fc\u3092 \uff11\u3064 \u306a\u304f\u3059\u3068\u3001\u3046\u3067\u304c \u3055\u304d\u306b \u304d\u3065\u304f",
+          "\u305d\u3089\u3067 \u3060\u308c\u304b\u304c \u305a\u3063\u3068 \u300c\u306f\u306a\u305b\u300d\u3068 \u3055\u3051\u3093\u3067\u3044\u305f\u3002\u3082\u3046 \u304a\u3061\u3064\u3044\u305f",
+          "\u30ad\u30ce\u30b3\u306e \u3072\u3068\u306f \u3058\u3076\u3093\u306e \u3042\u3057\u3067 \u305f\u3063\u3066\u3044\u308b\u3002\u3044\u307e\u307e\u3067 \u3055\u304b\u3055\u307e\u3060\u3063\u305f",
+          "\u3044\u3061\u3070\u3093 \u3061\u3044\u3055\u3044 \u304d\u306f\u3001\u3044\u305f\u3092 \u306c\u3044\u3067 \u3042\u308b\u304f\u3088\u3046\u306b \u306a\u3063\u305f",
+          "\u307e\u3069\u3068 \u30ab\u30fc\u30c9\u304c \u304a\u3081\u304b\u3057\u3057\u305f\u3002\u3060\u308c\u306e \u305f\u3081\u304b\u306f \u308f\u304b\u3089\u306a\u3044"
+        ]
+      }
+    },
     {
       "version": "0.43.0",
       "date": "2026-12-24",
@@ -1072,22 +1140,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.43.0.zip",
-      "sha256": "4e563ee2669f66e1e2f2048cfa5c6a951e9ca229b7333fd577c4720400fa9e96",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.44.0.zip",
+      "sha256": "84e130fa9cb91f3581566dc331da1791494c0792c5b3275120d38ff772decaff",
       "exe": "SkixelSnowbound.exe",
-      "size": 72541545
+      "size": 72791924
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.43.0.zip",
-      "sha256": "0366b875af271e15979d3dc8d3e235e778add966c8f1350d1b36bc53d43e3248",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.44.0.zip",
+      "sha256": "97ca45a1220102fa61dc8833f401bfb35493af7cfd9f16f79a8aa695f4b39aab",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 66533150
+      "size": 66779973
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.43.0.zip",
-      "sha256": "4cf7e384ed45ed61d17e5571c98d429e6d5b1177096bd283246b42e12d095e0d",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.44.0.zip",
+      "sha256": "e5eed144e4c19e58ae0473c9db557f1c7cc0efc6627823675cd4cf483043676b",
       "exe": "Skixel RELOADED.app",
-      "size": 94331114
+      "size": 94578439
     }
   }
 }
