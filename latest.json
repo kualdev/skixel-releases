@@ -1,7 +1,42 @@
 {
-  "version": "0.44.1",
-  "notes": "Say That Again",
+  "version": "0.44.2",
+  "notes": "We Counted Again",
   "history": [
+    {
+      "version": "0.44.2",
+      "date": "2026-12-24",
+      "title": "We Counted Again",
+      "notes": [
+        "Last time we said everything in the air comes down. We counted again. We had missed a few",
+        "A shadow used to stay behind after its owner had left. It has been told",
+        "When you fall, everything stops with you. Except the big ones. They keep breathing",
+        "A sign that says \"jump\" now knows when there is nothing left to jump on",
+        "The otter has discovered that water is something you can be in",
+        "Walk up to the pond. It has been trying to tell you something"
+      ],
+      "tr": {
+        "title": "Tekrar Sayd\u0131k",
+        "notes": [
+          "Ge\u00e7en sefer havadaki her \u015fey iniyor demi\u015ftik. Tekrar sayd\u0131k. Birka\u00e7\u0131n\u0131 atlam\u0131\u015f\u0131z",
+          "Sahibi gittikten sonra kalan bir g\u00f6lge vard\u0131. Kendisine s\u00f6ylendi",
+          "D\u00fc\u015ft\u00fc\u011f\u00fcnde her \u015fey seninle birlikte duruyor. B\u00fcy\u00fckler hari\u00e7. Onlar nefes almaya devam ediyor",
+          "\"Z\u0131pla\" diyen tabela, \u00fcst\u00fcne z\u0131planacak bir \u015fey kalmad\u0131\u011f\u0131n\u0131 art\u0131k anl\u0131yor",
+          "Su samuru, suyun i\u00e7ine girilebildi\u011fini ke\u015ffetti",
+          "G\u00f6lete yakla\u015f. Bir s\u00fcredir sana bir \u015fey anlatmaya \u00e7al\u0131\u015f\u0131yor"
+        ]
+      },
+      "ja": {
+        "title": "\u3082\u3046\u3044\u3061\u3069 \u304b\u305e\u3048\u305f",
+        "notes": [
+          "\u305d\u3089\u306b \u3042\u308b \u3082\u306e\u306f \u305c\u3093\u3076 \u304a\u3061\u308b\u3068 \u3044\u3063\u305f\u3002\u3082\u3046\u3044\u3061\u3069 \u304b\u305e\u3048\u305f\u3002\u3059\u3053\u3057 \u307f\u306e\u304c\u3057\u3066\u3044\u305f",
+          "\u3082\u3061\u306c\u3057\u304c \u304b\u3048\u3063\u3066\u3082 \u306e\u3053\u308b \u304b\u3052\u304c \u3044\u305f\u3002\u3082\u3046 \u3064\u305f\u3048\u3066\u3042\u308b",
+          "\u3053\u308d\u3076\u3068 \u305c\u3093\u3076 \u3044\u3063\u3057\u3087\u306b \u3068\u307e\u308b\u3002\u304a\u304a\u304d\u3044 \u3084\u3064\u306f \u3079\u3064\u3002\u3044\u304d\u3092 \u3057\u3066\u3044\u308b",
+          "\u300c\u30b8\u30e3\u30f3\u30d7\u300d\u306e \u304b\u3093\u3070\u3093\u306f \u3082\u3046 \u3068\u3076 \u3082\u306e\u304c \u306a\u3044 \u3053\u3068\u306b \u304d\u3065\u304f",
+          "\u30ab\u30ef\u30a6\u30bd\u306f \u307f\u305a\u306e \u306a\u304b\u306b \u306f\u3044\u308c\u308b\u3068 \u3057\u3063\u305f",
+          "\u3044\u3051\u306b \u3061\u304b\u3065\u3044\u3066\u3002\u305a\u3063\u3068 \u306a\u306b\u304b \u3044\u3044\u305f\u304b\u3063\u305f\u3089\u3057\u3044"
+        ]
+      }
+    },
     {
       "version": "0.44.1",
       "date": "2026-12-24",
@@ -1184,22 +1219,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.44.1.zip",
-      "sha256": "5c93b89c162ae604d9187608ca8d94c252231b120a520e2198bfcfd4fd979ee0",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.44.2.zip",
+      "sha256": "96cae3dba684643e1df736b89ed9eee4cc768d458d14ed9b77624c15c992de4e",
       "exe": "SkixelSnowbound.exe",
-      "size": 72813588
+      "size": 72820676
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.44.1.zip",
-      "sha256": "1aabfe291b73d34b87d737d0ba7e7df177cdce39c29273549fdb6f5c8b3ab5ac",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.44.2.zip",
+      "sha256": "6383b531762333917a8ca3c5b7125260bf695d078b2d51ed14f93fc262e9104d",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 66801898
+      "size": 66808737
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.44.1.zip",
-      "sha256": "e6f56225976169d8f810b163eae74beffda1dc4f23c651e2d7546e39c25b10cd",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.44.2.zip",
+      "sha256": "ca1bbe00e575119b47a23a4574d0bb438173608006290ac9f61a75443fc83a80",
       "exe": "Skixel RELOADED.app",
-      "size": 94600311
+      "size": 94607058
     }
   }
 }
