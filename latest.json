@@ -1,7 +1,51 @@
 {
-  "version": "0.44.0",
-  "notes": "Leave the Light On",
+  "version": "0.44.1",
+  "notes": "Say That Again",
   "history": [
+    {
+      "version": "0.44.1",
+      "date": "2026-12-24",
+      "title": "Say That Again",
+      "notes": [
+        "They were talking the whole time. Now you can read it",
+        "What comes from behind announces itself. Loudly",
+        "You can see how far it is again. And how long the big ones will last",
+        "Things in the air come down. All of them. We counted",
+        "A feather pillow does not argue with a banana",
+        "Crossed Hill now admits to being crossed. It ends where it always did",
+        "There is less coal in the mountain. The trader has heard",
+        "His counter is longer. The rare things know what they are worth",
+        "What you give to the fire stays in the fire"
+      ],
+      "tr": {
+        "title": "Bir Daha S\u00f6yle",
+        "notes": [
+          "Ba\u015ftan beri konu\u015fuyorlard\u0131. Art\u0131k okunuyor",
+          "Arkadan gelen kendini haber veriyor. Y\u00fcksek sesle",
+          "Ne kadar kald\u0131\u011f\u0131 yine g\u00f6r\u00fcn\u00fcyor. B\u00fcy\u00fcklerin ne kadar dayanaca\u011f\u0131 da",
+          "Havadaki \u015feyler yere iniyor. Hepsi. Sayd\u0131k",
+          "Ku\u015ft\u00fcy\u00fc yast\u0131k muzla tart\u0131\u015fm\u0131yor",
+          "\u00c7apraz Tepe \u00e7apraz oldu\u011funu art\u0131k saklam\u0131yor. Bitti\u011fi yer hep ayn\u0131yd\u0131",
+          "Da\u011fda daha az k\u00f6m\u00fcr var. Sat\u0131c\u0131n\u0131n haberi olmu\u015f",
+          "Tezgah\u0131 uzad\u0131. Nadir \u015feyler ka\u00e7 para etti\u011fini biliyor",
+          "Ate\u015fe verdi\u011fin ate\u015fte kal\u0131yor"
+        ]
+      },
+      "ja": {
+        "title": "\u3082\u3046\u3044\u3061\u3069 \u3044\u3063\u3066",
+        "notes": [
+          "\u307f\u3093\u306a \u305a\u3063\u3068 \u3057\u3083\u3079\u3063\u3066\u3044\u305f\u3002\u3084\u3063\u3068 \u3088\u3081\u308b",
+          "\u3046\u3057\u308d\u304b\u3089 \u304f\u308b \u3082\u306e\u306f \u306a\u306e\u308b\u3002\u304a\u304a\u3054\u3048\u3067",
+          "\u3042\u3068 \u3069\u308c\u304f\u3089\u3044\u304b \u307e\u305f \u307f\u3048\u308b\u3002\u304a\u304a\u304d\u3044 \u3084\u3064\u304c \u3069\u308c\u3060\u3051 \u3082\u3064\u304b\u3082",
+          "\u305d\u3089\u306b \u3042\u308b \u3082\u306e\u306f \u304a\u3061\u3066\u304f\u308b\u3002\u305c\u3093\u3076\u3002\u304b\u305e\u3048\u305f",
+          "\u306f\u306d\u307e\u304f\u3089\u306f \u30d0\u30ca\u30ca\u3068 \u3051\u3093\u304b \u3057\u306a\u3044",
+          "\u3042\u3079\u3053\u3079\u306e \u304a\u304b\u306f \u3042\u3079\u3053\u3079\u3060\u3068 \u307f\u3068\u3081\u305f\u3002\u304a\u308f\u308b \u3070\u3057\u3087\u306f \u3080\u304b\u3057\u3068 \u304a\u306a\u3058",
+          "\u3084\u307e\u306e \u305b\u304d\u305f\u3093\u304c \u3078\u3063\u305f\u3002\u3057\u3087\u3046\u306b\u3093\u306f \u3082\u3046 \u3057\u3063\u3066\u3044\u308b",
+          "\u305f\u306a\u304c \u306a\u304c\u304f\u306a\u3063\u305f\u3002\u3081\u305a\u3089\u3057\u3044 \u3082\u306e\u306f \u3058\u3076\u3093\u306e \u306d\u3060\u3093\u3092 \u3057\u3063\u3066\u3044\u308b",
+          "\u3072\u306b \u3042\u3052\u305f \u3082\u306e\u306f \u3072\u306e \u306a\u304b\u306b \u306e\u3053\u308b"
+        ]
+      }
+    },
     {
       "version": "0.44.0",
       "date": "2026-12-24",
@@ -1140,22 +1184,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.44.0.zip",
-      "sha256": "84e130fa9cb91f3581566dc331da1791494c0792c5b3275120d38ff772decaff",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.44.1.zip",
+      "sha256": "5c93b89c162ae604d9187608ca8d94c252231b120a520e2198bfcfd4fd979ee0",
       "exe": "SkixelSnowbound.exe",
-      "size": 72791924
+      "size": 72813588
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.44.0.zip",
-      "sha256": "97ca45a1220102fa61dc8833f401bfb35493af7cfd9f16f79a8aa695f4b39aab",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.44.1.zip",
+      "sha256": "1aabfe291b73d34b87d737d0ba7e7df177cdce39c29273549fdb6f5c8b3ab5ac",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 66779973
+      "size": 66801898
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.44.0.zip",
-      "sha256": "e5eed144e4c19e58ae0473c9db557f1c7cc0efc6627823675cd4cf483043676b",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.44.1.zip",
+      "sha256": "e6f56225976169d8f810b163eae74beffda1dc4f23c651e2d7546e39c25b10cd",
       "exe": "Skixel RELOADED.app",
-      "size": 94578439
+      "size": 94600311
     }
   }
 }
