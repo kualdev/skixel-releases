@@ -1,7 +1,42 @@
 {
-  "version": "0.45.0",
-  "notes": "Cards and crystals",
+  "version": "0.46.0",
+  "notes": "Light and sound",
   "history": [
+    {
+      "version": "0.46.0",
+      "date": "2026-12-24",
+      "title": "Light and sound",
+      "notes": [
+        "Light: houses throw real shadows, lamps are golden, windows light the snow, and at night you ski with a headlamp",
+        "New effects: blur behind windows, colour fringes, glowing lamps, glitches. Turn them off in Settings > Game > Lens effects",
+        "Sounds of the place: fire, night, wind, birds, the lake, the hotel. They get louder as you come closer",
+        "Menus with the keyboard: arrows move, Space or F confirms, Q and E turn the pages, Tab opens the buttons in the village",
+        "Menus with a gamepad: LB and RB turn the pages",
+        "Coal lies on the ground and no longer floats beside the slope"
+      ],
+      "tr": {
+        "title": "I\u015f\u0131k ve ses",
+        "notes": [
+          "I\u015f\u0131k: evlerin ger\u00e7ek g\u00f6lgesi var, lambalar alt\u0131n renginde, pencereler kar\u0131 ayd\u0131nlat\u0131yor, gece kafa lambas\u0131yla kay\u0131yorsun",
+          "Yeni efektler: pencere arkas\u0131nda bulan\u0131kl\u0131k, renk kaymas\u0131, parlayan lambalar, bozulmalar. Ayarlar > Oyun > Mercek efektleri'nden kapan\u0131r",
+          "Ortam sesleri: ate\u015f, gece, r\u00fczg\u00e2r, ku\u015flar, g\u00f6l, otel. Yakla\u015ft\u0131k\u00e7a y\u00fckselir",
+          "Klavyeyle men\u00fcler: oklarla gez, Space ya da F ile se\u00e7, Q ve E ile sayfa \u00e7evir, k\u00f6yde Tab d\u00fc\u011fmeleri a\u00e7ar",
+          "Gamepad ile men\u00fcler: LB ve RB sayfa \u00e7evirir",
+          "K\u00f6m\u00fcr art\u0131k yerde duruyor, havada as\u0131l\u0131 kalm\u0131yor"
+        ]
+      },
+      "ja": {
+        "title": "\u3072\u304b\u308a\u3068 \u304a\u3068",
+        "notes": [
+          "\u3072\u304b\u308a: \u3044\u3048\u306b \u307b\u3093\u3068\u3046\u306e \u304b\u3052\u3001\u304d\u3093\u3044\u308d\u306e \u30e9\u30f3\u30d7\u3001\u307e\u3069\u306e \u3042\u304b\u308a\u304c \u3086\u304d\u3092 \u3066\u3089\u3059\u3002\u3088\u308b\u306f \u30d8\u30c3\u30c9\u30e9\u30f3\u30d7\u3067 \u3059\u3079\u308b",
+          "\u3042\u305f\u3089\u3057\u3044 \u30a8\u30d5\u30a7\u30af\u30c8: \u30a6\u30a3\u30f3\u30c9\u30a6\u306e \u3046\u3057\u308d\u306e \u307c\u304b\u3057\u3001\u3044\u308d\u306e \u306b\u3058\u307f\u3001\u3072\u304b\u308b \u30e9\u30f3\u30d7\u3001\u30b0\u30ea\u30c3\u30c1\u3002\u305b\u3063\u3066\u3044 > \u30b2\u30fc\u30e0 > \u30ec\u30f3\u30ba\u52b9\u679c\u3067 \u3051\u305b\u308b",
+          "\u307e\u308f\u308a\u306e \u304a\u3068: \u305f\u304d\u3073\u3001\u3088\u308b\u3001\u304b\u305c\u3001\u3068\u308a\u3001\u307f\u305a\u3046\u307f\u3001\u30db\u30c6\u30eb\u3002\u3061\u304b\u3065\u304f\u3068 \u304a\u304a\u304d\u304f\u306a\u308b",
+          "\u30ad\u30fc\u30dc\u30fc\u30c9\u3067 \u30e1\u30cb\u30e5\u30fc: \u3084\u3058\u308b\u3057\u3067 \u3046\u3054\u304f\u3001\u30b9\u30da\u30fc\u30b9\u304b F\u3067 \u3051\u3063\u3066\u3044\u3001Q\u3068 E\u3067 \u30da\u30fc\u30b8\u3001\u3080\u3089\u3067\u306f Tab\u3067 \u30dc\u30bf\u30f3\u304c \u3067\u308b",
+          "\u30b2\u30fc\u30e0\u30d1\u30c3\u30c9\u3067 \u30e1\u30cb\u30e5\u30fc: LB\u3068 RB\u3067 \u30da\u30fc\u30b8",
+          "\u305b\u304d\u305f\u3093\u306f \u3058\u3081\u3093\u306b \u3042\u308b\u3002\u3082\u3046 \u3046\u304b\u306a\u3044"
+        ]
+      }
+    },
     {
       "version": "0.45.0",
       "date": "2026-12-24",
@@ -1397,22 +1432,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.45.0.zip",
-      "sha256": "feaec566c7654266e90a59a8cf982b96620987357801127875232690671acf12",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.46.0.zip",
+      "sha256": "6025f750c763115abee7b635266eaf7d3343b05f9762cfc4010fb1746a437394",
       "exe": "SkixelSnowbound.exe",
-      "size": 84730912
+      "size": 84250829
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.45.0.zip",
-      "sha256": "f0a3892c1755080d3e32942a97d02f2193d8488ef2e43bda9e410a4c13524cb2",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.46.0.zip",
+      "sha256": "aabbbd54fdc2abfa4202694ac5a16e4197d47675d7cc396548af2cb4843788e2",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 78717838
+      "size": 78238839
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.45.0.zip",
-      "sha256": "1a62763d78c758c95e49bc743c51fc858f938dcbc8fcdd28179f885ca33ffd1f",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.46.0.zip",
+      "sha256": "d8449a32586c912cfcb6b279dc079e307147639bb8bc6eb0f684dc6967bf9f0b",
       "exe": "Skixel RELOADED.app",
-      "size": 104596867
+      "size": 104127530
     }
   }
 }
