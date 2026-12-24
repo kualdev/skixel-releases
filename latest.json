@@ -1,7 +1,51 @@
 {
-  "version": "0.44.4",
-  "notes": "Fixes and petting",
+  "version": "0.44.5",
+  "notes": "Everyone has something to say",
   "history": [
+    {
+      "version": "0.44.5",
+      "date": "2026-12-24",
+      "title": "Everyone has something to say",
+      "notes": [
+        "Villagers talk to the skier you play: 69 new conversations and over 400 new lines",
+        "Gumball machine: \"Wear now\" button. Clothes won with a trophy get one, too",
+        "YOU: the gumball hat and the bubblegum outfit could not be seen when worn",
+        "Putting on skis takes the board off, so you can see them",
+        "Mission cards say what to do",
+        "Trophies won in a run that ends in a fall are shown in the village",
+        "\"New best!\" no longer covers the title on the result screen",
+        "Enter no longer presses two things at once in the prize window",
+        "Pet names and trophy texts are translated everywhere"
+      ],
+      "tr": {
+        "title": "Herkesin bir s\u00f6z\u00fc var",
+        "notes": [
+          "K\u00f6yl\u00fcler oynad\u0131\u011f\u0131n karaktere g\u00f6re konu\u015fuyor: 69 yeni sohbet, 400'den fazla yeni s\u00f6z",
+          "Sak\u0131z makinesi: \"\u015eimdi giy\" d\u00fc\u011fmesi. Kupayla kazan\u0131lan k\u0131yafetlerde de var",
+          "SEN: sak\u0131zl\u0131 \u015fapka ve sak\u0131zl\u0131 k\u0131yafet giyince g\u00f6r\u00fcnm\u00fcyordu",
+          "Kayak giyince tahta \u00e7\u0131k\u0131yor, kayaklar g\u00f6r\u00fcn\u00fcyor",
+          "G\u00f6rev kartlar\u0131nda ne yapaca\u011f\u0131n yaz\u0131yor",
+          "D\u00fc\u015ft\u00fc\u011f\u00fcn ko\u015fuda kazand\u0131\u011f\u0131n kupalar k\u00f6yde g\u00f6steriliyor",
+          "Sonu\u00e7 ekran\u0131nda \"Yeni rekor!\" art\u0131k ba\u015fl\u0131\u011f\u0131n \u00fcst\u00fcne binmiyor",
+          "\u00d6d\u00fcl penceresinde Enter art\u0131k iki d\u00fc\u011fmeye birden basm\u0131yor",
+          "Pet adlar\u0131 ve kupa yaz\u0131lar\u0131 her yerde T\u00fcrk\u00e7e"
+        ]
+      },
+      "ja": {
+        "title": "\u307f\u3093\u306a\u306e \u3072\u3068\u3053\u3068",
+        "notes": [
+          "\u3080\u3089\u306e \u307f\u3093\u306a\u304c \u3064\u304b\u3063\u3066\u3044\u308b \u30ad\u30e3\u30e9\u306b \u3042\u308f\u305b\u3066 \u306f\u306a\u3059: \u3042\u305f\u3089\u3057\u3044 \u304b\u3044\u308f 69\u3001\u30bb\u30ea\u30d5 400\u3044\u3058\u3087\u3046",
+          "\u30ac\u30e0\u30dc\u30fc\u30eb\u30de\u30b7\u30f3: \u300c\u4eca\u3059\u3050\u7740\u308b\u300d\u30dc\u30bf\u30f3\u3002\u30c8\u30ed\u30d5\u30a3\u30fc\u3067 \u3082\u3089\u3063\u305f \u3075\u304f\u306b\u3082 \u3042\u308b",
+          "\u304d\u307f: \u30ac\u30e0\u30dc\u30fc\u30eb\u306e \u307c\u3046\u3057\u3068 \u30ac\u30e0\u306e \u3075\u304f\u304c \u304d\u3066\u3082 \u307f\u3048\u306a\u304b\u3063\u305f",
+          "\u30b9\u30ad\u30fc\u3092 \u306f\u304f\u3068 \u30dc\u30fc\u30c9\u304c \u306f\u305a\u308c\u3066\u3001\u30b9\u30ad\u30fc\u304c \u307f\u3048\u308b",
+          "\u30df\u30c3\u30b7\u30e7\u30f3\u30ab\u30fc\u30c9\u306b \u3084\u308b\u3053\u3068\u304c \u304b\u3044\u3066\u3042\u308b",
+          "\u3053\u308d\u3093\u3060 \u30e9\u30f3\u3067 \u3068\u3063\u305f \u30c8\u30ed\u30d5\u30a3\u30fc\u3092 \u3080\u3089\u3067 \u307f\u305b\u308b",
+          "\u3051\u3063\u304b\u304c\u3081\u3093\u3067 \u300c\u3057\u3093\u304d\u308d\u304f\uff01\u300d\u304c \u30bf\u30a4\u30c8\u30eb\u306b \u304b\u3055\u306a\u3089\u306a\u3044",
+          "\u3054\u307b\u3046\u3073\u306e \u307e\u3069\u3067 Enter\u304c \u3075\u305f\u3064 \u3044\u3063\u307a\u3093\u306b \u304a\u3055\u306a\u3044",
+          "\u30da\u30c3\u30c8\u306e \u306a\u307e\u3048\u3068 \u30c8\u30ed\u30d5\u30a3\u30fc\u306e \u3082\u3058\u3092 \u3059\u3079\u3066 \u307b\u3093\u3084\u304f"
+        ]
+      }
+    },
     {
       "version": "0.44.4",
       "date": "2026-12-24",
@@ -1277,22 +1321,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.44.4.zip",
-      "sha256": "6595af3cb2cbf7bff005dc3a997a4099f5dbe154058a29b845b69cf932c798ac",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.44.5.zip",
+      "sha256": "a9dc564ec226263d46d7c06b29a8e4fffffd1075b2d026cc347211659c282b5e",
       "exe": "SkixelSnowbound.exe",
-      "size": 72943819
+      "size": 73048189
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.44.4.zip",
-      "sha256": "4c6b39f56db6e2c944dd4425ce48a789e6cea864d90a57a205e73e4717e735e5",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.44.5.zip",
+      "sha256": "670759c8641ea515a4bcfe90568b79cfb6a76f50460bc69d8ffaf0f373c6ee8c",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 66932149
+      "size": 67034962
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.44.4.zip",
-      "sha256": "a8ca930cdbd023d432d2d649c3576b8a187f9f869524949eeb605de48b9f56de",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.44.5.zip",
+      "sha256": "93322b72eefe200427240427f8b94a1f29679ad9fb9673f078dcde719cfbf0ed",
       "exe": "Skixel RELOADED.app",
-      "size": 94729942
+      "size": 94833059
     }
   }
 }
