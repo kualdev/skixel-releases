@@ -1,7 +1,30 @@
 {
-  "version": "0.47.0",
-  "notes": "New cutscenes",
+  "version": "0.48.0",
+  "notes": "The cinema",
   "history": [
+    {
+      "version": "0.48.0",
+      "date": "2026-12-25",
+      "title": "The cinema",
+      "notes": [
+        "Cinema: a new house in the village, next to the hotel. Every cutscene you have seen can be watched here again",
+        "Four spots for decorations in the village have moved to make room for it"
+      ],
+      "tr": {
+        "title": "Sinema",
+        "notes": [
+          "Sinema: k\u00f6yde, otelin yan\u0131nda yeni bir bina. G\u00f6rd\u00fc\u011f\u00fcn b\u00fct\u00fcn ara sahneleri burada yeniden izleyebilirsin",
+          "Sinemaya yer a\u00e7mak i\u00e7in k\u00f6ydeki d\u00f6rt s\u00fcs yeri kayd\u0131"
+        ]
+      },
+      "ja": {
+        "title": "\u3048\u3044\u304c\u304b\u3093",
+        "notes": [
+          "\u3048\u3044\u304c\u304b\u3093: \u3080\u3089\u306e \u30db\u30c6\u30eb\u306e \u3068\u306a\u308a\u306b \u3067\u304d\u305f\u3002\u3044\u307e\u307e\u3067\u306b \u307f\u305f \u30e0\u30fc\u30d3\u30fc\u3092 \u3082\u3046\u3044\u3061\u3069 \u307f\u3089\u308c\u308b",
+          "\u3048\u3044\u304c\u304b\u3093\u306e \u3070\u3057\u3087\u3092 \u3064\u304f\u308b\u305f\u3081\u3001\u3080\u3089\u306e \u304b\u3056\u308a\u306e \u3070\u3057\u3087\u304c 4\u3064 \u3046\u3054\u3044\u305f"
+        ]
+      }
+    },
     {
       "version": "0.47.0",
       "date": "2026-12-24",
@@ -1458,22 +1481,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.47.0.zip",
-      "sha256": "c3f3dcc74fe926078a845a46070f63263641aefaf8fbe5775ad9fba364d356fd",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.48.0.zip",
+      "sha256": "d7b424e2f0cbca4fe5b3cfcbe8be83bf3bd1ef9f0213235a30a62d83f609b3fa",
       "exe": "SkixelSnowbound.exe",
-      "size": 83907347
+      "size": 84199959
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.47.0.zip",
-      "sha256": "390cbdc0bf554c21fe1bda9af9f6ef0192fb35b850e157363b29c5e2443b7681",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.48.0.zip",
+      "sha256": "53f62520b4578b403e9df9750b4163c2aa9713d7ede767071b4324a9ff3f6a85",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 77897311
+      "size": 78189556
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.47.0.zip",
-      "sha256": "7741a91a659e91e493ea3e81207248ef4f307c685bc806b682a791e2c36112e2",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.48.0.zip",
+      "sha256": "3cf5d6585bf97db1bf4b72d31a30db86391320133dc0e49a050df974ce945719",
       "exe": "Skixel RELOADED.app",
-      "size": 103796119
+      "size": 104086983
     }
   }
 }
