@@ -1,7 +1,36 @@
 {
-  "version": "0.49.0",
-  "notes": "New boss attacks",
+  "version": "0.49.1",
+  "notes": "Fixes",
   "history": [
+    {
+      "version": "0.49.1",
+      "date": "2026-12-25",
+      "title": "Fixes",
+      "notes": [
+        "People who follow you keep together by themselves now. No key to hold",
+        "You lose fewer people on the way, and those who fall come back at the next lantern",
+        "Fixed: after a fall you could be sent far back and get stuck there",
+        "Fixed: the people behind you could disappear or stand in the ground"
+      ],
+      "tr": {
+        "title": "D\u00fczeltmeler",
+        "notes": [
+          "Pe\u015finden gelenler art\u0131k kendili\u011finden toplu ko\u015fuyor. Tu\u015f bas\u0131l\u0131 tutmak yok",
+          "Yolda daha az ki\u015fi kaybediyorsun, d\u00fc\u015fenler sonraki fenerde geri geliyor",
+          "D\u00fczeltildi: d\u00fc\u015f\u00fcnce \u00e7ok geriye at\u0131l\u0131p orada tak\u0131labiliyordun",
+          "D\u00fczeltildi: arkandaki insanlar kaybolabiliyor ya da yere g\u00f6m\u00fclebiliyordu"
+        ]
+      },
+      "ja": {
+        "title": "\u3057\u3085\u3046\u305b\u3044",
+        "notes": [
+          "\u3064\u3044\u3066\u304f\u308b \u307f\u3093\u306a\u306f \u3058\u3076\u3093\u3067 \u307e\u3068\u307e\u3063\u3066 \u306f\u3057\u308b\u3002\u30dc\u30bf\u30f3\u3092 \u304a\u3057\u3064\u3065\u3051\u306a\u304f\u3066 \u3044\u3044",
+          "\u3068\u3061\u3085\u3046\u3067 \u306f\u3050\u308c\u308b \u3072\u3068\u304c \u3078\u3063\u305f\u3002\u304a\u3061\u305f \u3072\u3068\u306f \u3064\u304e\u306e \u30e9\u30f3\u30bf\u30f3\u3067 \u3082\u3069\u3063\u3066\u304f\u308b",
+          "\u3057\u3085\u3046\u305b\u3044: \u304a\u3061\u305f\u3042\u3068\u3001\u305a\u3063\u3068 \u307e\u3048\u306b \u3082\u3069\u3055\u308c\u3066 \u3046\u3054\u3051\u306a\u304f\u306a\u308b\u3053\u3068\u304c \u3042\u3063\u305f",
+          "\u3057\u3085\u3046\u305b\u3044: \u3046\u3057\u308d\u306e \u307f\u3093\u306a\u304c \u304d\u3048\u305f\u308a\u3001\u3058\u3081\u3093\u306b \u3046\u307e\u3063\u305f\u308a \u3059\u308b\u3053\u3068\u304c \u3042\u3063\u305f"
+        ]
+      }
+    },
     {
       "version": "0.49.0",
       "date": "2026-12-25",
@@ -1519,22 +1548,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.49.0.zip",
-      "sha256": "1b6c6b241354e01cd9356e6edb33813f58289fd4462469bb89c78b61245eef98",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.49.1.zip",
+      "sha256": "52c896ceac4066d503cf30c11c84a1222fef281d9092823bcf056d00f57ee3cb",
       "exe": "SkixelSnowbound.exe",
-      "size": 84659073
+      "size": 84658967
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.49.0.zip",
-      "sha256": "97107692dd5fb899426dfaf23c538900611a6e4c116e586edf6083c19b47473b",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.49.1.zip",
+      "sha256": "91235afeb8a87905abf5024485b219f612796a117757613f2b551b14e5d78f62",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 78649333
+      "size": 78649215
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.49.0.zip",
-      "sha256": "daac75c6af0c2607465e2cbe4444d246c4ad46fb5494955a47318b091a50351b",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.49.1.zip",
+      "sha256": "6f88cabfad55571bc6671f08b317237fbb7ec8a3ae69f9fed2fd618861dd0289",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 104543713
+      "size": 104542459
     }
   }
 }
