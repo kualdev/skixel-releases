@@ -1,7 +1,54 @@
 {
-  "version": "0.50.0",
-  "notes": "Night descent",
+  "version": "0.51.0",
+  "notes": "The thaw",
   "history": [
+    {
+      "version": "0.51.0",
+      "date": "2026-12-25",
+      "title": "The thaw",
+      "notes": [
+        "Three new mountains, once you have finished the Big Descent. The snow up there has started to melt",
+        "Melting Glacier: the ice goes away behind you. Keep your speed, or ride the wave",
+        "Tidewater: one lane belongs to the sea. It wants it back when the bell rings",
+        "Sunken Town: three tolls, then be on a roof",
+        "Hot, cold, wet, dry: two of them together turn you into fire, ice, steam or earth",
+        "Three new bosses. Nobody can be beaten the same way as another",
+        "Finish all three, and the Big Descent has a second way down. We counted everything that fell in",
+        "The new bosses move into the village, talk, and come along for a mountain",
+        "Two new pieces of music",
+        "Names of big villagers no longer hang in front of their faces"
+      ],
+      "tr": {
+        "title": "Erime",
+        "notes": [
+          "B\u00fcy\u00fck \u0130ni\u015f'i bitirenlere \u00fc\u00e7 yeni da\u011f. Yukar\u0131da karlar erimeye ba\u015flad\u0131",
+          "Eriyen Buzul: buz arkandan gidiyor. H\u0131z\u0131n\u0131 koru ya da dalgaya bin",
+          "Gelgit: bir \u015ferit denizin. \u00c7an \u00e7al\u0131nca geri istiyor",
+          "Bat\u0131k Kasaba: \u00fc\u00e7 \u00e7an, sonra \u00e7at\u0131da ol",
+          "S\u0131cak, so\u011fuk, \u0131slak, kuru: ikisi birle\u015fince ate\u015f, buz, buhar ya da toprak olursun",
+          "\u00dc\u00e7 yeni boss. Hi\u00e7biri \u00f6b\u00fcr\u00fc gibi yenilmiyor",
+          "\u00dc\u00e7\u00fcn\u00fc de bitirirsen B\u00fcy\u00fck \u0130ni\u015f'e ikinci bir yol a\u00e7\u0131l\u0131yor. \u0130\u00e7ine d\u00fc\u015fen her \u015feyi sayd\u0131k",
+          "Yeni boss'lar k\u00f6ye ta\u015f\u0131n\u0131yor, konu\u015fuyor ve bir da\u011fl\u0131\u011f\u0131na seninle geliyor",
+          "\u0130ki yeni m\u00fczik",
+          "K\u00f6ydeki b\u00fcy\u00fcklerin ad\u0131 art\u0131k y\u00fczlerinin \u00f6n\u00fcne gelmiyor"
+        ]
+      },
+      "ja": {
+        "title": "\u3086\u304d\u3069\u3051",
+        "notes": [
+          "\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\u300d\u3092 \u30af\u30ea\u30a2\u3059\u308b\u3068\u3001\u3042\u305f\u3089\u3057\u3044\u5c71\u304c\u4e09\u3064\u3002\u4e0a\u3067\u306f\u96ea\u304c\u3068\u3051\u306f\u3058\u3081\u305f",
+          "\u3068\u3051\u308b \u3072\u3087\u3046\u304c\uff1a\u3046\u3057\u308d\u304b\u3089\u6c37\u304c\u304d\u3048\u308b\u3002\u30b9\u30d4\u30fc\u30c9\u3092\u304a\u3068\u3059\u306a\u3002\u6ce2\u306b\u306e\u3063\u3066\u3082\u3044\u3044",
+          "\u3057\u304a\u306e \u307f\u3061\uff1a\u30ec\u30fc\u30f3\u304c\u4e00\u3064\u3001\u6d77\u306e\u3082\u306e\u3002\u304b\u306d\u304c\u9cf4\u308b\u3068\u3001\u3068\u308a\u304b\u3048\u3057\u306b\u6765\u308b",
+          "\u3057\u305a\u3093\u3060 \u307e\u3061\uff1a\u304b\u306d\u304c\u4e09\u3064\u9cf4\u3063\u305f\u3089\u3001\u5c4b\u6839\u306b\u3044\u308d",
+          "\u3042\u3064\u3044\u3001\u3064\u3081\u305f\u3044\u3001\u306c\u308c\u305f\u3001\u304b\u308f\u3044\u305f\u3002\u4e8c\u3064\u305d\u308d\u3046\u3068\u3001\u307b\u306e\u304a\u3001\u3053\u304a\u308a\u3001\u3086\u3052\u3001\u3064\u3061\u306b\u306a\u308b",
+          "\u3042\u305f\u3089\u3057\u3044\u30dc\u30b9\u304c\u4e09\u4eba\u3002\u305f\u304a\u3057\u304b\u305f\u306f \u307f\u3093\u306a\u3061\u304c\u3046",
+          "\u4e09\u3064\u3068\u3082\u30af\u30ea\u30a2\u3059\u308b\u3068\u3001\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\u300d\u306b\u4e8c\u3064\u3081\u306e\u9053\u3002\u843d\u3061\u3066\u304d\u305f\u7269\u306f\u3001\u305c\u3093\u3076\u6570\u3048\u305f",
+          "\u3042\u305f\u3089\u3057\u3044\u30dc\u30b9\u3082\u6751\u306b\u4f4f\u307f\u3001\u8a71\u3057\u3001\u4e00\u5c71\u3060\u3051\u3044\u3063\u3057\u3087\u306b\u3059\u3079\u308b",
+          "\u3042\u305f\u3089\u3057\u3044\u66f2\u304c\u4e8c\u3064",
+          "\u6751\u306e\u5927\u304d\u306a\u4eba\u305f\u3061\u306e\u540d\u524d\u304c\u3001\u9854\u306b\u304b\u304b\u3089\u306a\u304f\u306a\u3063\u305f"
+        ]
+      }
+    },
     {
       "version": "0.50.0",
       "date": "2026-12-25",
@@ -1610,22 +1657,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.50.0.zip",
-      "sha256": "8909deb7e60bd364d73297facff7bf586273f99b97c8a7fb2f688894db988f29",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.51.0.zip",
+      "sha256": "2e334de10c34cfd01d779aa4ee5c94415f63c25121f85a82bc5055f3e758991f",
       "exe": "SkixelSnowbound.exe",
-      "size": 84223717
+      "size": 83352243
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.50.0.zip",
-      "sha256": "dfd4ecec6e6c0ebe98a505b81a0c8b7f75866d34b461301a9a0cfb127f80a005",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.51.0.zip",
+      "sha256": "f6797cb8425fe284139aa5eab01391da33ae93dfe7d1c0cf79749c4504bd261b",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 78211910
+      "size": 77340939
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.50.0.zip",
-      "sha256": "f4295d4ab5484a6ebaa8374497b3a942cabc61539998426d3d7df06dd4eddc53",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.51.0.zip",
+      "sha256": "9142805d9c1a9821d31b07ff52fa416ce3e63ecc9bb995b498b846a213ae1e96",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 104066773
+      "size": 103213585
     }
   }
 }
