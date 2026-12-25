@@ -1,7 +1,69 @@
 {
-  "version": "0.49.1",
-  "notes": "Fixes",
+  "version": "0.50.0",
+  "notes": "Night descent",
   "history": [
+    {
+      "version": "0.50.0",
+      "date": "2026-12-25",
+      "title": "Night descent",
+      "notes": [
+        "Night descent: some mountains are dark now. You see as far as your lantern, and boost makes it brighter",
+        "Two new people in the Big Descent: one sells back what you lost, one gives candy canes for cookies",
+        "Big Descent finds: the dull ones are gone. New ones, many more pairs, and six rarities from I to VI",
+        "Camp: sew two finds together, bet on the next mountain, take a healed boss with you for one mountain",
+        "Every skier teaches something only they can teach",
+        "Hotel: a dish of the day, gadgets for rent, small scenes that show each power-up, and 11 sets of clothes",
+        "Village: people work in the shops and walk around. What you break on the slope is built into something there",
+        "Hit somebody with two snowballs and see what happens",
+        "Friends: with a ghost code a friend can come and stay in your hotel",
+        "Missions show their reward first, and candy canes are easier to get",
+        "Every building has its own music",
+        "New look for cards and windows, with coloured numbers and words",
+        "Fixed: the light in the house flickered in the evening, and the picture was blurred",
+        "Fixed: changed movement keys did not work in the village, the house and the camp",
+        "Fixed: the journal did not count descents from before 0.49"
+      ],
+      "tr": {
+        "title": "Gece ini\u015fi",
+        "notes": [
+          "Gece ini\u015fi: baz\u0131 da\u011flar art\u0131k karanl\u0131k. Fenerin kadar g\u00f6r\u00fcrs\u00fcn, boost \u0131\u015f\u0131\u011f\u0131 b\u00fcy\u00fct\u00fcr",
+          "B\u00fcy\u00fck \u0130ni\u015f'te iki yeni ki\u015fi: biri kaybettiklerini geri sat\u0131yor, \u00f6teki kurabiyeye \u015feker kam\u0131\u015f\u0131 veriyor",
+          "B\u00fcy\u00fck \u0130ni\u015f e\u015fyalar\u0131: i\u015fe yaramayanlar gitti. Yenileri, \u00e7ok daha fazla ikili ve I'den VI'ya alt\u0131 nadirlik geldi",
+          "Kamp: iki e\u015fyay\u0131 birbirine dik, s\u0131radaki da\u011fa bahse gir, iyile\u015fen bir boss'u bir da\u011fl\u0131\u011f\u0131na yan\u0131na al",
+          "Her kayak\u00e7\u0131 art\u0131k yaln\u0131zca kendine ait dersleri veriyor",
+          "Otel: g\u00fcn\u00fcn taba\u011f\u0131, kiral\u0131k e\u015fyalar, her g\u00fc\u00e7lendirmeyi g\u00f6steren k\u00fc\u00e7\u00fck sahneler ve 11 k\u0131yafet tak\u0131m\u0131",
+          "K\u00f6y: d\u00fckk\u00e2nlarda \u00e7al\u0131\u015fanlar var, herkes geziyor. Pistte k\u0131rd\u0131klar\u0131n k\u00f6yde yap\u0131ya d\u00f6n\u00fc\u015f\u00fcyor",
+          "Birine iki kartopu at, ne olaca\u011f\u0131n\u0131 g\u00f6r",
+          "Dostlar: hayalet koduyla arkada\u015f\u0131n gelip otelinde kalabiliyor",
+          "G\u00f6revler \u00f6d\u00fcl\u00fcn\u00fc ba\u015ftan g\u00f6steriyor, \u015feker kam\u0131\u015f\u0131 kazanmak kolayla\u015ft\u0131",
+          "Her binan\u0131n kendi m\u00fczi\u011fi var",
+          "Kartlar ve pencereler yenilendi, say\u0131lar ve \u00f6nemli kelimeler renkli",
+          "D\u00fczeltildi: ak\u015fam evdeki \u0131\u015f\u0131k titriyordu, g\u00f6r\u00fcnt\u00fc bulan\u0131kla\u015f\u0131yordu",
+          "D\u00fczeltildi: de\u011fi\u015ftirilen y\u00f6n tu\u015flar\u0131 k\u00f6yde, evde ve kampta \u00e7al\u0131\u015fm\u0131yordu",
+          "D\u00fczeltildi: g\u00fcnl\u00fck, 0.49'dan \u00f6nceki ini\u015fleri saym\u0131yordu"
+        ]
+      },
+      "ja": {
+        "title": "\u3088\u308b\u306e \u3059\u3079\u308a",
+        "notes": [
+          "\u3088\u308b\u306e \u3059\u3079\u308a: \u304f\u3089\u3044 \u3084\u307e\u304c \u3067\u3066\u304f\u308b\u3002\u30e9\u30f3\u30bf\u30f3\u306e \u3076\u3093\u3060\u3051 \u307f\u3048\u308b\u3002\u30d6\u30fc\u30b9\u30c8\u3067 \u3042\u304b\u308b\u304f\u306a\u308b",
+          "\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\uff01\u300d\u306b \u3042\u305f\u3089\u3057\u3044 \u3075\u305f\u308a: \u306a\u304f\u3057\u305f \u3082\u306e\u3092 \u3046\u308a\u3082\u3069\u3059 \u3072\u3068\u3068\u3001\u30af\u30c3\u30ad\u30fc\u3092 \u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u306b \u304b\u3048\u308b \u3072\u3068",
+          "\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\uff01\u300d\u306e \u30a2\u30a4\u30c6\u30e0: \u3064\u307e\u3089\u306a\u3044 \u3082\u306e\u306f \u306a\u304f\u306a\u3063\u305f\u3002\u3042\u305f\u3089\u3057\u3044 \u3082\u306e\u3068 \u304f\u307f\u3042\u308f\u305b\u304c \u305f\u304f\u3055\u3093 \u3075\u3048\u3001\u30ec\u30a2\u3069\u306f I\u304b\u3089 VI\u307e\u3067",
+          "\u30ad\u30e3\u30f3\u30d7: \u30a2\u30a4\u30c6\u30e0\u3092 2\u3064 \u306c\u3044\u3042\u308f\u305b\u308b\u3002\u3064\u304e\u306e \u3084\u307e\u306b \u304b\u3051\u308b\u3002\u3052\u3093\u304d\u306b \u306a\u3063\u305f \u30dc\u30b9\u3092 \u3084\u307e 1\u3064\u3076\u3093 \u3064\u308c\u3066\u3044\u304f",
+          "\u304a\u3057\u3048\u3066 \u3082\u3089\u3048\u308b \u3053\u3068\u304c \u30b9\u30ad\u30fc\u30e4\u30fc\u3054\u3068\u306b \u3061\u304c\u3046",
+          "\u30db\u30c6\u30eb: \u304d\u3087\u3046\u306e \u3072\u3068\u3055\u3089\u3001\u30a2\u30a4\u30c6\u30e0\u306e \u30ec\u30f3\u30bf\u30eb\u3001\u30d1\u30ef\u30fc\u30a2\u30c3\u30d7\u3092 \u307f\u305b\u308b \u3061\u3044\u3055\u306a \u304c\u3081\u3093\u3001\u3075\u304f\u306e \u30bb\u30c3\u30c8 11\u3057\u3085\u308b\u3044",
+          "\u3080\u3089: \u304a\u307f\u305b\u3067 \u306f\u305f\u3089\u304f \u3072\u3068\u304c \u3044\u3066\u3001\u307f\u3093\u306a \u3042\u308b\u304d\u307e\u308f\u308b\u3002\u30b3\u30fc\u30b9\u3067 \u3053\u308f\u3057\u305f \u3082\u306e\u304c \u3080\u3089\u306e \u305f\u3066\u3082\u306e\u306b \u306a\u308b",
+          "\u3060\u308c\u304b\u306b \u3086\u304d\u3060\u307e\u3092 2\u3064 \u3042\u3066\u308b\u3068\u2026",
+          "\u3068\u3082\u3060\u3061: \u30b4\u30fc\u30b9\u30c8\u30b3\u30fc\u30c9\u3067 \u3068\u3082\u3060\u3061\u304c \u30db\u30c6\u30eb\u306b \u3068\u307e\u308a\u306b \u304f\u308b",
+          "\u30df\u30c3\u30b7\u30e7\u30f3\u306f \u3055\u304d\u306b \u3054\u307b\u3046\u3073\u304c \u308f\u304b\u308b\u3002\u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u3082 \u3082\u3089\u3044\u3084\u3059\u304f\u306a\u3063\u305f",
+          "\u305f\u3066\u3082\u306e\u3054\u3068\u306b \u304a\u3093\u304c\u304f\u304c \u3061\u304c\u3046",
+          "\u30ab\u30fc\u30c9\u3068 \u30a6\u30a3\u30f3\u30c9\u30a6\u304c \u3042\u305f\u3089\u3057\u304f\u306a\u3063\u305f\u3002\u3059\u3046\u3058\u3068 \u3060\u3044\u3058\u306a \u3053\u3068\u3070\u306b \u3044\u308d\u304c \u3064\u3044\u305f",
+          "\u3057\u3085\u3046\u305b\u3044: \u3086\u3046\u304c\u305f \u3044\u3048\u306e \u3042\u304b\u308a\u304c \u3061\u3089\u3064\u304d\u3001\u304c\u3081\u3093\u304c \u307c\u3084\u3051\u3066\u3044\u305f",
+          "\u3057\u3085\u3046\u305b\u3044: \u304b\u3048\u305f \u3044\u3069\u3046\u30ad\u30fc\u304c \u3080\u3089\u3001\u3044\u3048\u3001\u30ad\u30e3\u30f3\u30d7\u3067 \u304d\u304b\u306a\u304b\u3063\u305f",
+          "\u3057\u3085\u3046\u305b\u3044: 0.49\u3088\u308a \u307e\u3048\u306e \u3059\u3079\u308a\u304c \u306b\u3063\u304d\u306b \u304b\u305e\u3048\u3089\u308c\u3066\u3044\u306a\u304b\u3063\u305f"
+        ]
+      }
+    },
     {
       "version": "0.49.1",
       "date": "2026-12-25",
@@ -1548,22 +1610,22 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.49.1.zip",
-      "sha256": "52c896ceac4066d503cf30c11c84a1222fef281d9092823bcf056d00f57ee3cb",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.50.0.zip",
+      "sha256": "8909deb7e60bd364d73297facff7bf586273f99b97c8a7fb2f688894db988f29",
       "exe": "SkixelSnowbound.exe",
-      "size": 84658967
+      "size": 84223717
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.49.1.zip",
-      "sha256": "91235afeb8a87905abf5024485b219f612796a117757613f2b551b14e5d78f62",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.50.0.zip",
+      "sha256": "dfd4ecec6e6c0ebe98a505b81a0c8b7f75866d34b461301a9a0cfb127f80a005",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 78649215
+      "size": 78211910
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.49.1.zip",
-      "sha256": "6f88cabfad55571bc6671f08b317237fbb7ec8a3ae69f9fed2fd618861dd0289",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.50.0.zip",
+      "sha256": "f4295d4ab5484a6ebaa8374497b3a942cabc61539998426d3d7df06dd4eddc53",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 104542459
+      "size": 104066773
     }
   }
 }
