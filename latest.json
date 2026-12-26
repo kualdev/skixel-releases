@@ -1,7 +1,84 @@
 {
-  "version": "0.51.0",
-  "notes": "The thaw",
+  "version": "0.52.0",
+  "notes": "Fire, water, wind, earth",
   "history": [
+    {
+      "version": "0.52.0",
+      "date": "2026-12-26",
+      "title": "Fire, water, wind, earth",
+      "notes": [
+        "Six new mountains, six new bosses, new ways down in the Big Descent, and an end to the story",
+        "Wind: Kite Ridge, Cloud Stairs, Thunder Peak",
+        "Earth: The Sleeping Hills, The Layered Mountain, The Giant's Garden",
+        "Every new mountain has its own rule, camp, mini-game and ride. The water mountains got theirs too",
+        "Fight back: throw snowballs and more at bosses. Their life is one long bar now",
+        "Every skier drawn anew, in three ways of riding: skis, snowboard, big board. Each one rides differently",
+        "Five new skiers: Odd Sock, Umbrella, Hermit Crab, Lighthouse, Chess Knight",
+        "YOU: choose how you ride, more hair, beards, glasses, ears, patterns, and three looks to keep",
+        "Big Descent: side ways off the slope, camps you walk into without a cut, a game in every camp",
+        "Big Descent: friends challenge you to a race and then ski along",
+        "Big Descent: a much bigger skill tree, new deals, new finds, very rare boards to bring home",
+        "The village became a town: a new street, a tailor, a bar, a market, a hotel that grows",
+        "Every healed boss has a place of its own in the village and brings something you can use",
+        "The village starts without fire and water. What you bring down from the mountain changes it",
+        "Metre points buy clothes, rides for the village and parts for the snowcat",
+        "Mountain selection is one long map now. The sides of every slope are new",
+        "Keys: arrows, WASD or IJKL, set apart for skiing and walking",
+        "Boss scenes and talks written anew. Nobody says the same thing twice",
+        "New music for the wind, the earth and what comes after",
+        "Fixes: lift seats, chimney smoke, benches, white lines on Mac, crystals you could not take, seats at the fire"
+      ],
+      "tr": {
+        "title": "Ate\u015f, su, hava, toprak",
+        "notes": [
+          "Alt\u0131 yeni da\u011f, alt\u0131 yeni boss, B\u00fcy\u00fck \u0130ni\u015f'te yeni yollar ve hik\u00e2yenin sonu",
+          "Hava: U\u00e7urtma S\u0131rt\u0131, Bulut Merdiveni, Y\u0131ld\u0131r\u0131m Tepesi",
+          "Toprak: Uyuyan Tepeler, Katl\u0131 Da\u011f, Dev Bostan\u0131",
+          "Her yeni da\u011f\u0131n kendi kural\u0131, kamp\u0131, mini oyunu ve bine\u011fi var. Su da\u011flar\u0131na da eklendi",
+          "Boss'lara kar\u015f\u0131l\u0131k ver: kartopu ve ba\u015fka silahlar f\u0131rlat. Canlar\u0131 art\u0131k uzun bir \u00e7ubuk",
+          "B\u00fct\u00fcn karakterler yeniden \u00e7izildi. \u00dc\u00e7 s\u00fcr\u00fc\u015f var: \u00e7ift kayak, snowboard, b\u00fcy\u00fck board. Hepsi ba\u015fka t\u00fcrl\u00fc kayar",
+          "Be\u015f yeni karakter: Tek \u00c7orap, \u015eemsiye, Ke\u015fi\u015f Yengeci, Deniz Feneri, Satran\u00e7 At\u0131",
+          "SEN: nas\u0131l kayaca\u011f\u0131n\u0131 se\u00e7; yeni sa\u00e7lar, sakallar, g\u00f6zl\u00fckler, kulaklar, desenler ve saklanan \u00fc\u00e7 g\u00f6r\u00fcn\u00fcm",
+          "B\u00fcy\u00fck \u0130ni\u015f: yoldan sap\u0131lan yan yollar, kesintisiz girilen kamplar, her kampta bir oyun",
+          "B\u00fcy\u00fck \u0130ni\u015f: arkada\u015flar\u0131n yolda yar\u0131\u015fa \u00e7a\u011f\u0131r\u0131r, sonra seninle kayar",
+          "B\u00fcy\u00fck \u0130ni\u015f: \u00e7ok daha b\u00fcy\u00fck yetenek a\u011fac\u0131, yeni anla\u015fmalar, yeni e\u015fyalar, eve g\u00f6t\u00fcr\u00fclen \u00e7ok nadir kayaklar",
+          "K\u00f6y b\u00fcy\u00fcd\u00fc: yeni cadde, terzi, bar, pazar, b\u00fcy\u00fcyen otel",
+          "\u0130yile\u015fen her boss'un k\u00f6yde kendi yeri var ve i\u015fe yarayan bir \u015fey getiriyor",
+          "K\u00f6y ate\u015fsiz ve susuz ba\u015fl\u0131yor. Da\u011fdan indirdiklerin onu de\u011fi\u015ftiriyor",
+          "Metre puan\u0131yla k\u0131yafet, k\u00f6yde binecek \u015feyler ve kar arac\u0131na par\u00e7a al\u0131n\u0131yor",
+          "Da\u011f se\u00e7me ekran\u0131 art\u0131k tek uzun bir harita. B\u00fct\u00fcn yollar\u0131n kenarlar\u0131 yenilendi",
+          "Tu\u015flar: y\u00f6n tu\u015flar\u0131, WASD ya da IJKL; kayarken ve y\u00fcr\u00fcrken ayr\u0131 ayr\u0131",
+          "Boss sahneleri ve konu\u015fmalar yeniden yaz\u0131ld\u0131. Kimse ayn\u0131 \u015feyi iki kez s\u00f6ylemiyor",
+          "Hava, toprak ve sonras\u0131 i\u00e7in yeni m\u00fczikler",
+          "D\u00fczeltmeler: teleferik koltuklar\u0131, baca duman\u0131, banklar, Mac'teki beyaz \u00e7izgiler, al\u0131namayan kristaller, ate\u015f ba\u015f\u0131ndaki yerler"
+        ]
+      },
+      "ja": {
+        "title": "\u706b\u3001\u6c34\u3001\u98a8\u3001\u5927\u5730",
+        "notes": [
+          "\u3042\u305f\u3089\u3057\u3044\u5c71\u304c\u516d\u3064\u3001\u30dc\u30b9\u304c\u516d\u4eba\u3002\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\u300d\u306b \u3042\u305f\u3089\u3057\u3044\u9053\u3002\u305d\u3057\u3066\u7269\u8a9e\u306e\u304a\u308f\u308a",
+          "\u98a8\uff1a\u51e7\u306e\u5c3e\u6839\u3001\u96f2\u306e\u968e\u6bb5\u3001\u304b\u307f\u306a\u308a\u5c71",
+          "\u5927\u5730\uff1a\u7720\u308a\u306e\u4e18\u3001\u91cd\u306a\u308a\u306e\u5c71\u3001\u5de8\u4eba\u306e\u7551",
+          "\u3042\u305f\u3089\u3057\u3044\u5c71\u306b\u306f \u305d\u308c\u305e\u308c\u30eb\u30fc\u30eb\u3001\u30ad\u30e3\u30f3\u30d7\u3001\u30df\u30cb\u30b2\u30fc\u30e0\u3001\u306e\u308a\u3082\u306e\u304c\u3042\u308b\u3002\u6c34\u306e\u5c71\u306b\u3082 \u3064\u3044\u305f",
+          "\u30dc\u30b9\u306b\u96ea\u7389\u306a\u3069\u3092\u6295\u3052\u3066 \u305f\u305f\u304b\u3048\u308b\u3002\u4f53\u529b\u306f\u4e00\u672c\u306e\u9577\u3044\u30d0\u30fc\u306b\u306a\u3063\u305f",
+          "\u5168\u30b9\u30ad\u30fc\u30e4\u30fc\u3092\u63cf\u304d\u306a\u304a\u3057\u305f\u3002\u30b9\u30ad\u30fc\u3001\u30b9\u30ce\u30fc\u30dc\u30fc\u30c9\u3001\u5927\u304d\u306a\u30dc\u30fc\u30c9\u306e\u4e09\u3064\u3002\u3059\u3079\u308a\u304b\u305f\u304c \u3061\u304c\u3046",
+          "\u3042\u305f\u3089\u3057\u3044\u30b9\u30ad\u30fc\u30e4\u30fc\u4e94\u4eba\uff1a\u7247\u65b9\u306e\u304f\u3064\u4e0b\u3001\u304b\u3055\u3001\u30e4\u30c9\u30ab\u30ea\u3001\u706f\u53f0\u3001\u30c1\u30a7\u30b9\u306e\u30ca\u30a4\u30c8",
+          "\u300c\u3042\u306a\u305f\u300d\uff1a\u3059\u3079\u308a\u304b\u305f\u3092 \u3048\u3089\u3079\u308b\u3002\u304b\u307f\u3001\u3072\u3052\u3001\u3081\u304c\u306d\u3001\u8033\u3001\u3082\u3088\u3046\u304c \u3075\u3048\u3001\u898b\u305f\u76ee\u3092\u4e09\u3064 \u3068\u3063\u3066\u304a\u3051\u308b",
+          "\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\u300d\uff1a\u308f\u304d\u9053\u3001\u3068\u304e\u308c\u305a\u306b\u5165\u308c\u308b\u30ad\u30e3\u30f3\u30d7\u3001\u30ad\u30e3\u30f3\u30d7\u3054\u3068\u306e\u3042\u305d\u3073",
+          "\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\u300d\uff1a\u306a\u304b\u307e\u304c\u52dd\u8ca0\u3092\u3044\u3069\u3093\u3067\u304d\u3066\u3001\u305d\u306e\u3042\u3068 \u3044\u3063\u3057\u3087\u306b\u3059\u3079\u308b",
+          "\u300c\u3044\u3063\u304d\u306b \u304f\u3060\u308c\u300d\uff1a\u5927\u304d\u304f\u306a\u3063\u305f\u30b9\u30ad\u30eb\u30c4\u30ea\u30fc\u3001\u3042\u305f\u3089\u3057\u3044\u53d6\u5f15\u3068\u30a2\u30a4\u30c6\u30e0\u3001\u6301\u3061\u304b\u3048\u308c\u308b \u3068\u3066\u3082\u3081\u305a\u3089\u3057\u3044\u677f",
+          "\u6751\u304c\u753a\u306b\u306a\u3063\u305f\uff1a\u3042\u305f\u3089\u3057\u3044\u901a\u308a\u3001\u4ed5\u7acb\u3066\u5c4b\u3001\u30d0\u30fc\u3001\u3044\u3061\u3070\u3001\u5927\u304d\u304f\u306a\u308b\u30db\u30c6\u30eb",
+          "\u5143\u6c17\u306b\u306a\u3063\u305f\u30dc\u30b9\u306f\u6751\u306b\u81ea\u5206\u306e\u5834\u6240\u3092\u6301\u3061\u3001\u4f7f\u3048\u308b\u3082\u306e\u3092\u6301\u3063\u3066\u304f\u308b",
+          "\u6751\u306b\u306f \u306f\u3058\u3081\u706b\u3082\u6c34\u3082\u306a\u3044\u3002\u5c71\u304b\u3089\u6301\u3061\u304b\u3048\u3063\u305f\u3082\u306e\u3067 \u304b\u308f\u3063\u3066\u3044\u304f",
+          "\u30e1\u30fc\u30c8\u30eb\u30dd\u30a4\u30f3\u30c8\u3067\u670d\u3001\u6751\u306e \u306e\u308a\u3082\u306e\u3001\u96ea\u4e0a\u8eca\u306e\u90e8\u54c1\u304c\u8cb7\u3048\u308b",
+          "\u5c71\u3048\u3089\u3073\u306f\u4e00\u679a\u306e\u9577\u3044\u5730\u56f3\u306b\u3002\u30b3\u30fc\u30b9\u306e\u308f\u304d\u3082 \u3059\u3079\u3066\u65b0\u3057\u304f\u306a\u3063\u305f",
+          "\u30ad\u30fc\uff1a\u77e2\u5370\u3001WASD\u3001IJKL\u304b\u3089\u3002\u3059\u3079\u308b\u3068\u304d\u3068\u6b69\u304f\u3068\u304d\u3067 \u3079\u3064\u3079\u3064\u306b",
+          "\u30dc\u30b9\u306e\u5834\u9762\u3068\u4f1a\u8a71\u3092\u66f8\u304d\u306a\u304a\u3057\u305f\u3002\u540c\u3058\u3053\u3068\u306f\u4e8c\u5ea6\u8a00\u308f\u306a\u3044",
+          "\u98a8\u3001\u5927\u5730\u3001\u305d\u306e\u5148\u306e \u3042\u305f\u3089\u3057\u3044\u97f3\u697d",
+          "\u3057\u3085\u3046\u305b\u3044\uff1a\u30ea\u30d5\u30c8\u306e\u3044\u3059\u3001\u3048\u3093\u3068\u3064\u306e\u3051\u3080\u308a\u3001\u30d9\u30f3\u30c1\u3001Mac\u306e\u767d\u3044\u7dda\u3001\u3068\u308c\u306a\u3044\u30af\u30ea\u30b9\u30bf\u30eb\u3001\u305f\u304d\u706b\u306e\u305b\u304d"
+        ]
+      }
+    },
     {
       "version": "0.51.0",
       "date": "2026-12-25",
@@ -1636,43 +1713,55 @@
     }
   ],
   "launcher": {
-    "version": "1.5.1",
+    "version": "1.6.0",
     "platforms": {
       "windows": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-Windows.exe",
-        "sha256": "44cffeb34d163b34b089ccbdb9a9aa3dd61ce68f7feadfb46cf9151477e91448",
-        "size": 84782336
+        "sha256": "1ee69accbf1762f5709ae4174d015a4711d52b76588b00c29432c285a310aaba",
+        "size": 84783904
       },
       "linux": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-Linux.x86_64",
-        "sha256": "d51a1fa315719d0a1438640ff022abf5db904e1790ecbf846aa9db48cf1f6ada",
-        "size": 66642128
+        "sha256": "0af7053875e058d229229d6f0773c9ed11769f6234900aac648e7bfacbc6d9f0",
+        "size": 66643696
       },
       "macos": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-macOS.zip",
-        "sha256": "af1607b34095fbc547d8793c9bd61bf2be2b6fe126154979b6d0c1b23eabb3ab",
-        "size": 52515273
+        "sha256": "ca396179d2a4bd0da2ec97d0d34ffe14b65fb1e7ebbd1021979d9e015b64408a",
+        "size": 52516886
       }
     }
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.51.0.zip",
-      "sha256": "2e334de10c34cfd01d779aa4ee5c94415f63c25121f85a82bc5055f3e758991f",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.52.0.zip",
+      "sha256": "aa53a6d440ab40ce63d5dd7431d9d42538db76ad4a20221de2f1a5ab5c32f940",
       "exe": "SkixelSnowbound.exe",
-      "size": 83352243
+      "size": 91827636
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.51.0.zip",
-      "sha256": "f6797cb8425fe284139aa5eab01391da33ae93dfe7d1c0cf79749c4504bd261b",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.52.0.zip",
+      "sha256": "7a076db1e0e90191ff9539932d4806b0cb8aacdf4bec031a9913ba62e152d804",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 77340939
+      "size": 85817473
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.51.0.zip",
-      "sha256": "9142805d9c1a9821d31b07ff52fa416ce3e63ecc9bb995b498b846a213ae1e96",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.0.part1",
+      "sha256": "1059919c03dc1378a16d21bf430e7475653ef74c5869e3c4b058e77bded90dd0",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 103213585
+      "size": 111653367,
+      "parts": [
+        {
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.0.part1",
+          "sha256": "11295bf3db3b1e8c90ba9f9687774a8af50180aef5526a3f635191df22fea8b1",
+          "size": 55826684
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.0.part2",
+          "sha256": "37e4091a5ee5ea6efe554c0a5c0c781d72dfefaf5a11443b8090e4ab29e8201e",
+          "size": 55826683
+        }
+      ]
     }
   }
 }
