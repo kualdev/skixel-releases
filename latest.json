@@ -1,7 +1,30 @@
 {
-  "version": "1.0.0",
-  "notes": "Skixel 1.0",
+  "version": "1.0.1",
+  "notes": "Off the rails",
   "history": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-27",
+      "title": "Off the rails",
+      "notes": [
+        "Iron Line: hit the train at full boost or with a shield and it flies off the rails",
+        "Big Descent: the ski or board you left behind no longer stands behind a ramp, where you flew over it"
+      ],
+      "tr": {
+        "title": "Raydan \u00e7\u0131kt\u0131",
+        "notes": [
+          "Demir Hat: trene tam boost ile ya da kalkanla girersen vagonlar raydan f\u0131rl\u0131yor",
+          "B\u00fcy\u00fck \u0130ni\u015f: sapl\u0131 kalan kaya\u011f\u0131n ya da tahtan art\u0131k rampan\u0131n arkas\u0131na denk gelmiyor, \u00fcst\u00fcnden u\u00e7up ka\u00e7\u0131rm\u0131yorsun"
+        ]
+      },
+      "ja": {
+        "title": "\u3060\u3063\u305b\u3093",
+        "notes": [
+          "\u30a2\u30a4\u30a2\u30f3\u30e9\u30a4\u30f3: \u30d5\u30eb\u30d6\u30fc\u30b9\u30c8\u304b\u30b7\u30fc\u30eb\u30c9\u3067\u5217\u8eca\u306b\u3076\u3064\u304b\u308b\u3068\u3001\u5217\u8eca\u304c\u30ec\u30fc\u30eb\u304b\u3089\u3075\u3063\u3068\u3076",
+          "\u5927\u6ed1\u964d: \u6b8b\u3057\u3066\u304d\u305f\u30b9\u30ad\u30fc\u3084\u30dc\u30fc\u30c9\u304c\u3001\u30b8\u30e3\u30f3\u30d7\u53f0\u306e\u3046\u3057\u308d\u306b\u7acb\u305f\u306a\u304f\u306a\u3063\u305f"
+        ]
+      }
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-27",
@@ -1887,32 +1910,32 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.0.0.zip",
-      "sha256": "eba474765fb0e45119754507bfd22378f91c3ed239a3d47011ea1efad3567000",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.0.1.zip",
+      "sha256": "b5aeb5f3433a3c463c1f4c62176562dc47daa813655bd91a1d9e03fa4c3df4aa",
       "exe": "SkixelSnowbound.exe",
-      "size": 91876402
+      "size": 91878477
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.0.0.zip",
-      "sha256": "fb0e7680622821b1c5bc53aa5117f39c198d8ed25e0231e04f55416ef25fa808",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.0.1.zip",
+      "sha256": "a2238d829ad68dc829d6bc1ab3faf76a82ea9d44cfcd892483a6a44c89b9be32",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 85866237
+      "size": 85868312
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.0.part1",
-      "sha256": "640d38a23dca757b3c3a696dccfa64195a3648d9082654cff5e20acbb6406405",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.1.part1",
+      "sha256": "b6417269ed3244b455f5f99bcd11beae2b738d3f66f16df21b98fa740554d895",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 111702397,
+      "size": 111704119,
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.0.part1",
-          "sha256": "cca43824356d48d2066c7555d352ec4bd1ee616d00bb4b036646c8c51a8787c6",
-          "size": 55851199
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.1.part1",
+          "sha256": "816ae2b3b96886ddf2ee63c4fe6420ebcf0082b3c634fc7fa76b7c6294ad229c",
+          "size": 55852060
         },
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.0.part2",
-          "sha256": "d0d0157619891d7f05914999a990c1e3cf652cb341196faba17aea484f6232e2",
-          "size": 55851198
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.1.part2",
+          "sha256": "e1e01828095d18baf251f094407ba66c58589040f012d21522673daee647189c",
+          "size": 55852059
         }
       ]
     }
