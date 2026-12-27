@@ -1,7 +1,57 @@
 {
-  "version": "0.52.1",
-  "notes": "Three hits",
+  "version": "0.52.2",
+  "notes": "Boards that turn",
   "history": [
+    {
+      "version": "0.52.2",
+      "date": "2026-12-27",
+      "title": "Boards that turn",
+      "notes": [
+        "Boards swing into the turn and the rider keeps the balance. A lost life breaks the board, not poles you do not have",
+        "Two vaults in a row, then five seconds until a pole is back. Two small bars beside you show how many are left",
+        "Big Descent: safe landings, slams and carves need a few seconds before they protect you again",
+        "Jumps have a real take-off, top and landing",
+        "Nihal jumps over your head to save you",
+        "Cookies are eaten in two bites, and a last-moment dodge is felt",
+        "Camps have seats instead of logs, with room to walk past the fire",
+        "Boss fights are fairer from the first to the last",
+        "Cookies on the clouds stay there until you are up there too",
+        "Tips stand at the top and no longer cover you",
+        "Fixed: villagers stood in walls and on doors, and some sounds were missing"
+      ],
+      "tr": {
+        "title": "D\u00f6nen tahtalar",
+        "notes": [
+          "Tahtalar d\u00f6n\u00fc\u015fe giriyor, s\u00fcren dengesini kolluyor. Can gidince tahta k\u0131r\u0131l\u0131yor, olmayan batonlar gitmiyor",
+          "Art arda iki kez f\u0131rlayabilirsin, her baton be\u015f saniyede geri gelir. Yan\u0131ndaki iki k\u00fc\u00e7\u00fck \u00e7ubuk ka\u00e7 tane kald\u0131\u011f\u0131n\u0131 g\u00f6sterir",
+          "B\u00fcy\u00fck \u0130ni\u015f: ini\u015f, yere \u00e7ak\u0131lma ve k\u0131vr\u0131lma korumas\u0131 birka\u00e7 saniyede bir \u00e7al\u0131\u015f\u0131yor",
+          "Z\u0131plaman\u0131n kalk\u0131\u015f\u0131, tepesi ve ini\u015fi art\u0131k ayr\u0131 ayr\u0131 g\u00f6r\u00fcn\u00fcyor",
+          "Nihal seni kurtar\u0131rken kafan\u0131n \u00fcst\u00fcnden atl\u0131yor",
+          "Kurabiyeler iki \u0131s\u0131r\u0131kta yeniyor, son anda ka\u00e7\u0131\u015f hissediliyor",
+          "Kamplarda k\u00fct\u00fck yerine oturaklar var, ate\u015fin yan\u0131ndan rahat ge\u00e7iliyor",
+          "Boss d\u00f6v\u00fc\u015fleri ba\u015ftan sona daha adil",
+          "Buluttaki kurabiyeler, sen de yukar\u0131 \u00e7\u0131kana kadar yerinde duruyor",
+          "\u0130pu\u00e7lar\u0131 en \u00fcstte duruyor, art\u0131k seni kapatm\u0131yor",
+          "D\u00fczeltildi: k\u00f6yl\u00fcler duvarlar\u0131n i\u00e7inde ve kap\u0131lar\u0131n \u00f6n\u00fcnde duruyordu, baz\u0131 sesler \u00e7\u0131km\u0131yordu"
+        ]
+      },
+      "ja": {
+        "title": "\u307e\u304c\u308b\u30dc\u30fc\u30c9",
+        "notes": [
+          "\u30dc\u30fc\u30c9\u304c\u3061\u3083\u3093\u3068\u307e\u304c\u308a\u3001\u306e\u308a\u624b\u304c\u30d0\u30e9\u30f3\u30b9\u3092\u3068\u308b\u3002\u30e9\u30a4\u30d5\u304c\u3078\u308b\u3068\u30dc\u30fc\u30c9\u304c\u3053\u308f\u308c\u308b",
+          "\u30b9\u30c8\u30c3\u30af\u3067\u3068\u3079\u308b\u306e\u306f\u7d9a\u3051\u3066\u4e8c\u56de\u3002\u4e00\u672c\u306f\u4e94\u79d2\u3067\u3082\u3069\u308b\u3002\u3088\u3053\u306e\u5c0f\u3055\u306a\u68d2\u304c\u3001\u306e\u3053\u308a\u306e\u6570",
+          "\u5927\u6ed1\u964d: \u7740\u5730\u3001\u6025\u964d\u4e0b\u3001\u30ab\u30fc\u30d3\u30f3\u30b0\u306e\u5b88\u308a\u306f\u3001\u6570\u79d2\u4f11\u3080\u3068\u307e\u305f\u4f7f\u3048\u308b",
+          "\u30b8\u30e3\u30f3\u30d7\u306e\u3075\u307f\u304d\u308a\u3001\u9802\u4e0a\u3001\u7740\u5730\u304c\u306f\u3063\u304d\u308a\u898b\u3048\u308b",
+          "\u30cb\u30cf\u30eb\u306f\u982d\u306e\u4e0a\u3092\u3068\u3073\u3053\u3048\u3066\u52a9\u3051\u3066\u304f\u308c\u308b",
+          "\u30af\u30c3\u30ad\u30fc\u306f\u4e8c\u53e3\u3067\u98df\u3079\u308b\u3002\u304e\u308a\u304e\u308a\u3067\u3088\u3051\u308b\u3068\u624b\u3054\u305f\u3048\u304c\u3042\u308b",
+          "\u30ad\u30e3\u30f3\u30d7\u306f\u4e38\u592a\u306e\u304b\u308f\u308a\u306b\u3044\u3059\u3002\u711a\u304d\u706b\u306e\u3088\u3053\u3092\u697d\u306b\u901a\u308c\u308b",
+          "\u30dc\u30b9\u6226\u306e\u3080\u305a\u304b\u3057\u3055\u3092\u3001\u6700\u521d\u304b\u3089\u6700\u5f8c\u307e\u3067\u898b\u306a\u304a\u3057\u305f",
+          "\u96f2\u306e\u4e0a\u306e\u30af\u30c3\u30ad\u30fc\u306f\u3001\u81ea\u5206\u3082\u4e0a\u306b\u884c\u304f\u307e\u3067\u305d\u3053\u306b\u3042\u308b",
+          "\u30d2\u30f3\u30c8\u306f\u4e00\u756a\u4e0a\u306b\u51fa\u3066\u3001\u3082\u3046\u81ea\u5206\u306b\u304b\u3076\u3089\u306a\u3044",
+          "\u3057\u3085\u3046\u305b\u3044: \u6751\u306e\u4eba\u304c\u58c1\u306e\u4e2d\u3084\u30c9\u30a2\u306e\u524d\u306b\u7acb\u3063\u3066\u3044\u305f\u3002\u9cf4\u3089\u306a\u3044\u97f3\u304c\u3042\u3063\u305f"
+        ]
+      }
+    },
     {
       "version": "0.52.1",
       "date": "2026-12-26",
@@ -1787,32 +1837,32 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.52.1.zip",
-      "sha256": "2031e98193d9cb97d5524d243428aa2dcb920fee12d3ebe29bd2761ccaffbeb8",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.52.2.zip",
+      "sha256": "6a250849dbaee8129a922d96cd799357d4a7ab49c2609fc5141ef62a245a90b1",
       "exe": "SkixelSnowbound.exe",
-      "size": 91838268
+      "size": 91871173
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.52.1.zip",
-      "sha256": "448d7c979de6acde02e13f350dc5d67e78161e31cfadf8037d0eb9d3c308afa9",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.52.2.zip",
+      "sha256": "1bcad4bde366b1da69eafca52e0802b97e7cc863457c23b23c98b7c35c428d56",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 85827250
+      "size": 85860533
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.1.part1",
-      "sha256": "6dca8d179574d602bf9c0f419fba0fe284b4e9c0893e62fd91b14720041b4794",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.2.part1",
+      "sha256": "ad6f5cfa348504a369420dbb264f2d5c8f44638c52c0c15ab5164c8350ad5f92",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 111663816,
+      "size": 111696337,
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.1.part1",
-          "sha256": "63f51f4381ad954060b0638b7278c0b672cebe6ecb95f1826cf6191affab94c7",
-          "size": 55831908
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.2.part1",
+          "sha256": "733249be8bbc87a06bd613566af0fde203e1c5d9cd079e48c71161eb1b6ee0a0",
+          "size": 55848169
         },
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.1.part2",
-          "sha256": "4a2b28c701d99b61c1c8f32a4dd1730ab92b0967a2111d23bf2e91ae22f7c9b1",
-          "size": 55831908
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.2.part2",
+          "sha256": "a83eb3afad684b4f1e50e176ee93e27299a230249134e3d35f58a836596c4828",
+          "size": 55848168
         }
       ]
     }
