@@ -1,7 +1,57 @@
 {
-  "version": "0.52.2",
-  "notes": "Boards that turn",
+  "version": "1.0.0",
+  "notes": "Skixel 1.0",
   "history": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "title": "Skixel 1.0",
+      "notes": [
+        "Skixel is out of beta. Thank you to everyone who played it early",
+        "The avalanche: the closer it gets, the faster your boost fills. Boost away at the last moment",
+        "Bosses learn the lane you always flee to. Leave it in time and they trip over their own trap",
+        "Big Descent: your ski or board stays stuck where you fell. Come back and get it",
+        "Big Descent: fewer items, and every one of them worth taking",
+        "Big Descent: cards come out of the ice, and the next element is shown before it opens",
+        "Tickets are gone. Yours became candy canes, and the next mountain opens by itself",
+        "Three mini games left: Cookie Roads, Slalom Duel and Full Net. Twelve stayed",
+        "The sides of the mountains, the village snow, the menus and the end screens were cleaned up",
+        "Whoever sits by a fire really sits now",
+        "Fixed: you flickered through the whole first lesson, and a near miss had no sound"
+      ],
+      "tr": {
+        "title": "Skixel 1.0",
+        "notes": [
+          "Skixel art\u0131k beta de\u011fil. Erkenden oynayan herkese te\u015fekk\u00fcrler",
+          "\u00c7\u0131\u011f: ne kadar yakla\u015f\u0131rsa boost o kadar h\u0131zl\u0131 doluyor. Son anda boost ile ka\u00e7",
+          "Boss'lar hep ka\u00e7t\u0131\u011f\u0131n \u015feridi \u00f6\u011freniyor. Zaman\u0131nda \u00e7\u0131karsan kendi tuza\u011f\u0131na d\u00fc\u015f\u00fcyor",
+          "B\u00fcy\u00fck \u0130ni\u015f: kaya\u011f\u0131n ya da tahtan d\u00fc\u015ft\u00fc\u011f\u00fcn yerde sapl\u0131 kal\u0131yor. D\u00f6n\u00fcp alabilirsin",
+          "B\u00fcy\u00fck \u0130ni\u015f: daha az e\u015fya var, hepsi almaya de\u011fer",
+          "B\u00fcy\u00fck \u0130ni\u015f: kartlar buzdan \u00e7\u0131k\u0131yor, s\u0131radaki element a\u00e7\u0131lmadan \u00f6nce g\u00f6r\u00fcn\u00fcyor",
+          "Biletler kalkt\u0131. Biletlerin \u015feker kam\u0131\u015f\u0131na d\u00f6nd\u00fc, s\u0131radaki da\u011f kendili\u011finden a\u00e7\u0131l\u0131yor",
+          "\u00dc\u00e7 mini oyun \u00e7\u0131kt\u0131: Kurabiye Yollar\u0131, Slalom D\u00fcellosu, Dolu A\u011f. On ikisi kald\u0131",
+          "Da\u011flar\u0131n kenarlar\u0131, k\u00f6y\u00fcn kar\u0131, men\u00fcler ve biti\u015f ekranlar\u0131 temizlendi",
+          "Ate\u015fin ba\u015f\u0131nda oturan art\u0131k ger\u00e7ekten oturuyor",
+          "D\u00fczeltildi: ilk derste karakter s\u00fcrekli yan\u0131p s\u00f6n\u00fcyordu, s\u0131y\u0131r\u0131p ge\u00e7menin sesi \u00e7\u0131km\u0131yordu"
+        ]
+      },
+      "ja": {
+        "title": "Skixel 1.0",
+        "notes": [
+          "Skixel\u306f\u30d9\u30fc\u30bf\u3092\u5352\u696d\u3002\u65e9\u304f\u304b\u3089\u904a\u3093\u3067\u304f\u308c\u305f\u307f\u3093\u306a\u3001\u3042\u308a\u304c\u3068\u3046",
+          "\u306a\u3060\u308c: \u8fd1\u3065\u304f\u307b\u3069\u30d6\u30fc\u30b9\u30c8\u304c\u65e9\u304f\u305f\u307e\u308b\u3002\u304e\u308a\u304e\u308a\u3067\u4e00\u6c17\u306b\u306b\u3052\u3088\u3046",
+          "\u30dc\u30b9\u306f\u3001\u3044\u3064\u3082\u306b\u3052\u308b\u30ec\u30fc\u30f3\u3092\u304a\u307c\u3048\u308b\u3002\u3046\u307e\u304f\u3088\u3051\u308b\u3068\u81ea\u5206\u306e\u308f\u306a\u306b\u306f\u307e\u308b",
+          "\u5927\u6ed1\u964d: \u8ee2\u3093\u3060\u5834\u6240\u306b\u30b9\u30ad\u30fc\u3084\u30dc\u30fc\u30c9\u304c\u3055\u3055\u3063\u305f\u307e\u307e\u6b8b\u308b\u3002\u53d6\u308a\u306b\u3082\u3069\u308d\u3046",
+          "\u5927\u6ed1\u964d: \u30a2\u30a4\u30c6\u30e0\u3092\u3057\u307c\u3063\u305f\u3002\u3069\u308c\u3082\u53d6\u308b\u4fa1\u5024\u304c\u3042\u308b",
+          "\u5927\u6ed1\u964d: \u30ab\u30fc\u30c9\u306f\u6c37\u306e\u4e2d\u304b\u3089\u51fa\u308b\u3002\u6b21\u306e\u30a8\u30ec\u30e1\u30f3\u30c8\u306f\u958b\u304f\u524d\u304b\u3089\u898b\u3048\u308b",
+          "\u30c1\u30b1\u30c3\u30c8\u306f\u306a\u304f\u306a\u3063\u305f\u3002\u6301\u3063\u3066\u3044\u305f\u5206\u306f\u30ad\u30e3\u30f3\u30c7\u30a3\u30b1\u30a4\u30f3\u306b\u3002\u6b21\u306e\u5c71\u306f\u81ea\u52d5\u3067\u958b\u304f",
+          "\u30df\u30cb\u30b2\u30fc\u30e0\u3092\u4e09\u3064\u3078\u3089\u3057\u305f: \u30af\u30c3\u30ad\u30fc\u306e\u308f\u304b\u308c\u307f\u3061\u3001\u30b9\u30e9\u30ed\u30fc\u30e0\u3057\u3087\u3046\u3076\u3001\u307e\u3093\u3071\u3044\u306e\u3042\u307f\u3002\u306e\u3053\u308a\u306f\u5341\u4e8c",
+          "\u5c71\u306e\u308f\u304d\u3001\u6751\u306e\u96ea\u3001\u30e1\u30cb\u30e5\u30fc\u3001\u7d50\u679c\u753b\u9762\u3092\u304d\u308c\u3044\u306b\u3057\u305f",
+          "\u711a\u304d\u706b\u306e\u305d\u3070\u306e\u4eba\u304c\u3001\u3061\u3083\u3093\u3068\u3059\u308f\u308b\u3088\u3046\u306b\u306a\u3063\u305f",
+          "\u3057\u3085\u3046\u305b\u3044: \u6700\u521d\u306e\u30ec\u30c3\u30b9\u30f3\u3067\u305a\u3063\u3068\u70b9\u6ec5\u3057\u3066\u3044\u305f\u3002\u304e\u308a\u304e\u308a\u3067\u3088\u3051\u305f\u97f3\u304c\u9cf4\u3089\u306a\u304b\u3063\u305f"
+        ]
+      }
+    },
     {
       "version": "0.52.2",
       "date": "2026-12-27",
@@ -1816,53 +1866,53 @@
     }
   ],
   "launcher": {
-    "version": "1.6.0",
+    "version": "1.6.1",
     "platforms": {
       "windows": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-Windows.exe",
-        "sha256": "1ee69accbf1762f5709ae4174d015a4711d52b76588b00c29432c285a310aaba",
-        "size": 84783904
+        "sha256": "d36cc4329b218da2c789f9ba321d8e70f3356a09a0bd6d2d5a828acdb3e55519",
+        "size": 84783696
       },
       "linux": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-Linux.x86_64",
-        "sha256": "0af7053875e058d229229d6f0773c9ed11769f6234900aac648e7bfacbc6d9f0",
-        "size": 66643696
+        "sha256": "68e90367bca97e2dd6cace0d73ab536c9cffcef5fd1834263467b5652afbe90a",
+        "size": 66643504
       },
       "macos": {
         "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/launcher/SkixelLauncher-macOS.zip",
-        "sha256": "ca396179d2a4bd0da2ec97d0d34ffe14b65fb1e7ebbd1021979d9e015b64408a",
-        "size": 52516886
+        "sha256": "dc39320610dcb35ba77d34906a8778f98d40473d5c14b00f8a334e0af0ced4cb",
+        "size": 52516838
       }
     }
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-0.52.2.zip",
-      "sha256": "6a250849dbaee8129a922d96cd799357d4a7ab49c2609fc5141ef62a245a90b1",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.0.0.zip",
+      "sha256": "eba474765fb0e45119754507bfd22378f91c3ed239a3d47011ea1efad3567000",
       "exe": "SkixelSnowbound.exe",
-      "size": 91871173
+      "size": 91876402
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-0.52.2.zip",
-      "sha256": "1bcad4bde366b1da69eafca52e0802b97e7cc863457c23b23c98b7c35c428d56",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.0.0.zip",
+      "sha256": "fb0e7680622821b1c5bc53aa5117f39c198d8ed25e0231e04f55416ef25fa808",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 85860533
+      "size": 85866237
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.2.part1",
-      "sha256": "ad6f5cfa348504a369420dbb264f2d5c8f44638c52c0c15ab5164c8350ad5f92",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.0.part1",
+      "sha256": "640d38a23dca757b3c3a696dccfa64195a3648d9082654cff5e20acbb6406405",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 111696337,
+      "size": 111702397,
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.2.part1",
-          "sha256": "733249be8bbc87a06bd613566af0fde203e1c5d9cd079e48c71161eb1b6ee0a0",
-          "size": 55848169
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.0.part1",
+          "sha256": "cca43824356d48d2066c7555d352ec4bd1ee616d00bb4b036646c8c51a8787c6",
+          "size": 55851199
         },
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-0.52.2.part2",
-          "sha256": "a83eb3afad684b4f1e50e176ee93e27299a230249134e3d35f58a836596c4828",
-          "size": 55848168
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.0.part2",
+          "sha256": "d0d0157619891d7f05914999a990c1e3cf652cb341196faba17aea484f6232e2",
+          "size": 55851198
         }
       ]
     }
