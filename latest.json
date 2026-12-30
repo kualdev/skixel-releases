@@ -1,7 +1,33 @@
 {
-  "version": "1.0.3",
-  "notes": "Fewer dots",
+  "version": "1.0.4",
+  "notes": "No room left",
   "history": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-30",
+      "title": "No room left",
+      "notes": [
+        "Your house: 72 new decorations. There is still only one of you",
+        "The piano plays, the drums can be hit, the snow globe can be shaken and the rocking horse can be ridden. It goes nowhere",
+        "Decorations no longer hide behind the shelves"
+      ],
+      "tr": {
+        "title": "Yer kalmad\u0131",
+        "notes": [
+          "Evin: 72 yeni dekorasyon. Sen h\u00e2l\u00e2 bir ki\u015fisin",
+          "Piyano \u00e7al\u0131n\u0131yor, bateriye vuruluyor, kar k\u00fcresi sallan\u0131yor, sallanan ata biniliyor. Bir yere gitmiyor",
+          "S\u00fcsler art\u0131k raflar\u0131n arkas\u0131na saklanm\u0131yor"
+        ]
+      },
+      "ja": {
+        "title": "\u3082\u3046\u7f6e\u3051\u306a\u3044",
+        "notes": [
+          "\u5bb6: \u65b0\u3057\u3044\u304b\u3056\u308a\u304c72\u3053\u3002\u4f4f\u3093\u3067\u3044\u308b\u306e\u306f\u3001\u307e\u3060\u3072\u3068\u308a",
+          "\u30d4\u30a2\u30ce\u306f\u3072\u3051\u308b\u3002\u30c9\u30e9\u30e0\u306f\u305f\u305f\u3051\u308b\u3002\u30b9\u30ce\u30fc\u30c9\u30fc\u30e0\u306f\u3075\u308c\u308b\u3002\u6728\u99ac\u306b\u306f\u4e57\u308c\u308b\u3002\u3069\u3053\u3078\u3082\u884c\u304b\u306a\u3044",
+          "\u304b\u3056\u308a\u304c\u3001\u305f\u306a\u306e\u3046\u3057\u308d\u306b\u304b\u304f\u308c\u306a\u304f\u306a\u3063\u305f"
+        ]
+      }
+    },
     {
       "version": "1.0.3",
       "date": "2026-12-30",
@@ -1962,32 +1988,32 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.0.3.zip",
-      "sha256": "3e700ccd790059e0c9d8f4f9cbb1f0c56cd5c8ce41eb459c1d8ec521fddb11e3",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.0.4.zip",
+      "sha256": "bcbfe3ae474c7c6305e72db5d6d287c540256301f097490fa1f812c117a0a434",
       "exe": "SkixelSnowbound.exe",
-      "size": 92465109
+      "size": 92896353
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.0.3.zip",
-      "sha256": "9971b4a003721bf9c4676334d7aa025ed860a46ef58abe343c1684bc9810c7fa",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.0.4.zip",
+      "sha256": "2a32a1a135071d6fb97a130feb7ce058293964d599e83f575e28e1ea3519dd0c",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 86456497
+      "size": 86885647
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.3.part1",
-      "sha256": "05aec95782508c6d7cab04cf7d3d44c2199a5c5d8a8684c808a8bb8038818730",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.4.part1",
+      "sha256": "8a4238114997bd87f517b7188662f23d27dfb0bfc8fc06d9025195ca83f606e7",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 112285373,
+      "size": 112712947,
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.3.part1",
-          "sha256": "946f4e4dcf8f1048c4f876a89726b8bfce73de1801689cd22823c7fc3cf943d5",
-          "size": 56142687
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.4.part1",
+          "sha256": "71bddc7835d59a0dc84c1d04e543e75409b04be4fec684efeb09d8b8c0cf78a5",
+          "size": 56356474
         },
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.3.part2",
-          "sha256": "c606d789fffc0bd8777b916d6779ce39dbe45646a3aed3ad8107bd628dac58d5",
-          "size": 56142686
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.4.part2",
+          "sha256": "034d6283000a610e7ba7dac57e5b3dd1fcbf8c236aef9864edcbbd062340ba27",
+          "size": 56356473
         }
       ]
     }
