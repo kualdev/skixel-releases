@@ -1,7 +1,30 @@
 {
-  "version": "1.0.1",
-  "notes": "Off the rails",
+  "version": "1.0.2",
+  "notes": "Both arms",
   "history": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-30",
+      "title": "Both arms",
+      "notes": [
+        "On foot everybody has two arms and two legs again. Most of them had not noticed",
+        "One more thing is different. We did not write it down"
+      ],
+      "tr": {
+        "title": "\u0130ki kol",
+        "notes": [
+          "Y\u00fcr\u00fcrken herkesin yeniden iki kolu ve iki baca\u011f\u0131 var. \u00c7o\u011fu fark etmemi\u015fti",
+          "Bir \u015fey daha de\u011fi\u015fti. Onu buraya yazmad\u0131k"
+        ]
+      },
+      "ja": {
+        "title": "\u308a\u3087\u3046\u3046\u3067",
+        "notes": [
+          "\u6b69\u304f\u3068\u304d\u3001\u307f\u3093\u306a\u306e\u8155\u3068\u8db3\u304c\u307e\u305f\u4e8c\u672c\u305a\u3064\u306b\u306a\u3063\u305f\u3002\u307b\u3068\u3093\u3069\u306e\u4eba\u306f\u6c17\u3065\u3044\u3066\u3044\u306a\u304b\u3063\u305f",
+          "\u3082\u3046\u3072\u3068\u3064\u5909\u308f\u3063\u305f\u3053\u3068\u304c\u3042\u308b\u3002\u3053\u3053\u306b\u306f\u66f8\u3044\u3066\u3044\u306a\u3044"
+        ]
+      }
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-27",
@@ -1910,32 +1933,32 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.0.1.zip",
-      "sha256": "b5aeb5f3433a3c463c1f4c62176562dc47daa813655bd91a1d9e03fa4c3df4aa",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.0.2.zip",
+      "sha256": "23d65423bf33b7275084ec71815ed4c4f19b736e05bbef40d19a52314528ca56",
       "exe": "SkixelSnowbound.exe",
-      "size": 91878477
+      "size": 92454260
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.0.1.zip",
-      "sha256": "a2238d829ad68dc829d6bc1ab3faf76a82ea9d44cfcd892483a6a44c89b9be32",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.0.2.zip",
+      "sha256": "67e049d7ff2a418879558d028d9e343f098e078ffd2d954becd7a8d2e0260faf",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 85868312
+      "size": 86443858
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.1.part1",
-      "sha256": "b6417269ed3244b455f5f99bcd11beae2b738d3f66f16df21b98fa740554d895",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.2.part1",
+      "sha256": "956a3b1e773616cdc8766dfa6ae3c4470712b46ce789fdc4657c85fd43327958",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 111704119,
+      "size": 112275130,
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.1.part1",
-          "sha256": "816ae2b3b96886ddf2ee63c4fe6420ebcf0082b3c634fc7fa76b7c6294ad229c",
-          "size": 55852060
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.2.part1",
+          "sha256": "5b7ee257cd07dda895e144d4487b4b165ef7012761a2a2fe13170db182247ff1",
+          "size": 56137565
         },
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.1.part2",
-          "sha256": "e1e01828095d18baf251f094407ba66c58589040f012d21522673daee647189c",
-          "size": 55852059
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.0.2.part2",
+          "sha256": "7692856c56fd0c46fc40a8a921a8e0531be866f96904a8af82015fb7e312709e",
+          "size": 56137565
         }
       ]
     }
