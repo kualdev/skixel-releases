@@ -1,7 +1,33 @@
 {
-  "version": "1.1.1",
-  "notes": "The lift arrives",
+  "version": "1.1.2",
+  "notes": "Every crash counts",
   "history": [
+    {
+      "version": "1.1.2",
+      "date": "2026-12-31",
+      "title": "Every crash counts",
+      "notes": [
+        "The three small plates under your feet are gone. Every crash costs a piece of gear at once",
+        "Poles, a ski, the end. Count for yourself",
+        "The mountains are a little faster and fuller from the first one on"
+      ],
+      "tr": {
+        "title": "Her \u00e7arp\u0131\u015f say\u0131l\u0131r",
+        "notes": [
+          "Aya\u011f\u0131n\u0131n alt\u0131ndaki \u00fc\u00e7 k\u00fc\u00e7\u00fck plaka gitti. Her \u00e7arp\u0131\u015f hemen bir par\u00e7a g\u00f6t\u00fcr\u00fcr",
+          "Sopalar, bir kayak, son. Sen say",
+          "Da\u011flar ilkinden itibaren biraz daha h\u0131zl\u0131 ve dolu"
+        ]
+      },
+      "ja": {
+        "title": "\u3076\u3064\u304b\u308c\u3070\u3001\u305d\u308c\u307e\u3067",
+        "notes": [
+          "\u8db3\u3082\u3068\u306e3\u307e\u3044\u306e\u30d7\u30ec\u30fc\u30c8\u306f\u306a\u304f\u306a\u3063\u305f\u3002\u3076\u3064\u304b\u308b\u305f\u3073\u306b\u3001\u3059\u3050\u9053\u5177\u304c\u3072\u3068\u3064\u3053\u308f\u308c\u308b",
+          "\u30b9\u30c8\u30c3\u30af\u3001\u30b9\u30ad\u30fc1\u672c\u3001\u304a\u3057\u307e\u3044\u3002\u6570\u3048\u308b\u306e\u306f\u304d\u307f",
+          "\u5c71\u306f\u3055\u3044\u3057\u3087\u304b\u3089\u5c11\u3057\u306f\u3084\u304f\u3001\u5c11\u3057\u3053\u307f\u3042\u3063\u3066\u3044\u308b"
+        ]
+      }
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-30",
@@ -2068,32 +2094,32 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.1.1.zip",
-      "sha256": "710064cd469cb25acbc106324fbf7fab6c64eb01d8f74d7f04942691ed735ba1",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.1.2.zip",
+      "sha256": "4190edf06f3cb5c98353528a2a2161d6d68112c69f90744c9fe98b6211dcd12b",
       "exe": "SkixelSnowbound.exe",
-      "size": 92898441
+      "size": 92896614
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.1.1.zip",
-      "sha256": "66bc6b8a5e01a7e2088ed160936bd18d6918d3c2fb1b2d43ee64ea98b3c24346",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.1.2.zip",
+      "sha256": "90d50335d07ba63b0c5875777111a1f1178020a99ee3b226e99652d4fccbea6a",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 86888415
+      "size": 86886017
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.1.part1",
-      "sha256": "f624c23b0c75ba89cbb2cad9ea487ede1bef0f9014e6e2a788ef1b0d11027caa",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.2.part1",
+      "sha256": "d3e1dcbfd9e53535a6bb0fff0793ccb1fe467450410c3033330420d1386f5fa3",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 112715294,
+      "size": 112713351,
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.1.part1",
-          "sha256": "cf7849867741632793baa7db38736223cfa91a344d31fa37e065fb2551045039",
-          "size": 56357647
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.2.part1",
+          "sha256": "e2f060c79b1a494b9a17e3032e53fe23fb04b7a90dff56a40cc2e703d005b634",
+          "size": 56356676
         },
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.1.part2",
-          "sha256": "027373069f4a92c204ba61b9241af510064d14cbd0af5969449056ec19fffb18",
-          "size": 56357647
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.2.part2",
+          "sha256": "81d2bdcf79133834b790d1d23247b7639257bdd175211a9a214d2fa645040461",
+          "size": 56356675
         }
       ]
     }
