@@ -1,7 +1,39 @@
 {
-  "version": "1.1.2",
-  "notes": "Every crash counts",
+  "version": "1.1.3",
+  "notes": "Camps are back",
   "history": [
+    {
+      "version": "1.1.3",
+      "date": "2027-01-01",
+      "title": "Camps are back",
+      "notes": [
+        "A camp after every mountain again",
+        "Every mountain has its boss. Three mountains, three bosses",
+        "A crash no longer lays you in the snow. A piece flies off and you ski on. Only the last one throws you down",
+        "The boss's eye leaves when he does. It used to stay and stare",
+        "Your twin skis on what you ski on. So does your echo"
+      ],
+      "tr": {
+        "title": "Kamplar geri geldi",
+        "notes": [
+          "Her da\u011fdan sonra yine kamp var",
+          "Her da\u011f\u0131n kendi boss'u var. \u00dc\u00e7 da\u011f, \u00fc\u00e7 boss",
+          "\u00c7arp\u0131nca art\u0131k kara yatm\u0131yorsun. Bir par\u00e7a f\u0131rlar, kaymaya devam edersin. Sadece sonuncusu yere serer",
+          "Boss gidince g\u00f6z\u00fc de gidiyor. Eskiden kal\u0131p bak\u0131yordu",
+          "\u0130kizin senin kayd\u0131\u011f\u0131n \u015feyle kay\u0131yor. Yank\u0131n da \u00f6yle"
+        ]
+      },
+      "ja": {
+        "title": "\u30ad\u30e3\u30f3\u30d7\u304c\u3082\u3069\u3063\u3066\u304d\u305f",
+        "notes": [
+          "\u3069\u306e\u5c71\u306e\u3042\u3068\u306b\u3082\u3001\u307e\u305f\u30ad\u30e3\u30f3\u30d7\u304c\u3042\u308b",
+          "\u3069\u306e\u5c71\u306b\u3082\u30dc\u30b9\u304c\u3044\u308b\u3002\u5c713\u3064\u3001\u30dc\u30b93\u4f53",
+          "\u3076\u3064\u304b\u3063\u3066\u3082\u96ea\u306b\u305f\u304a\u308c\u306a\u3044\u3002\u9053\u5177\u304c\u3072\u3068\u3064\u3068\u3093\u3067\u3001\u305d\u306e\u307e\u307e\u3059\u3079\u308b\u3002\u305f\u304a\u308c\u308b\u306e\u306f\u3055\u3044\u3054\u306e1\u56de\u3060\u3051",
+          "\u30dc\u30b9\u304c\u3044\u306a\u304f\u306a\u308b\u3068\u3001\u3042\u306e\u76ee\u3082\u304d\u3048\u308b\u3002\u307e\u3048\u306f\u306e\u3053\u3063\u3066\u898b\u3064\u3081\u3066\u3044\u305f",
+          "\u3075\u305f\u3054\u306f\u3001\u304d\u307f\u3068\u540c\u3058\u3082\u306e\u3067\u3059\u3079\u308b\u3002\u3053\u3060\u307e\u3082\u540c\u3058"
+        ]
+      }
+    },
     {
       "version": "1.1.2",
       "date": "2026-12-31",
@@ -2094,32 +2126,32 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.1.2.zip",
-      "sha256": "4190edf06f3cb5c98353528a2a2161d6d68112c69f90744c9fe98b6211dcd12b",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-windows-1.1.3.zip",
+      "sha256": "598ebc71ad70aa8f6b002d2614620d59995a648dfcf71c64df65299fa1511965",
       "exe": "SkixelSnowbound.exe",
-      "size": 92896614
+      "size": 92897834
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.1.2.zip",
-      "sha256": "90d50335d07ba63b0c5875777111a1f1178020a99ee3b226e99652d4fccbea6a",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-linux-1.1.3.zip",
+      "sha256": "ba8a06851b022e8187a036a0ec1602b31a1d61ca478cd1b9e009fa9b922aea8c",
       "exe": "SkixelSnowbound.x86_64",
-      "size": 86886017
+      "size": 86887436
     },
     "macos": {
-      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.2.part1",
-      "sha256": "d3e1dcbfd9e53535a6bb0fff0793ccb1fe467450410c3033330420d1386f5fa3",
+      "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.3.part1",
+      "sha256": "76e54d0a5dda74a6ba4b57b4b95e6db1d1532257d49c2250415dc6d55b0917d8",
       "exe": "Skixel SNOWBOUND.app",
-      "size": 112713351,
+      "size": 112714056,
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.2.part1",
-          "sha256": "e2f060c79b1a494b9a17e3032e53fe23fb04b7a90dff56a40cc2e703d005b634",
-          "size": 56356676
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.3.part1",
+          "sha256": "6909fbf6b693d4c0a95dc3a211291c2bb3dd3b08d71fc543236f670d534b36d1",
+          "size": 56357028
         },
         {
-          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.2.part2",
-          "sha256": "81d2bdcf79133834b790d1d23247b7639257bdd175211a9a214d2fa645040461",
-          "size": 56356675
+          "url": "https://raw.githubusercontent.com/kualdev/skixel-releases/main/skixel-macos-1.1.3.part2",
+          "sha256": "f62c7ea72068b7ceb474825b42f65c445e6054a2e8b61ee9b9651bd04c102b0d",
+          "size": 56357028
         }
       ]
     }
